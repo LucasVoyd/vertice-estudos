@@ -14,10 +14,6 @@ import { QUESTS_ESPECIFICOS_EXTRAS_01 } from './blocoEspecificosExtras1.js';
 import { QUESTS_ESPECIFICOS_EXTRAS_02 } from './blocoEspecificosExtras2.js';
 import { QUESTS_BASICOS_SIM_04, QUESTS_GERAIS_SIM_04 } from './blocoBasicosGeraisExtras.js';
 import { QUESTS_PROVA_CMC_2021, PROVA_DISCURSIVA_CMC_2021 } from './provaCmc2021.js';
-import {
-  QUESTS_PROVA_CMC_2021_ANALISTA,
-  PROVA_DISCURSIVA_CMC_2021_ANALISTA
-} from './provaCmc2021Analista.js';
 import { QUESTS_REAIS_SELECON_CAMARAS } from './reaisSeleconCamaras.js';
 import { QUESTS_TOP10_BASICOS_GERAIS } from './bancoTop10BasicosGerais.js';
 import { QUESTS_TOP10_LEGISLACAO_CUIABA } from './bancoTop10LegislacaoCuiaba.js';
@@ -222,6 +218,17 @@ export function questionMatchesTopicFilter(q, filterTopicId) {
   return q.topicId === filterTopicId || q.topicId.startsWith(`${filterTopicId}_`);
 }
 
+/**
+ * Normalizador canônico do banco Técnico Legislativo — Câmara Municipal de Cuiabá 2026 (Nível Médio).
+ * Trava estrita (Edital nº 001/2026-CMC Retificado):
+ * - Permitido: apenas questões de Nível Médio dentro da Lista Branca oficial (Organização do Estado/Administração,
+ *   Agentes, Princípios/Poderes/Atos clássicos, Controle básico e Resp. Civil, CF arts. 5º-17 e 37-41, Poder
+ *   Legislativo/Processo Legislativo, Legislação Municipal de Cuiabá, Redação Oficial, Arquivologia, Atendimento,
+ *   Contabilidade/Orçamento Público e Higiene/Segurança do Trabalho).
+ * - Proibido (Lista Negra): Nível Superior (Analista/Controlador/Contador), Licitações e Contratos (14.133/8.666),
+ *   Bens Públicos, Terceiro Setor/OS/OSCIP/PPP, Serviços Públicos (uti universi/singuli/concessões), Conselhos
+ *   Profissionais, Consórcios Públicos, Administração Geral/PODC/Fayol, PDRAE 1995/O'Donnell, atos raros e Fotografia.
+ */
 function normalizeQuestion(q) {
   const canonicalSubjectId = SUBJECT_ALIAS[q.subjectId] || q.subjectId;
   const canonicalTopicId = TOPIC_ALIAS[q.topicId] || q.topicId;
@@ -269,7 +276,6 @@ const NORM_ESP_EXTRAS_1 = QUESTS_ESPECIFICOS_EXTRAS_01.map(normalizeQuestion);
 const NORM_ESP_EXTRAS_2 = QUESTS_ESPECIFICOS_EXTRAS_02.map(normalizeQuestion);
 const NORM_EXTRAS = QUESTS_EXTRAS_SELECON.map(normalizeQuestion);
 const NORM_PROVA_2021 = QUESTS_PROVA_CMC_2021.map(normalizeQuestion);
-const NORM_PROVA_2021_ANALISTA = QUESTS_PROVA_CMC_2021_ANALISTA.map(normalizeQuestion);
 const NORM_REAIS_CAMARAS = QUESTS_REAIS_SELECON_CAMARAS.map(normalizeQuestion);
 const NORM_TOP10_BG = QUESTS_TOP10_BASICOS_GERAIS.map(normalizeQuestion);
 const NORM_TOP10_LEG = QUESTS_TOP10_LEGISLACAO_CUIABA.map(normalizeQuestion);
@@ -325,7 +331,7 @@ export const QUESTIONS_SIMULADO_04 = [
   ...NORM_ESP_4
 ];
 
-// Banco Completo Unificado (1.076 questões únicas: 305 reais Selecon + 771 inéditas padrão CMC 2026)
+// Banco Completo Unificado (Nível Médio • Trava Estrita Edital Retificado CMC 2026)
 export const ALL_SIMULADO_QUESTIONS = [
   ...NORM_PROVA_2021,
   ...QUESTIONS_SIMULADO_01,
@@ -335,7 +341,6 @@ export const ALL_SIMULADO_QUESTIONS = [
   ...QUESTIONS_ESP_EXCLUSIVO_A,
   ...QUESTIONS_ESP_EXCLUSIVO_B,
   ...NORM_EXTRAS,
-  ...NORM_PROVA_2021_ANALISTA,
   ...NORM_REAIS_CAMARAS,
   ...NORM_TOP10_BG,
   ...NORM_TOP10_LEG,
@@ -457,8 +462,8 @@ const REAIS_SELECON_PTS = Number(
   QUESTIONS_REAIS_SELECON.reduce((acc, q) => acc + (Number(q.points) || 1), 0).toFixed(2)
 );
 
-const PROVA_2021_ANALISTA_PTS = Number(
-  NORM_PROVA_2021_ANALISTA.reduce((acc, q) => acc + (Number(q.points) || 1), 0).toFixed(2)
+const PROVA_2021_CMC_PTS = Number(
+  NORM_PROVA_2021.reduce((acc, q) => acc + (Number(q.points) || 1), 0).toFixed(2)
 );
 
 const TOP10_PT = NORM_TOP10_BG.filter((q) => q.subjectId === 'sub_cmc_pt');
@@ -512,15 +517,15 @@ export const SIMULADOS_CATALOG = [
     id: 'sim_prova_2021_cmc',
     code: 'PROVA OFICIAL CMC 2021',
     title: 'Última Prova Oficial — Câmara de Cuiabá 2021 (Técnico Legislativo • Selecon)',
-    subtitle: 'Edital Nº 001-CMC/2020 (29/08/2021) • 70 questões completas + Gabarito Definitivo + Discursiva',
+    subtitle: `Edital Nº 001-CMC/2020 (29/08/2021) • ${NORM_PROVA_2021.length} questões vigentes (Edital 2026) + Gabarito Definitivo + Discursiva`,
     category: 'oficial_70',
-    badge: 'Prova Real Completa 2021 • 70q',
+    badge: `Prova Real 2021 • ${NORM_PROVA_2021.length}q`,
     badgeColor: 'emerald',
     durationMinutes: 270, // 4h30min oficiais da prova
-    totalPoints: 100,
-    minPassPoints: 50,
+    totalPoints: PROVA_2021_CMC_PTS,
+    minPassPoints: Number((PROVA_2021_CMC_PTS * 0.5).toFixed(2)),
     discursiva: PROVA_DISCURSIVA_CMC_2021,
-    description: 'Caderno integral oficial aplicado em 29/08/2021 pelo Instituto Selecon (com as 4 figuras originais da prova — ícones Win10, planilha Excel, manchete e mapa da Ferrogrão), corrigido pelo Gabarito Oficial Definitivo (incluindo a mudança pós-recurso na Questão 44 de C para B) + Prova Discursiva original.',
+    description: 'Caderno oficial aplicado em 29/08/2021 pelo Instituto Selecon (com as 4 figuras originais da prova — ícones Win10, planilha Excel, manchete e mapa da Ferrogrão), corrigido pelo Gabarito Oficial Definitivo (mudança pós-recurso na Q44) e filtrado para o Edital Retificado 2026 (excluídas Q49, Q50 e Q51 sobre Contratos Administrativos) + Prova Discursiva original.',
     questions: NORM_PROVA_2021
   },
   {
@@ -681,21 +686,6 @@ export const SIMULADOS_CATALOG = [
     discursiva: null,
     description: 'Seleção de questões reais aplicadas pelo Instituto Selecon em provas de Cuiabá/MT e órgãos públicos, revisadas e comentadas alternativa por alternativa para você sentir a assinatura exata da banca.',
     questions: QUESTIONS_REAIS_SELECON
-  },
-  {
-    id: 'sim_prova_2021_analista',
-    code: 'PROVA OFICIAL ANALISTA 2021',
-    title: 'Prova Oficial CMC 2021 — Analista Legislativo (Instituto Selecon)',
-    subtitle: `Edital Nº 001-CMC/2020 • ${NORM_PROVA_2021_ANALISTA.length} questões vigentes + Discursiva oficial`,
-    category: 'oficial_70',
-    badge: `Prova Real Analista 2021 • ${NORM_PROVA_2021_ANALISTA.length}q`,
-    badgeColor: 'emerald',
-    durationMinutes: 270,
-    totalPoints: PROVA_2021_ANALISTA_PTS,
-    minPassPoints: Number((PROVA_2021_ANALISTA_PTS * 0.5).toFixed(2)),
-    discursiva: PROVA_DISCURSIVA_CMC_2021_ANALISTA,
-    description: 'Caderno oficial aplicado pela banca Instituto Selecon na Câmara Municipal de Cuiabá (Analista Legislativo 2021), com gabarito definitivo aplicado e exclusão apenas de 2 itens revogados da Lei nº 8.666/1993.',
-    questions: NORM_PROVA_2021_ANALISTA
   },
   {
     id: 'sim_oficial_05',

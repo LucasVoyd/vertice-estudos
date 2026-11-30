@@ -1,26 +1,5 @@
-// BLOCO III — CONHECIMENTOS ESPECÍFICOS INÉDITOS — SÉRIE A (Itens 1 a 5 do Anexo V • 60 Questões × 1,75 pt)
+// Questões de Conhecimentos Específicos Extras 01 (Nível Médio — Edital Retificado CMC 2026)
 export const QUESTS_ESPECIFICOS_EXTRAS_01 = [
-  {
-    "id": "esp_ext1_01",
-    "subjectId": "sub_cmc_esp",
-    "topicId": "cmc_esp_1",
-    "topicLabel": "1. Estado, governo e Administração Pública: modelos de administração pública",
-    "area": "Conhecimentos Específicos",
-    "points": 1.75,
-    "sourceType": "Padrão Selecon — Evolução dos Modelos de Administração Pública (Burocrático vs. Gerencial)",
-    "banca": "Instituto Selecon",
-    "year": 2026,
-    "cargo": "Técnico Legislativo — Câmara de Cuiabá",
-    "enunciado": "Na evolução histórica da Administração Pública brasileira, o Plano Diretor da Reforma do Aparelho do Estado (1995) promoveu a transição do modelo burocrático weberiano para o modelo gerencial. A distinção central entre esses dois paradigmas reside no fato de que a Administração Pública Gerencial:",
-    "options": [
-      "Deslocou o foco do controle rígido e apriorístico dos procedimentos (meios) para a avaliação posterior dos resultados e para o atendimento ao cidadão-usuário.",
-      "Aboliu integralmente o princípio da legalidade estrita e substituiu o concurso público pela livre nomeação em cargos efetivos, priorizando o clientelismo político.",
-      "Eliminou a hierarquia funcional e a divisão técnica de competências nas repartições públicas, adotando o modelo patrimonialista de gestão colegiada.",
-      "Concentrou todas as atividades operacionais e serviços sociais exclusivamente na Administração Direta, vedando a celebração de contratos de gestão."
-    ],
-    "answer": 0,
-    "explanation": "Gabarito: A. Enquanto o modelo burocrático (DASP/1936) concentrou-se no controle rígido de processos e procedimentos para combater o patrimonialismo, a Administração Gerencial (PDRAE/1995 e EC 19/1998) manteve os núcleos positivos da burocracia (mérito/concurso) mas redirecionou o foco para eficiência, governança, contratos de gestão e controle a posteriori por resultados voltados ao cidadão."
-  },
   {
     "id": "esp_ext1_02",
     "subjectId": "sub_cmc_esp",
@@ -83,27 +62,6 @@ export const QUESTS_ESPECIFICOS_EXTRAS_01 = [
     ],
     "answer": 3,
     "explanation": "Gabarito: D. As funções típicas do Poder Legislativo são legislar (elaboração normativa) e fiscalizar (CPI, julgamento das contas). Quando a Câmara realiza licitação, gere sua folha de pagamento ou promove concurso público para seus servidores, exerce atipicamente função administrativa."
-  },
-  {
-    "id": "esp_ext1_05",
-    "subjectId": "sub_cmc_esp",
-    "topicId": "cmc_esp_1",
-    "topicLabel": "1. Estado, governo e Administração Pública: accountability e controle social",
-    "area": "Conhecimentos Específicos",
-    "points": 1.75,
-    "sourceType": "Padrão Selecon — Accountability Horizontal e Vertical na Administração Pública",
-    "banca": "Instituto Selecon",
-    "year": 2026,
-    "cargo": "Técnico Legislativo — Câmara de Cuiabá",
-    "enunciado": "A ciência política moderna (Guillermo O'Donnell) classifica os mecanismos de accountability em vertical e horizontal. Quando o Tribunal de Contas do Estado de Mato Grosso (TCE-MT) fiscaliza os contratos da Prefeitura ou quando a Câmara Municipal exerce controle político-financeiro sobre o Executivo, verifica-se manifestação típica de:",
-    "options": [
-      "Accountability horizontal, pautada no sistema de freios e contrapesos (checks and balances) entre agências e Poderes estatais dotados de autonomia.",
-      "Accountability vertical, caracterizada pela sanção eleitoral aplicada diretamente nas urnas a cada quatro anos.",
-      "Accountability societal, exercida exclusivamente por meio de referendos e plebiscitos populares.",
-      "Autotutela hierárquica, na qual o órgão subordinado corrige os atos políticos do Chefe do Executivo por força do poder disciplinar."
-    ],
-    "answer": 0,
-    "explanation": "Gabarito: A. A accountability horizontal ocorre entre instituições e órgãos estatais com autonomia equivalente ou competência constitucional de fiscalização mútua (Legislativo, Tribunais de Contas, Ministério Público, Judiciário). A accountability vertical ocorre de baixo para cima, entre cidadãos/eleitores/sociedade civil e governantes (voto, participação popular)."
   },
   {
     "id": "esp_ext1_06",
@@ -209,27 +167,6 @@ export const QUESTS_ESPECIFICOS_EXTRAS_01 = [
     ],
     "answer": 1,
     "explanation": "Gabarito: B. Autarquias têm personalidade jurídica de direito público: seus bens são públicos (impenhoráveis, inalienáveis nos termos da lei e imprescritíveis), pagam débitos por precatório (art. 100 CF) e têm imunidade tributária recíproca vinculada às finalidades essenciais (art. 150, § 2º CF). Dirigentes de agências reguladoras têm mandato fixo e estabilidade relativa (não são demissíveis ad nutum)."
-  },
-  {
-    "id": "esp_ext1_11",
-    "subjectId": "sub_cmc_esp",
-    "topicId": "cmc_esp_2_1",
-    "topicLabel": "2.1. Organização administrativa: Consórcios Públicos e Terceiro Setor",
-    "area": "Conhecimentos Específicos",
-    "points": 1.75,
-    "sourceType": "Padrão Selecon — Consórcios Públicos (Lei nº 11.107/2005) e Entidades Paraestatais",
-    "banca": "Instituto Selecon",
-    "year": 2026,
-    "cargo": "Técnico Legislativo — Câmara de Cuiabá",
-    "enunciado": "Com o objetivo de realizar gestão associada de serviços públicos de saúde ou saneamento básico em conjunto com municípios vizinhos, o Município de Cuiabá pode participar de Consórcio Público disciplinado pela Lei nº 11.107/2005. Nos termos dessa legislação, o consórcio público:",
-    "options": [
-      "Integra obrigatoriamente a Administração Direta de cada Município consorciado, dispensando autorização legislativa da Câmara Municipal para ratificação do protocolo de intenções.",
-      "Só pode ser formado exclusivamente entre Municípios do mesmo Estado, sendo vedada a participação da União ou do Estado de Mato Grosso no ajuste.",
-      "Quando constituído sob a forma de associação pública com personalidade jurídica de direito público, passa a integrar a Administração Indireta de todos os entes federativos consorciados.",
-      "Exerce funções típicas do Terceiro Setor sem submissão a licitação ou a fiscalização do Tribunal de Contas estadual."
-    ],
-    "answer": 2,
-    "explanation": "Gabarito: C. Conforme a Lei nº 11.107/2005 (art. 6º, I e § 1º): o consórcio público pode adquirir personalidade jurídica de direito público (como associação pública — integrando a Administração Indireta de todos os entes consorciados) ou de direito privado (sem fins econômicos). Exige ratificação por lei do protocolo de intenções."
   },
   {
     "id": "esp_ext1_12",
@@ -463,27 +400,6 @@ export const QUESTS_ESPECIFICOS_EXTRAS_01 = [
     "explanation": "Gabarito: B. Os três subprincípios da proporcionalidade são: (1) Adequação/Conformidade (o meio empregado é apto para atingir o fim público); (2) Necessidade/Exigibilidade (dentre os meios eficazes, escolhe-se o menos restritivo aos direitos fundamentais); e (3) Proporcionalidade em sentido estrito (ponderação entre o benefício público alcançado e o ônus imposto ao particular)."
   },
   {
-    "id": "esp_ext1_23",
-    "subjectId": "sub_cmc_esp",
-    "topicId": "cmc_esp_3_1",
-    "topicLabel": "3.1. Princípios administrativos: Continuidade do serviço público e greve/exceção do contrato não cumprido",
-    "area": "Conhecimentos Específicos",
-    "points": 1.75,
-    "sourceType": "Padrão Selecon — Princípio da Continuidade do Serviço Público",
-    "banca": "Instituto Selecon",
-    "year": 2026,
-    "cargo": "Técnico Legislativo — Câmara de Cuiabá",
-    "enunciado": "O princípio da continuidade determina que os serviços públicos essenciais não sejam interrompidos, garantindo atendimento regular à coletividade. Constitui decorrência jurídica direta desse princípio no regime administrativo:",
-    "options": [
-      "A proibição absoluta de exercício do direito de greve por qualquer servidor público civil ou empregado de sociedade de economia mista.",
-      "A obrigatoriedade de que todas as repartições administrativas da Câmara Municipal funcionem ininterruptamente durante 24 horas diárias, inclusive aos domingos.",
-      "A adoção dos institutos da substituição, da suplência e da delegação temporária de competências nos afastamentos ou vacâncias de chefias, bem como a limitação à interrupção unilateral imediata de contrato pela empresa contratada sem observância dos prazos legais.",
-      "A impossibilidade de demissão ou exoneração de servidor público durante o período de estágio probatório em órgãos essenciais."
-    ],
-    "answer": 2,
-    "explanation": "Gabarito: C. A continuidade do serviço público fundamenta: (1) institutos como substituição, delegação e suplência nas ausências de titulares; (2) impossibilidade de o contratado paralisar imediatamente a execução por mero atraso curto de pagamento (a Lei 14.133/2021 prevê direito à extinção/suspensão somente após atraso superior a 2 meses); (3) exercício condicionado da greve no serviço público (art. 37, VII, CF — vedada apenas aos militares, art. 142, § 3º, IV, e às forças de segurança pública conforme STF)."
-  },
-  {
     "id": "esp_ext1_24",
     "subjectId": "sub_cmc_esp",
     "topicId": "cmc_esp_3_2",
@@ -526,27 +442,6 @@ export const QUESTS_ESPECIFICOS_EXTRAS_01 = [
     "explanation": "Gabarito: A. Mesmo que a autoridade presencie a infração funcional em flagrante, a chamada \"verdade sabida\" NÃO foi recepcionada pela CF/88 (art. 5º, LV). Toda e qualquer penalidade disciplinar — inclusive advertência ou suspensão curta — exige instauração prévia de procedimento em que sejam garantidos o contraditório e a ampla defesa."
   },
   {
-    "id": "esp_ext1_26",
-    "subjectId": "sub_cmc_esp",
-    "topicId": "cmc_esp_3_2",
-    "topicLabel": "3.2. Poderes administrativos: Poder Disciplinar — apuração vinculada vs. sanção discricionária",
-    "area": "Conhecimentos Específicos",
-    "points": 1.75,
-    "sourceType": "Padrão Selecon — Poder Disciplinar e Poder de Polícia (Punição a Particulares)",
-    "banca": "Instituto Selecon",
-    "year": 2026,
-    "cargo": "Técnico Legislativo — Câmara de Cuiabá",
-    "enunciado": "Uma empresa privada vencedora de licitação para fornecimento de material gráfico à Câmara Municipal descumpre injustificadamente o prazo contratual de entrega e recebe multa administrativa aplicada pelo órgão contratante. A punição aplicada a essa empresa contratada decorre fundamentalmente do:",
-    "options": [
-      "Poder de polícia administrativa, pois toda penalidade pecuniária imposta pelo Estado a particular fundamenta-se na restrição geral de direitos e liberdades.",
-      "Poder disciplinar, uma vez que alcança não apenas servidores públicos, mas também particulares que mantêm vínculo jurídico específico (contratual ou especial) com a Administração Pública.",
-      "Poder regulamentar autônomo, porque o edital substitui a lei ordinária na tipificação das sanções contratuais.",
-      "Poder hierárquico, em razão da subordinação funcional direta existente entre a contratada e o fiscal do contrato administrativo."
-    ],
-    "answer": 1,
-    "explanation": "Gabarito: B. Clássica distinção cobrada pela Selecon! O PODER DISCIPLINAR alcança servidores públicos E particulares sujeitos a vínculo específico com a Administração (contratados, permissionários, concessionários, estudantes de escola pública). Já o PODER DE POLÍCIA alcança os particulares em geral, independentemente de vínculo contratual específico (supremacia geral)."
-  },
-  {
     "id": "esp_ext1_27",
     "subjectId": "sub_cmc_esp",
     "topicId": "cmc_esp_3_2",
@@ -566,27 +461,6 @@ export const QUESTS_ESPECIFICOS_EXTRAS_01 = [
     ],
     "answer": 2,
     "explanation": "Gabarito: C. Conforme o art. 84, VI, \"a\" e \"b\", da CF/88 (com redação da EC 32/2001): o decreto autônomo cabe apenas para: (a) organização e funcionamento da administração, quando NÃO implicar aumento de despesa nem criação/extinção de órgãos públicos; (b) extinção de funções ou cargos públicos, quando VAGOS (essas duas hipóteses do inciso VI admitem delegação aos Ministros/AGU/PGR pelo parágrafo único do art. 84, ao contrário do decreto de execução do inciso IV). E o Legislativo pode sustar atos que exorbitem o poder regulamentar (art. 49, V, CF)."
-  },
-  {
-    "id": "esp_ext1_28",
-    "subjectId": "sub_cmc_esp",
-    "topicId": "cmc_esp_3_2",
-    "topicLabel": "3.2. Poderes administrativos: Ciclo do Poder de Polícia e delegabilidade (STF Tema 532)",
-    "area": "Conhecimentos Específicos",
-    "points": 1.75,
-    "sourceType": "Padrão Selecon — Poder de Polícia (Fases/Ciclo e Delegação a Estatais — STF)",
-    "banca": "Instituto Selecon",
-    "year": 2026,
-    "cargo": "Técnico Legislativo — Câmara de Cuiabá",
-    "enunciado": "De acordo com a doutrina administrativa (Diogo de Figueiredo Moreira Neto) e com a tese fixada pelo Supremo Tribunal Federal em repercussão geral sobre a delegabilidade do poder de polícia, considere as quatro fases do chamado \"ciclo de polícia\": (I) ordem de polícia (legislação), (II) consentimento de polícia, (III) fiscalização de polícia e (IV) sanção de polícia. Segundo o entendimento do STF, é constitucional a delegação:",
-    "options": [
-      "Das quatro fases do ciclo de polícia a empresas privadas contratadas mediante pregão eletrônico, inclusive a aplicação direta de multas.",
-      "Apenas da fase de ordem de polícia a associações civis sem fins lucrativos, mantendo-se todas as demais fases exclusivamente na Administração Direta.",
-      "De todas as fases, salvo o consentimento de polícia, a qualquer sociedade de economia mista ainda que explore atividade econômica lucrativa em competição no mercado.",
-      "Das fases de consentimento, fiscalização e sanção de polícia a pessoas jurídicas de direito privado integrantes da Administração Pública Indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial."
-    ],
-    "answer": 3,
-    "explanation": "Gabarito: D. Tese de Repercussão Geral do STF (Tema 532 — RE 633.782): \"É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública Indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial\" — abrangendo consentimento, fiscalização e sanção (a ordem/legislação nunca é delegável a entidade privada)."
   },
   {
     "id": "esp_ext1_29",
@@ -925,48 +799,6 @@ export const QUESTS_ESPECIFICOS_EXTRAS_01 = [
     "explanation": "Gabarito: D. Tese literal do STF (Tema 940): a vítima deve acionar APENAS o Estado/prestadora (garantia da vítima contra insolvência do agente + garantia do agente público de não ser processado diretamente pelo particular no exercício da função). O agente público é parte ILEGÍTIMA na ação indenizatória da vítima, mas responde em AÇÃO REGRESSIVA perante o Estado se comprovado DOLO ou CULPA (responsabilidade subjetiva!)."
   },
   {
-    "id": "esp_ext1_45",
-    "subjectId": "sub_cmc_esp",
-    "topicId": "cmc_esp_4_2",
-    "topicLabel": "4.2. Responsabilidade civil: Omissão estatal (Falta do Serviço vs. Custódia)",
-    "area": "Conhecimentos Específicos",
-    "points": 1.75,
-    "sourceType": "Padrão Selecon — Responsabilidade do Estado por Omissão (Genérica vs. Específica)",
-    "banca": "Instituto Selecon",
-    "year": 2026,
-    "cargo": "Técnico Legislativo — Câmara de Cuiabá",
-    "enunciado": "No tocante à responsabilidade civil do Estado por condutas OMISSIVAS, a doutrina (Celso Antônio Bandeira de Mello) e a jurisprudência do Supremo Tribunal Federal distinguem a omissão genérica da omissão específica (dever direto de guarda/custódia). Assinale a afirmativa que reflete CORRETAMENTE essa distinção:",
-    "options": [
-      "Na omissão genérica (falta do serviço / faute du service), exige-se em regra a demonstração de culpa anônima do serviço ou violação de dever legal específico de agir com previsibilidade/evitabilidade do dano; já em situações de custódia direta (como morte de detento em presídio ou aluno sob guarda em escola pública), o STF aplica responsabilidade civil objetiva.",
-      "Toda omissão estatal, ainda que genérica — como um assalto em via pública sem policiamento pontual — gera responsabilidade objetiva automática do Estado baseada no risco integral.",
-      "O Estado nunca pode ser responsabilizado civilmente por condutas omissivas, respondendo apenas por atos comissivos lícitos ou ilícitos.",
-      "Para os danos causados por empresas privadas exploradoras de atividade econômica não prestadoras de serviço público, aplica-se a responsabilidade objetiva estatal prevista no art. 37, § 6º, da CF/88."
-    ],
-    "answer": 0,
-    "explanation": "Gabarito: A. Excelente síntese da jurisprudência do STF (RE 841.526 — Tema 592 e RE 136.861 — Tema 362): (1) Omissão genérica aplica teoria subjetiva (faute du service — o serviço não funcionou, funcionou mal ou tardiamente) ou verificação de dever específico de agir apto a evitar o dano; (2) Custódia estatal direta (presos, alunos em escola pública, pacientes internados) atrai responsabilidade OBJETIVA por risco criado/dever especial de guarda; (3) Estatais exploradoras de atividade econômica NÃO estão no art. 37, § 6º."
-  },
-  {
-    "id": "esp_ext1_46",
-    "subjectId": "sub_cmc_esp",
-    "topicId": "cmc_esp_4_2",
-    "topicLabel": "4.2. Responsabilidade civil: Concessionárias e danos a não usuários (STF RE 591.874)",
-    "area": "Conhecimentos Específicos",
-    "points": 1.75,
-    "sourceType": "Padrão Selecon — Responsabilidade de Concessionárias perante Terceiros Não Usuários",
-    "banca": "Instituto Selecon",
-    "year": 2026,
-    "cargo": "Técnico Legislativo — Câmara de Cuiabá",
-    "enunciado": "Um ônibus pertencente a empresa privada concessionária do transporte coletivo urbano municipal atropela e fere um pedestre (terceiro não usuário do serviço naquele momento) que atravessava regularmente a faixa de segurança. Segundo a jurisprudência consolidada do Supremo Tribunal Federal, a responsabilidade civil da concessionária perante o pedestre não usuário é:",
-    "options": [
-      "Subjetiva comum regida exclusivamente pelo Código Civil, porque o pedestre não pagou tarifa nem firmou contrato de transporte.",
-      "Objetiva, nos termos do artigo 37, § 6º, da Constituição Federal, sendo irrelevante que a vítima seja usuária ou terceiro não usuário do serviço público concedido.",
-      "Inexistente para a concessionária, recaindo exclusiva e diretamente sobre o Município concedente como devedor principal.",
-      "Dependente de prévio exaurimento de reclamação administrativa junto à agência reguladora de transportes municipais."
-    ],
-    "answer": 1,
-    "explanation": "Gabarito: B. Tema 130 do STF (RE 591.874): \"A responsabilidade civil das pessoas jurídicas de direito privado prestadoras de serviço público é objetiva relativamente a terceiros usuários E não usuários do serviço público, segundo decorre do art. 37, § 6º, da Constituição Federal.\" E a responsabilidade do ente público concedente é SUBSIDIÁRIA (apenas se a concessionária não tiver patrimônio para pagar)."
-  },
-  {
     "id": "esp_ext1_47",
     "subjectId": "sub_cmc_esp",
     "topicId": "cmc_esp_4_2",
@@ -1175,27 +1007,6 @@ export const QUESTS_ESPECIFICOS_EXTRAS_01 = [
     ],
     "answer": 3,
     "explanation": "Gabarito: D. Conferência direta com os incisos do art. 37 CF: (1) Inciso IX: contratação temporária só para necessidade temporária de excepcional interesse público (STF Tema 612: vedada para funções burocráticas permanentes/ordinárias); (2) Inciso X: revisão geral anual sempre na mesma data e sem distinção de índices, mediante LEI específica; (3) Inciso XII: vencimentos do Legislativo e Judiciário NÃO poderão ser superiores aos pagos pelo Executivo; (4) Inciso XIII: vedada a vinculação ou equiparação de quaisquer espécies remuneratórias!"
-  },
-  {
-    "id": "esp_ext1_57",
-    "subjectId": "sub_cmc_esp",
-    "topicId": "cmc_esp_5_2",
-    "topicLabel": "5.2. Administração Pública na CF: Improbidade administrativa (Art. 37, § 4º CF)",
-    "area": "Conhecimentos Específicos",
-    "points": 1.75,
-    "sourceType": "Padrão Selecon — Sanções Constitucionais por Ato de Improbidade (Art. 37, § 4º CF)",
-    "banca": "Instituto Selecon",
-    "year": 2026,
-    "cargo": "Técnico Legislativo — Câmara de Cuiabá",
-    "enunciado": "Nos termos expressos do artigo 37, § 4º, da Constituição Federal de 1988, os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível. A respeito da natureza e aplicação dessas sanções constitucionais, é CORRETO afirmar que:",
-    "options": [
-      "As ações de ressarcimento ao erário fundadas na prática de ato DOLOSO tipificado na Lei de Improbidade Administrativa são imprescritíveis, segundo tese vinculante do STF.",
-      "A condenação por ato de improbidade administrativa acarreta a CASSAÇÃO definitiva dos direitos políticos do agente público condenado.",
-      "Por possuírem natureza estritamente criminal, as sanções de improbidade administrativa dependem de prévia condenação em processo penal por peculato ou corrupção.",
-      "A perda da função pública pode ser decretada liminarmente no início do processo, independentemente de sentença judicial transitada em julgado."
-    ],
-    "answer": 0,
-    "explanation": "Gabarito: A. Pontos-chave do art. 37, § 4º + STF: (1) A CF proíbe CASSAÇÃO de direitos políticos (art. 15) — improbidade importa SUSPENSÃO dos direitos políticos; (2) Natureza cível/político-administrativa independente da esfera penal (\"sem prejuízo da ação penal cabível\"); (3) Perda da função pública e suspensão de direitos políticos só se efetivam com o TRÂNSITO EM JULGADO (art. 20 da LIA); (4) STF Tema 897: ações de ressarcimento ao erário por ato DOLOSO de improbidade são IMPRESCRITÍVEIS!"
   },
   {
     "id": "esp_ext1_58",

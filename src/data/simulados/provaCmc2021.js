@@ -939,60 +939,6 @@ const RAW_PROVA_CMC_2021 = [
     explicacao: 'Gabarito Oficial Definitivo: C. Na lição de Hely Lopes Meirelles, a permissão (especialmente de uso de bem público) é ato administrativo negocial, discricionário e precário. Licença e admissão são atos vinculados; concessão é contrato bilateral.'
   },
   {
-    id: 'cmc2021_q49',
-    examNumber: 49,
-    subjectId: 'sub_cmc_esp',
-    topicId: 'cmc_esp_3_3',
-    area: 'Conhecimentos Específicos',
-    points: 1.75,
-    topicLabel: '3.3. Contratos administrativos: características — bilateralidade vs unilateralidade (Prova CMC 2021)',
-    enunciado: `(Questão 49 — CMC 2021) O contrato administrativo, segundo Hely Lopes Meirelles, é o ajuste que a Administração Pública, agindo nessa qualidade, firma com o particular ou outra entidade tendo como objeto uma atividade que traduza interesse público, nas condições estabelecidas pela própria Administração. Assim é INCORRETO afirmar que contrato administrativo é:`,
-    options: [
-      'formal',
-      'unilateral',
-      'oneroso',
-      'comutativo'
-    ],
-    gabarito: 'B',
-    explicacao: 'Gabarito Oficial Definitivo: B. Todo contrato administrativo é consensual (depende de acordo de vontades), formal, oneroso, comutativo e intuitu personae — NÃO é unilateral (embora possa ser alterado ou rescindido unilateralmente mediante cláusulas exorbitantes).'
-  },
-  {
-    id: 'cmc2021_q50',
-    examNumber: 50,
-    subjectId: 'sub_cmc_esp',
-    topicId: 'cmc_esp_3_1',
-    area: 'Conhecimentos Específicos',
-    points: 1.75,
-    topicLabel: '3.1. Princípio da continuidade e exceção do contrato não cumprido (Prova CMC 2021)',
-    enunciado: `(Questão 50 — CMC 2021) A peculiaridade do contrato administrativo que admite a Administração exigir do particular o cumprimento de obrigação, mesmo sem ter cumprido com a sua, entendendo que a continuidade do serviço público é mais importante que o interesse do particular, relaciona-se a:`,
-    options: [
-      'alteração e rescisão unilateral',
-      'aplicação de penalidades contratuais',
-      'exceção do contrato não cumprido',
-      'interpretação do contrato administrativo'
-    ],
-    gabarito: 'C',
-    explicacao: 'Gabarito Oficial Definitivo: C. Trata-se da restrição à "exceptio non adimpleti contractus" (exceção do contrato não cumprido) nos contratos administrativos, pela qual o particular não pode suspender de imediato a execução sem aguardar o prazo legal (Lei 14.133/2021: atraso superior a 2 meses).'
-  },
-  {
-    id: 'cmc2021_q51',
-    examNumber: 51,
-    subjectId: 'sub_cmc_esp',
-    topicId: 'cmc_esp_3_2',
-    area: 'Conhecimentos Específicos',
-    points: 1.75,
-    topicLabel: '3.2. Regime jurídico administrativo: cláusulas exorbitantes (Prova CMC 2021)',
-    enunciado: `(Questão 51 — CMC 2021) As cláusulas comuns em contratos administrativos que colocam a Administração Pública em posição superior à outra parte, denominam-se cláusulas:`,
-    options: [
-      'pétreas',
-      'essenciais',
-      'necessárias',
-      'exorbitantes'
-    ],
-    gabarito: 'D',
-    explicacao: 'Gabarito Oficial Definitivo: D. Cláusulas exorbitantes são prerrogativas que exorbitam do direito privado e colocam a Administração em posição de supremacia contratual em defesa do interesse público (alteração/rescisão unilateral, fiscalização, penalidades e ocupação provisória).'
-  },
-  {
     id: 'cmc2021_q52',
     examNumber: 52,
     subjectId: 'sub_cmc_esp',

@@ -1,6 +1,6 @@
 // Menu "Ver mais" fiel ao print 14:
 // Revisões, Planos de Estudo, Disciplinas, Estatísticas, Histórico Completo (com Anotações e Edição), Simulados, Lembretes, Conquistas + Nuvem Supabase
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   RefreshCw,
   ListChecks,
@@ -20,7 +20,12 @@ import {
   Activity,
   Edit3,
   FileText,
-  Sparkles
+  Sparkles,
+  Wifi,
+  WifiOff,
+  HardDriveDownload,
+  CheckCircle2,
+  AlertCircle
 } from 'lucide-react';
 import {
   getSupabaseConfig,
@@ -36,12 +41,21 @@ import {
 } from '../utils/simuladosStore';
 import { computePlanProficiency } from '../utils/proficiencyEngine';
 import { getLocalDateIso, formatBrazilianDate } from '../utils/dateUtils';
+import {
+  getOfflineCacheStatus,
+  refreshOfflineCache,
+  formatCacheTimestamp,
+  isPortableOfflineMode
+} from '../utils/offlineManager';
 import EditStudyLogModal from './EditStudyLogModal';
 import ExportReportModal from './ExportReportModal';
 
 export default function MoreHubTab({
   state,
   plan,
+  isOnline = true,
+  offlineStatus = null,
+  onOfflineStatusChange,
   onSelectPlan,
   onOpenNewPlanWizard,
   onDeletePlan,
@@ -61,6 +75,46 @@ export default function MoreHubTab({
   const [editingLog, setEditingLog] = useState(null);
   const [expandedLogIds, setExpandedLogIds] = useState({});
   const [exportModalOpen, setExportModalOpen] = useState(false);
+
+  // Estado Offline / PWA Cache
+  const [localOfflineStatus, setLocalOfflineStatus] = useState(offlineStatus);
+  const [refreshingCache, setRefreshingCache] = useState(false);
+  const [cacheFeedback, setCacheFeedback] = useState(null);
+  const portableMode = isPortableOfflineMode();
+
+  useEffect(() => {
+    if (offlineStatus) {
+      setLocalOfflineStatus(offlineStatus);
+    }
+  }, [offlineStatus]);
+
+  useEffect(() => {
+    let active = true;
+    getOfflineCacheStatus().then(status => {
+      if (!active) return;
+      setLocalOfflineStatus(status);
+      if (onOfflineStatusChange) onOfflineStatusChange(status);
+    });
+    return () => {
+      active = false;
+    };
+  }, [onOfflineStatusChange]);
+
+  const handleRefreshOfflineCache = async () => {
+    if (refreshingCache) return;
+    setRefreshingCache(true);
+    setCacheFeedback(null);
+    const result = await refreshOfflineCache();
+    if (result.status) {
+      setLocalOfflineStatus(result.status);
+      if (onOfflineStatusChange) onOfflineStatusChange(result.status);
+    }
+    setCacheFeedback({
+      tone: result.ok ? 'success' : result.offline ? 'warning' : 'error',
+      text: result.message
+    });
+    setRefreshingCache(false);
+  };
 
   // Estado Simulado
   const [simTitle, setSimTitle] = useState('');
@@ -257,10 +311,96 @@ export default function MoreHubTab({
     }
   ];
 
+  const effectiveOfflineStatus = localOfflineStatus || offlineStatus;
+  const formattedLastSync = formatCacheTimestamp(effectiveOfflineStatus?.lastUpdatedAt);
+
   return (
     <div className="space-y-4 pb-24">
       {section === 'menu' ? (
-        <div className="divide-y divide-slate-700/70 rounded-2xl bg-[#2c3148] border border-slate-700/60 overflow-hidden">
+        <div className="space-y-4">
+          {/* Card de Status Offline & Botão Atualizar Cache Offline */}
+          <div className="p-4 rounded-2xl bg-[#2c3148] border border-slate-700/70 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2.5">
+                <div
+                  className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${
+                    isOnline
+                      ? 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/30'
+                      : 'bg-amber-500/15 text-amber-300 border border-amber-500/30'
+                  }`}
+                >
+                  {isOnline ? <Wifi className="w-4 h-4" /> : <WifiOff className="w-4 h-4" />}
+                </div>
+                <div>
+                  <div className="flex items-center gap-2">
+                    <h3 className="text-sm font-extrabold text-white">Modo Offline (PWA)</h3>
+                    <span
+                      className={`text-[10px] uppercase font-extrabold px-2 py-0.5 rounded-full border ${
+                        isOnline
+                          ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                          : 'bg-amber-500/20 text-amber-200 border-amber-500/40'
+                      }`}
+                    >
+                      {isOnline ? 'Online' : 'Offline'}
+                    </span>
+                  </div>
+                  <p className="text-xs text-slate-300 mt-0.5">
+                    {portableMode
+                      ? 'Arquivo Portátil 100% Offline (CSS, JS e imagens embutidos).'
+                      : effectiveOfflineStatus?.ready
+                      ? `Cache pronto: ${effectiveOfflineStatus.cachedCount}/${effectiveOfflineStatus.totalExpected} arquivos • ${effectiveOfflineStatus.cachedImagesCount}/${effectiveOfflineStatus.expectedImagesCount} imagens das provas.`
+                      : effectiveOfflineStatus?.supported === false
+                      ? 'Service Worker indisponível neste navegador.'
+                      : 'Sincronizando arquivos para uso sem internet...'}
+                  </p>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                onClick={handleRefreshOfflineCache}
+                disabled={refreshingCache}
+                className="w-full sm:w-auto px-3.5 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-60 text-slate-950 font-extrabold text-xs flex items-center justify-center gap-1.5 transition-colors shadow-sm"
+              >
+                {refreshingCache ? (
+                  <RefreshCw className="w-4 h-4 animate-spin" />
+                ) : (
+                  <HardDriveDownload className="w-4 h-4" />
+                )}
+                <span>{refreshingCache ? 'Atualizando Cache...' : 'Atualizar Cache Offline'}</span>
+              </button>
+            </div>
+
+            {formattedLastSync && !portableMode && (
+              <p className="text-[11px] text-slate-400">
+                Última atualização do cache offline: <span className="text-slate-200 font-semibold">{formattedLastSync}</span>
+                {effectiveOfflineStatus?.buildVersion && effectiveOfflineStatus.buildVersion !== '__VERTICE_BUILD_VERSION__'
+                  ? ` • Versão ${effectiveOfflineStatus.buildVersion}`
+                  : ''}
+              </p>
+            )}
+
+            {cacheFeedback && (
+              <div
+                className={`p-2.5 rounded-xl border text-xs font-medium flex items-start gap-2 ${
+                  cacheFeedback.tone === 'success'
+                    ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-200'
+                    : cacheFeedback.tone === 'warning'
+                    ? 'bg-amber-500/10 border-amber-500/30 text-amber-200'
+                    : 'bg-rose-500/10 border-rose-500/30 text-rose-200'
+                }`}
+              >
+                {cacheFeedback.tone === 'success' ? (
+                  <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                ) : (
+                  <AlertCircle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                )}
+                <span>{cacheFeedback.text}</span>
+              </div>
+            )}
+          </div>
+
+          <div className="divide-y divide-slate-700/70 rounded-2xl bg-[#2c3148] border border-slate-700/60 overflow-hidden">
           {menuItems.map(it => {
             const Icon = it.icon;
             return (
@@ -295,6 +435,7 @@ export default function MoreHubTab({
               </button>
             );
           })}
+          </div>
         </div>
       ) : (
         <>

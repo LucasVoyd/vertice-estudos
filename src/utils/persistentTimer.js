@@ -96,7 +96,14 @@ export function formatHHMMSS(totalSeconds) {
 // --- SERVICE WORKER & NOTIFICAÇÕES NATIVAS ANDROID/PWA ---
 
 export async function registerVerticeServiceWorker() {
-  if (typeof window === 'undefined' || !('serviceWorker' in navigator)) return null;
+  if (
+    typeof window === 'undefined' ||
+    !('serviceWorker' in navigator) ||
+    window.__VERTICE_PORTABLE_OFFLINE__ === true ||
+    window.location?.protocol === 'file:'
+  ) {
+    return null;
+  }
   try {
     const reg = await navigator.serviceWorker.register('./sw.js', { scope: './' });
     return reg;

@@ -15,7 +15,8 @@ import {
   Check,
   ChevronDown,
   UserPlus,
-  Trash2
+  Trash2,
+  WifiOff
 } from 'lucide-react';
 import {
   loadAppState,
@@ -37,6 +38,7 @@ import {
   requestScreenWakeLock,
   releaseScreenWakeLock
 } from './utils/persistentTimer';
+import { getOfflineCacheStatus, isPortableOfflineMode } from './utils/offlineManager';
 import { loadActiveSimuladoAttempts } from './utils/simuladosStore';
 import HomeDashboardTab from './components/HomeDashboardTab';
 import EditalVerticalTab from './components/EditalVerticalTab';
@@ -81,6 +83,11 @@ export default function App() {
   };
   const [addingProfile, setAddingProfile] = useState(false);
   const [newProfileName, setNewProfileName] = useState('');
+  const [isOnline, setIsOnline] = useState(() =>
+    typeof navigator !== 'undefined' ? navigator.onLine !== false : true
+  );
+  const [offlineStatus, setOfflineStatus] = useState(null);
+  const portableMode = isPortableOfflineMode();
   const profileMenuRef = useRef(null);
 
   useEffect(() => {
@@ -178,9 +185,45 @@ export default function App() {
     });
   };
 
-  // Registra o Service Worker do PWA ao iniciar
+  // Registra o Service Worker do PWA e acompanha conectividade + status do cache offline
   useEffect(() => {
-    registerVerticeServiceWorker();
+    let mounted = true;
+
+    const syncOfflineStatus = async () => {
+      const status = await getOfflineCacheStatus();
+      if (mounted) setOfflineStatus(status);
+    };
+
+    registerVerticeServiceWorker().then(() => {
+      syncOfflineStatus();
+    });
+
+    const handleOnline = () => {
+      setIsOnline(true);
+      syncOfflineStatus();
+    };
+    const handleOffline = () => {
+      setIsOnline(false);
+      syncOfflineStatus();
+    };
+    const handleControllerChange = () => {
+      syncOfflineStatus();
+    };
+
+    window.addEventListener('online', handleOnline);
+    window.addEventListener('offline', handleOffline);
+    if ('serviceWorker' in navigator && !isPortableOfflineMode()) {
+      navigator.serviceWorker.addEventListener('controllerchange', handleControllerChange);
+    }
+
+    return () => {
+      mounted = false;
+      window.removeEventListener('online', handleOnline);
+      window.removeEventListener('offline', handleOffline);
+      if ('serviceWorker' in navigator && !isPortableOfflineMode()) {
+        navigator.serviceWorker.removeEventListener('controllerchange', handleControllerChange);
+      }
+    };
   }, []);
 
   // Salva imediatamente qualquer mudança de estado do cronômetro no localStorage
@@ -831,6 +874,27 @@ export default function App() {
         </div>
       </header>
 
+      {/* Indicador global de status offline */}
+      {!isOnline && (
+        <div className="bg-amber-500/15 border-b border-amber-500/30 px-4 py-1.5">
+          <div className="max-w-2xl mx-auto flex items-center justify-between gap-2 text-[11px] sm:text-xs font-semibold text-amber-200">
+            <div className="flex items-center gap-2 min-w-0">
+              <WifiOff className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+              <span className="truncate">
+                {portableMode
+                  ? 'Modo Portátil 100% Offline — arquivo único salvo no aparelho'
+                  : 'Modo Offline ativo — app, questões e imagens rodando do cache local'}
+              </span>
+            </div>
+            {offlineStatus?.ready && (
+              <span className="shrink-0 px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[10px] font-bold">
+                Cache OK
+              </span>
+            )}
+          </div>
+        </div>
+      )}
+
       {/* Main Container */}
       <main className="flex-1 w-full max-w-2xl mx-auto px-3.5 sm:px-5 pt-4">
         {activeTab === 'inicio' && (
@@ -1013,6 +1077,9 @@ export default function App() {
           <MoreHubTab
             state={state}
             plan={currentPlan}
+            isOnline={isOnline}
+            offlineStatus={offlineStatus}
+            onOfflineStatusChange={setOfflineStatus}
             onNavigateTab={tab => navigateFromTab('mais', tab)}
             onSelectPlan={id => {
               setState(prev => ({ ...prev, selectedPlanId: id }));

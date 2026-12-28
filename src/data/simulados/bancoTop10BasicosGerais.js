@@ -62,7 +62,7 @@ export const QUESTS_TOP10_BASICOS_GERAIS = [
     year: 2026,
     origem: "Simulado Top 10 Selecon CMC 2026",
     sourceType: "Inédita Nível Top 10 (Padrão Selecon 2026)",
-    enunciado: "Em estudos contemporâneos de língua portuguesa frequentemente cobrados em provas de nível médio e superior, distingue-se \"norma-padrão\" de \"variedade culta real\". Assinale a afirmativa que retrata com rigor linguístico essa distinção e o fenômeno do preconceito linguístico:",
+    enunciado: "Em estudos contemporâneos de língua portuguesa, distingue-se \"norma-padrão\" de \"variedade culta real\". Assinale a afirmativa que retrata com rigor linguístico essa distinção e o fenômeno do preconceito linguístico:",
     options: [
       "A norma-padrão coincide integralmente com a fala cotidiana espontânea de falantes universitários, não havendo discrepância quanto à colocação pronominal.",
       "As variedades estigmatizadas surgem pela corrupção aleatória das regras da gramática normativa, carecendo de lógica morfossintática própria.",

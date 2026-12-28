@@ -20,6 +20,8 @@ import { QUESTS_TOP10_LEGISLACAO_CUIABA } from './bancoTop10LegislacaoCuiaba.js'
 import { QUESTS_TOP10_ESP_A } from './bancoTop10EspecificosA.js';
 import { QUESTS_TOP10_ESP_B } from './bancoTop10EspecificosB.js';
 import { QUESTS_TOP10_ESP_C } from './bancoTop10EspecificosC.js';
+import { QUESTS_SELECON_DNA_SIM_07, TEMA_DISCURSIVO_05 } from './seleconDnaSimulado07.js';
+import { QUESTS_SELECON_DNA_LACUNAS } from './seleconDnaLacunasTatico.js';
 import { buildOfficialTecnicoLegislativoSubjects } from '../editalCmc2026Oficial.js';
 
 export const OFFICIAL_CMC_SUBJECTS = buildOfficialTecnicoLegislativoSubjects();
@@ -260,7 +262,12 @@ function normalizeQuestion(q) {
     topicCode: topic.number || '',
     topicTitle: topic.label || q.topicLabel || topic.name || 'Conteúdo Programático Oficial CMC 2026',
     isRealSelecon: isReal,
-    badgeLabel: isReal ? 'Questão Real Selecon' : 'Inédita Padrão Selecon CMC 2026'
+    isDnaFielSelecon: Boolean(q.isDnaFielSelecon),
+    badgeLabel: isReal
+      ? 'Questão Real Selecon'
+      : q.isDnaFielSelecon
+      ? 'DNA Fiel Selecon • Anti-Dedução'
+      : 'Inédita Padrão Selecon CMC 2026'
   };
 }
 
@@ -282,6 +289,8 @@ const NORM_TOP10_LEG = QUESTS_TOP10_LEGISLACAO_CUIABA.map(normalizeQuestion);
 const NORM_TOP10_ESP_A = QUESTS_TOP10_ESP_A.map(normalizeQuestion);
 const NORM_TOP10_ESP_B = QUESTS_TOP10_ESP_B.map(normalizeQuestion);
 const NORM_TOP10_ESP_C = QUESTS_TOP10_ESP_C.map(normalizeQuestion);
+const NORM_DNA_SIM_07 = QUESTS_SELECON_DNA_SIM_07.map(normalizeQuestion);
+const NORM_DNA_LACUNAS = QUESTS_SELECON_DNA_LACUNAS.map(normalizeQuestion);
 
 function pickEvenlySpacedIndices(total, count) {
   const picked = new Set();
@@ -331,7 +340,7 @@ export const QUESTIONS_SIMULADO_04 = [
   ...NORM_ESP_4
 ];
 
-// Banco Completo Unificado (Nível Médio • Trava Estrita Edital Retificado CMC 2026)
+// Banco Completo Unificado (1.000 questões • Nível Médio • Trava Estrita Edital Retificado CMC 2026)
 export const ALL_SIMULADO_QUESTIONS = [
   ...NORM_PROVA_2021,
   ...QUESTIONS_SIMULADO_01,
@@ -346,7 +355,9 @@ export const ALL_SIMULADO_QUESTIONS = [
   ...NORM_TOP10_LEG,
   ...NORM_TOP10_ESP_A,
   ...NORM_TOP10_ESP_B,
-  ...NORM_TOP10_ESP_C
+  ...NORM_TOP10_ESP_C,
+  ...NORM_DNA_SIM_07,
+  ...NORM_DNA_LACUNAS
 ];
 
 // ============================================================================
@@ -444,7 +455,8 @@ Parágrafo 4 (Conclusão - linhas 24 a 30): Fechar unindo a excelência document
 Parágrafo 2 (Desenvolvimento I - linhas 8 a 15): Explicar a integração entre PPA (planejamento quadrienal), LDO (metas e prioridades anuais) e LOA (previsão de receitas e fixação de despesas), ressaltando o controle prévio das comissões e a vedação ao desvio de finalidade orçamentária.
 Parágrafo 3 (Desenvolvimento II - linhas 16 a 23): Tratar do controle externo (art. 31 CF/88 — parecer prévio do TCE-MT superável apenas por 2/3 dos Vereadores) e do controle interno aplicado aos estágios da despesa (empenho prévio, liquidação rigorosa mediante prova documental e pagamento regular).
 Parágrafo 4 (Conclusão - linhas 24 a 30): Concluir reforçando que a conformidade orçamentária (inclusive o teto do art. 29-A e da LRF) aliada à capacitação dos servidores efetivos assegura transparência e eficiência à gestão cuiabana.`
-  }
+  },
+  disc_05: TEMA_DISCURSIVO_05
 };
 
 const QUESTIONS_LEGISLACAO_CUIABA = ALL_SIMULADO_QUESTIONS.filter(
@@ -527,6 +539,36 @@ export const SIMULADOS_CATALOG = [
     discursiva: PROVA_DISCURSIVA_CMC_2021,
     description: 'Caderno oficial aplicado em 29/08/2021 pelo Instituto Selecon (com as 4 figuras originais da prova — ícones Win10, planilha Excel, manchete e mapa da Ferrogrão), corrigido pelo Gabarito Oficial Definitivo (mudança pós-recurso na Q44) e filtrado para o Edital Retificado 2026 (excluídas Q49, Q50 e Q51 sobre Contratos Administrativos) + Prova Discursiva original.',
     questions: NORM_PROVA_2021
+  },
+  {
+    id: 'sim_oficial_07_dna',
+    code: 'SIMULADO OFICIAL #07 (DNA SELECON)',
+    title: '7º Simulado Oficial Completo CMC 2026 — Clone Fiel DNA Selecon (Anti-Dedução)',
+    subtitle: 'Calibrado pela psicometria real da Prova CMC 2021 (70 questões simétricas + Discursiva • 100,00 pts)',
+    category: 'oficial_70',
+    badge: 'Novo • DNA Fiel Selecon • 70q',
+    badgeColor: 'emerald',
+    durationMinutes: 270,
+    totalPoints: 100,
+    minPassPoints: 50,
+    discursiva: PROVA_DISCURSIVA_TEMAS.disc_05,
+    description: 'Simulado inédito calibrado rigorosamente na assinatura real da banca Instituto Selecon: 100% de enunciados de completamento direto, alternativas curtas e simétricas do mesmo campo semântico (lenRatio 0,98), matrizes combinatórias 2×2 ("respectivamente:"), zero termos caricatos e distribuição não-cíclica de gabaritos. Inclui Tema Discursivo #05 (Ouvidoria, Prioridade e Redação Oficial).',
+    questions: NORM_DNA_SIM_07
+  },
+  {
+    id: 'sim_dna_lacunas_42',
+    code: 'BATERIA ANTI-DEDUÇÃO #08',
+    title: 'Bateria Tática DNA Fiel Selecon — Fechamento de Lacunas & Matrizes 2×2 (42 Questões)',
+    subtitle: 'Reforço cirúrgico nos subtópicos raros de Hist./Geo. MT, Pontuação, RLM, Legislação e Específicos (54,00 pts)',
+    category: 'tatico',
+    badge: 'Novo • Anti-Dedução • 42q',
+    badgeColor: 'cyan',
+    durationMinutes: 140,
+    totalPoints: 54,
+    minPassPoints: 27,
+    discursiva: null,
+    description: 'Caderno cirúrgico com 42 questões inéditas no estilo seco e simétrico da Selecon (20 de Hist./Geo. MT fechando subtópicos com pouca amostragem, 6 de Básicos/Gerais e 16 de Conhecimentos Específicos peso 1,75) para treinar conhecimento real sem pistas de tamanho ou redação.',
+    questions: NORM_DNA_LACUNAS
   },
   {
     id: 'sim_oficial_01',
@@ -893,6 +935,10 @@ export function buildCustomQuestionNotebook(filters = {}, questionHistory = {}) 
     pool = pool.filter((q) => q.isRealSelecon);
   } else if (sourceFilter === 'ineditas_only') {
     pool = pool.filter((q) => !q.isRealSelecon);
+  } else if (sourceFilter === 'dna_fiel') {
+    pool = pool.filter((q) => q.isRealSelecon || q.isDnaFielSelecon);
+  } else if (sourceFilter === 'dna_ineditas') {
+    pool = pool.filter((q) => q.isDnaFielSelecon);
   }
 
   if (statusFilter === 'unanswered') {

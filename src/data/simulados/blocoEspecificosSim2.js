@@ -35,9 +35,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "enunciado": "Nos termos do Art. 37, inciso XIX da Constituição Federal, somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação. Sobre o regime jurídico das Autarquias, assinale a afirmativa correta:",
     "alternativas": [
       "A extinção de uma autarquia municipal pode ser realizada por simples portaria do Secretário de Fazenda, em homenagem ao princípio da simetria das formas.",
-      "As autarquias possuem personalidade jurídica de direito privado, têm fins lucrativos comerciais e seus bens podem ser livremente penhorados para pagamento de dívidas trabalhistas, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
-      "As autarquias estão sujeitas à subordinação hierárquica estrita em relação à Secretaria Municipal a que estão vinculadas, cabendo recurso hierárquico próprio automático de qualquer ato de seu dirigente, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
-      "As autarquias são pessoas jurídicas de direito público interno, criadas diretamente por lei específica para o desempenho de atividades típicas de Estado, gozando de imunidade tributária recíproca sobre patrimônio, renda e serviços vinculados às suas finalidades essenciais, impenhorabilidade de seus bens e prazos processuais em dobro."
+      "As autarquias possuem personalidade jurídica de direito privado, têm fins lucrativos comerciais e seus bens podem ser livremente penhorados para pagamento de dívidas trabalhistas.",
+      "As autarquias estão sujeitas à subordinação hierárquica estrita em relação à Secretaria Municipal a que estão vinculadas, cabendo recurso hierárquico próprio automático de qualquer ato de seu dirigente.",
+      "As autarquias são pessoas jurídicas de direito público criadas por lei específica, com imunidade tributária recíproca, bens impenhoráveis e prazos processuais em dobro."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Autarquia é pessoa jurídica de direito público criada DIRETAMENTE por lei específica (e só pode ser extinta por outra lei específica — princípio do paralelismo/simetria das formas). Goza das prerrogativas da Fazenda Pública: bens públicos impenhoráveis (regime de precatórios — Art. 100 da CF), imunidade tributária recíproca (Art. 150, § 2º da CF) e prazo em dobro em juízo (Art. 183 do CPC). Não há hierarquia entre Administração Direta e Autarquia, mas apenas vinculação/tutela/controle finalístico."
@@ -99,7 +99,7 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "alternativas": [
       "obrigam o servidor que trabalhou regularmente durante os três meses a devolver toda a remuneração alimentar recebida, mesmo tendo agido de boa-fé.",
       "são todos automaticamente nulos perante os cidadãos de boa-fé, obrigando todos os munícipes a devolverem as certidões e pagarem multa.",
-      "são preservados e considerados válidos perante os terceiros de boa-fé, em homenagem aos princípios da segurança jurídica, da proteção da confiança e da imputação volitiva ao Estado, além de o agente fazer jus à percepção dos vencimentos pelos dias efetivamente trabalhados.",
+      "são preservados e considerados válidos perante terceiros de boa-fé pela segurança jurídica, assegurado ao agente o pagamento pelos dias efetivamente trabalhados.",
       "dependem de ratificação judicial individualizada em ação declaratória proposta por cada cidadão atendido pela repartição pública."
     ],
     "gabarito": "C",
@@ -119,9 +119,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "enunciado": "Com fundamento direto nos princípios constitucionais da moralidade, da impessoalidade, da eficiência e da isonomia (Art. 37, caput da CF/88), o Supremo Tribunal Federal editou a Súmula Vinculante nº 13. Segundo o entendimento vinculante do STF sobre o nepotismo na Administração Pública, é correto afirmar que:",
     "alternativas": [
       "Cônjuges e filhos de vereadores ficam proibidos de tomar posse em cargo efetivo mesmo quando aprovados dentro das vagas em concurso público de provas e títulos.",
-      "A proibição do nepotismo depende da aprovação prévia de lei específica em cada Município, sendo lícita a nomeação de irmãos e sobrinhos para cargos em comissão na Câmara Municipal enquanto não houver lei local proibitiva, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
-      "A vedação ao nepotismo abrange parentes colaterais até o 4º grau (primos), mas permite livremente o chamado \"nepotismo cruzado\" entre a Câmara Municipal e a Prefeitura, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato.",
-      "A nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o 3º (terceiro) grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança, ou ainda de função gratificada na Administração Pública direta e indireta em qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas, viola a Constituição Federal."
+      "A proibição do nepotismo depende da aprovação prévia de lei específica em cada Município, sendo lícita a nomeação de irmãos e sobrinhos para cargos em comissão na Câmara Municipal enquanto não houver lei local proibitiva.",
+      "A vedação ao nepotismo abrange parentes colaterais até o 4º grau (primos), mas permite livremente o chamado \"nepotismo cruzado\" entre a Câmara Municipal e a Prefeitura.",
+      "A nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade até o 3º grau, inclusive mediante designações recíprocas, para cargo em comissão, confiança ou função gratificada na Administração direta ou indireta viola a Constituição Federal."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. A Súmula Vinculante nº 13 do STF: 1) Independe de lei formal (decorre diretamente do Art. 37 da CF: moralidade e impessoalidade); 2) Proíbe a nomeação para cargos em comissão/funções de confiança de cônjuge, companheiro ou parente (em linha reta, colateral ou por afinidade) até o 3º GRAU (pais, filhos, avós, netos, irmãos, tios, sobrinhos, sogros, genros, noras, cunhados — primos são 4º grau, não entram na regra geral salvo fraude/troca de favores); 3) Veda também o nepotismo cruzado; 4) Não se aplica a cargos de provimento efetivo providos por concurso público."
@@ -223,9 +223,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "O Controle da Administração Pública garante que a atuação estatal respeite a legalidade e o interesse público. Quanto ao órgão que o exerce, ao momento em que se realiza e ao aspecto controlado, assinale a afirmativa correta:",
     "alternativas": [
-      "O Poder Judiciário, quando provocado, exerce controle externo de legalidade e legitimidade sobre os atos administrativos de qualquer dos Poderes, podendo anular atos ilegais ou abusivos, mas sendo-lhe vedado substituir o administrador no juízo de conveniência e oportunidade de um ato discricionário legítimo.",
-      "O Poder Judiciário pode agir de ofício, sem que ninguém proponha ação judicial, para revogar leis e atos administrativos da Câmara Municipal, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
-      "No ordenamento jurídico brasileiro vigora a regra geral da \"instância administrativa de curso forçado\", sendo proibido ao cidadão ingressar no Poder Judiciário antes de esgotar todos os recursos administrativos na Câmara, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato.",
+      "O Judiciário exerce controle externo de legalidade sobre atos ilegais ou abusivos, vedado substituir o administrador no mérito discricionário legítimo.",
+      "O Poder Judiciário pode agir de ofício, sem que ninguém proponha ação judicial, para revogar leis e atos administrativos da Câmara Municipal.",
+      "No ordenamento jurídico brasileiro vigora a regra geral da \"instância administrativa de curso forçado\", sendo proibido ao cidadão ingressar no Poder Judiciário antes de esgotar todos os recursos administrativos na Câmara.",
       "O controle prévio (ou preventivo) inexiste no Direito brasileiro, só podendo o controle ocorrer após a consumação do dano."
     ],
     "gabarito": "A",
@@ -244,9 +244,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "origem": "Prova Real Selecon (Adaptada c/c Art. 74 CF/88)",
     "enunciado": "[Instituto Selecon]\nNos termos do Art. 74 da Constituição Federal e dos estatutos funcionais, os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno. Acerca do dever dos responsáveis pelo controle interno e da legitimidade para denunciar irregularidades perante o Tribunal de Contas, é correto afirmar que:",
     "alternativas": [
-      "Caso o controlador interno omita dolosamente uma fraude ao Tribunal de Contas, sua responsabilidade será meramente moral, não havendo previsão de responsabilidade solidária, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
+      "Caso o controlador interno omita dolosamente uma fraude ao Tribunal de Contas, sua responsabilidade será meramente moral, não havendo previsão de responsabilidade solidária.",
       "Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas, sob pena de responsabilidade solidária.",
-      "Apenas o Ministério Público e os Vereadores possuem legitimidade constitucional para apresentar denúncia ao Tribunal de Contas do Estado, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
+      "Apenas o Ministério Público e os Vereadores possuem legitimidade constitucional para apresentar denúncia ao Tribunal de Contas do Estado.",
       "O servidor público tem o dever de cumprir toda e qualquer ordem de seu superior hierárquico, mesmo quando manifestamente ilegal."
     ],
     "gabarito": "B",
@@ -267,7 +267,7 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "alternativas": [
       "Na ação regressiva do Município contra o servidor causador do dano, a obrigação de reparar o dano extingue-se com a morte do servidor, não podendo ser cobrada dos herdeiros nem mesmo no limite da herança.",
       "A absolvição criminal do servidor por mera \"insuficiência de provas\" impede automaticamente que a Administração aplique qualquer penalidade disciplinar residual.",
-      "Na omissão genérica do Estado, aplica-se a teoria da \"culpa do serviço\", exigindo-se a demonstração de que o serviço público não funcionou, funcionou mal ou funcionou atrasado; ademais, as instâncias civil, penal e administrativa são, em regra, independentes, só vinculando as demais a absolvição criminal que reconheça a inexistência do fato ou negue a autoria.",
+      "Na omissão genérica exige-se culpa do serviço; a absolvição criminal por inexistência do fato ou negativa de autoria vincula as esferas civil e administrativa.",
       "As empresas privadas que prestam atividades puramente econômicas em regime de livre concorrência respondem objetivamente nos termos do Art. 37, § 6º da Constituição."
     ],
     "gabarito": "C",
@@ -286,10 +286,10 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "No âmbito do Controle Administrativo provocado pelo administrado ou pelo servidor público, destacam-se os instrumentos da Representação, da Reclamação Administrativa, do Pedido de Reconsideração e do Recurso Hierárquico. Assinale a alternativa que diferencia corretamente o \"Pedido de Reconsideração\" do \"Recurso Hierárquico Próprio\":",
     "alternativas": [
-      "Para interpor recurso administrativo no serviço público, o servidor é obrigado a depositar previamente em dinheiro o valor equivalente a dez salários mínimos (depósito recursal obrigatório), ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
-      "O Pedido de Reconsideração é julgado pelo Tribunal de Justiça, enquanto o Recurso Hierárquico Próprio é julgado pelo Prefeito sobre atos internos da Mesa da Câmara, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
+      "Para interpor recurso administrativo no serviço público, o servidor é obrigado a depositar previamente em dinheiro o valor equivalente a dez salários mínimos (depósito recursal obrigatório).",
+      "O Pedido de Reconsideração é julgado pelo Tribunal de Justiça, enquanto o Recurso Hierárquico Próprio é julgado pelo Prefeito sobre atos internos da Mesa da Câmara.",
       "O Recurso Hierárquico Impróprio independe de previsão legal expressa e pode ser interposto perante qualquer autarquia de outro Estado.",
-      "O Pedido de Reconsideração é dirigido à mesma autoridade que expediu o ato impugnado para que ela própria o reexamine, ao passo que o Recurso Hierárquico Próprio é dirigido à autoridade ou instância imediatamente superior dentro do mesmo órgão ou estrutura em que se integra a autoridade recorrida."
+      "O Pedido de Reconsideração é dirigido à mesma autoridade que expediu o ato; o Recurso Hierárquico Próprio vai à instância imediatamente superior."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Distinção clássica: 1) Pedido de Reconsideração: dirigido à MESMA autoridade que praticou o ato; 2) Recurso Hierárquico Próprio: dirigido à autoridade SUPERIOR dentro do mesmo órgão (decorre da hierarquia, independe de lei específica); 3) Recurso Hierárquico Impróprio: dirigido a autoridade de outro órgão/ente não integrado na mesma hierarquia (ex: recurso de ato de autarquia para o Ministério/Secretaria supervisora — exige previsão legal expressa!); 4) Súmula Vinculante nº 21 do STF: \"É inconstitucional a exigência de depósito ou arrolamento prévios de dinheiro ou bens para admissibilidade de recurso administrativo\"."
@@ -307,10 +307,10 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Assinale a alternativa que relaciona corretamente o remédio constitucional previsto no Art. 5º da Constituição Federal à sua hipótese específica de cabimento:",
     "alternativas": [
-      "Conceder-se-á \"Habeas Data\" para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, ou para a retificação de dados.",
+      "Conceder-se-á Habeas Data para conhecer ou retificar informações relativas à pessoa do impetrante em bancos governamentais ou públicos.",
       "Conceder-se-á \"Habeas Corpus\" para proteger direito líquido e certo de pessoa jurídica contra cobrança indevida de imposto municipal.",
-      "O \"Mandado de Segurança Coletivo\" só pode ser impetrado pelo Presidente da República, sendo vedada sua impetração por partido político, organização sindical ou associação, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
-      "O \"Habeas Data\" é a ação cabível para obter acesso a informações gerais sobre contratos administrativos de terceiros na Câmara Municipal, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa."
+      "O \"Mandado de Segurança Coletivo\" só pode ser impetrado pelo Presidente da República, sendo vedada sua impetração por partido político, organização sindical ou associação.",
+      "O \"Habeas Data\" é a ação cabível para obter acesso a informações gerais sobre contratos administrativos de terceiros na Câmara Municipal."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Literalidade do Art. 5º, incisos LXXI (Mandado de Injunção — falta de norma regulamentadora / omissão inconstitucional) e LXXII (Habeas Data — acesso ou retificação de dados PESSOAIS do próprio impetrante; para informações gerais ou de interesse coletivo negadas, cabe Mandado de Segurança, não Habeas Data!). Em C, o Mandado de Segurança Coletivo (Art. 5º, LXX) pode ser impetrado por: a) partido político com representação no Congresso Nacional; b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano."
@@ -329,9 +329,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "enunciado": "Acerca dos Direitos Sociais previstos nos artigos 6º a 11 da Constituição Federal e daqueles estendidos aos servidores públicos ocupantes de cargo efetivo (Art. 39, § 3º da CF/88), assinale a afirmativa correta:",
     "alternativas": [
       "O servidor público civil é proibido de associar-se a sindicato e não possui direito constitucional de greve.",
-      "São direitos sociais expressos no Art. 6º da Constituição a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos desamparados.",
-      "A Constituição Federal adota a pluralidade sindical irrestrita, permitindo a criação de cinco sindicatos da mesma categoria no mesmo bairro, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
-      "O décimo terceiro salário, o gozo de férias anuais remuneradas com pelo menos um terço a mais do que o salário normal e a licença-maternidade não se aplicam aos servidores públicos estatutários, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa."
+      "Educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social e assistência aos desamparados.",
+      "A Constituição Federal adota a pluralidade sindical irrestrita, permitindo a criação de cinco sindicatos da mesma categoria no mesmo bairro.",
+      "O décimo terceiro salário, o gozo de férias anuais remuneradas com pelo menos um terço a mais do que o salário normal e a licença-maternidade não se aplicam aos servidores públicos estatutários."
     ],
     "gabarito": "B",
     "explicacao": "Gabarito: B. O Art. 6º elenca os direitos sociais fundamentais (incluindo alimentação, moradia e transporte, inseridos por emendas constitucionais). O Art. 8º, II consagra a UNICIDADE SINDICAL (base mínima de 1 Município). O Art. 37, VI e VII assegura ao servidor público civil o direito à livre associação sindical e o direito de greve (exercido nos termos e limites definidos em lei específica). E o Art. 39, § 3º estende aos servidores efetivos direitos do Art. 7º como 13º salário, férias + 1/3, licença-maternidade/paternidade, hora extra (+50%), adicional noturno e salário-família."
@@ -351,7 +351,7 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "alternativas": [
       "Caso um concurso seja aberto com validade inicial de 1 (um) ano, ele poderá ser prorrogado por mais 2 (dois) anos.",
       "O prazo de validade do concurso público é obrigatoriamente de 4 (quatro) anos iniciais, podendo ser prorrogado indefinidamente por decreto legislativo.",
-      "O prazo de validade do concurso público será de até 2 (dois) anos, prorrogável uma vez, por igual período; durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira.",
+      "Validade de até 2 anos, prorrogável uma vez por igual período, com prioridade de convocação sobre novos concursados durante o prazo.",
       "A não observância da exigência constitucional de aprovação prévia em concurso público para investidura em cargo efetivo gera apenas multa administrativa, mantendo-se válida a contratação perpétua do agente."
     ],
     "gabarito": "C",
@@ -370,10 +370,10 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "O Art. 37, inciso XI da Constituição Federal estabelece os limites máximos (tetos remuneratórios) para a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da Administração direta, autárquica e fundacional. No âmbito do Município de Cuiabá (incluindo os servidores da Câmara Municipal) e no âmbito dos Estados, o subteto remuneratório corresponde, respectivamente:",
     "alternativas": [
-      "As parcelas de caráter indenizatório previstas em lei (como diárias de viagem e ajuda de custo) são obrigatoriamente computadas para efeito dos limites do teto remuneratório, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
+      "As parcelas de caráter indenizatório previstas em lei (como diárias de viagem e ajuda de custo) são obrigatoriamente computadas para efeito dos limites do teto remuneratório.",
       "No Município, o teto dos servidores da Câmara Municipal é o subsídio do Ministro do Supremo Tribunal Federal, superior ao do Prefeito.",
-      "Os acréscimos pecuniários percebidos por servidor público podem ser computados e acumulados para fins de concessão de acréscimos ulteriores (\"efeito cascata\" ou \"repicão\"), independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato.",
-      "No Município, o teto remuneratório é o subsídio do Prefeito Municipal; nos Estados e no Distrito Federal, o subteto é o subsídio mensal do Governador no âmbito do Poder Executivo, o subsídio dos Deputados Estaduais e Distritais no âmbito do Poder Legislativo e o subsídio dos Desembargadores do Tribunal de Justiça no âmbito do Poder Judiciário."
+      "Os acréscimos pecuniários percebidos por servidor público podem ser computados e acumulados para fins de concessão de acréscimos ulteriores (\"efeito cascata\" ou \"repicão\").",
+      "No Município, subsídio do Prefeito; nos Estados, Governador (Executivo), Deputados (Legislativo) e Desembargadores do TJ (Judiciário)."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Regras de ouro do Art. 37, XI, XIV e § 11 da CF/88: 1) No Município, o teto geral (tanto para o Executivo quanto para os servidores da Câmara Municipal!) é o subsídio do PREFEITO (nota: para os Vereadores, o subsídio tem limite específico no Art. 29, VI — até 75% do subsídio dos Deputados Estaduais nas capitais com mais de 500 mil habitantes); 2) É VEDADO o efeito cascata/repicão (inc. XIV); 3) Não serão computadas, para efeito dos limites remuneratórios do teto, as parcelas de caráter INDENIZATÓRIO previstas em lei (§ 11)."
@@ -435,7 +435,7 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "alternativas": [
       "Na fase do \"Pequeno Expediente\", são votadas em definitivo as Emendas à Lei Orgânica e a Lei Orçamentária Anual sem prévia inclusão na Ordem do Dia.",
       "Durante a convocação extraordinária, cada vereador faz jus ao recebimento de dois subsídios extras a título de \"jeton de convocação\".",
-      "Na sessão legislativa extraordinária, a Câmara Municipal somente deliberará sobre a matéria para a qual foi especificamente convocada, sendo vedado o pagamento de parcela indenizatória em razão da convocação extraordinária; além disso, a \"Ordem do Dia\" é a fase da sessão destinada à discussão e votação das proposições em pauta.",
+      "Na sessão extraordinária só se delibera sobre a matéria convocada, vedada indenização; a Ordem do Dia destina-se à discussão e votação.",
       "As Sessões Solenes destinam-se exclusivamente à votação de projetos de código tributário municipal."
     ],
     "gabarito": "C",
@@ -455,9 +455,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "enunciado": "No Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 08/2016), há atribuições colegiadas que pertencem à Mesa Diretora e atribuições unipessoais que competem ao Presidente da Câmara. Assinale a alternativa que apresenta corretamente essa repartição regimental:",
     "alternativas": [
       "A Mesa Diretora pode, por ato próprio e sem votação do Plenário, cassar o mandato do Prefeito Municipal.",
-      "Compete ao 2º Secretário promulgar isoladamente as Emendas à Lei Orgânica e vetar projetos de lei aprovados pelo Plenário, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
-      "Compete ao Prefeito Municipal nomear e exonerar os servidores efetivos e comissionados da estrutura interna da Câmara Municipal, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes.",
-      "Compete colegiadamente à Mesa Diretora propor projetos de resolução ou de lei que criem, transformem ou extingam cargos dos serviços administrativos da Câmara e fixem a respectiva remuneração, bem como promulgar as Emendas à Lei Orgânica."
+      "Compete ao 2º Secretário promulgar isoladamente as Emendas à Lei Orgânica e vetar projetos de lei aprovados pelo Plenário.",
+      "Compete ao Prefeito Municipal nomear e exonerar os servidores efetivos e comissionados da estrutura interna da Câmara Municipal.",
+      "Compete colegiadamente à Mesa propor criação ou extinção de cargos administrativos da Câmara e promulgar Emendas à Lei Orgânica."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Distinção clássica de Regimento Interno Legislativo: 1) Quem promulga EMENDAS À LEI ORGÂNICA é a MESA DIRETORA (colegiado); quem promulga RESOLUÇÕES e DECRETOS LEGISLATIVOS (e também leis cujo veto foi rejeitado e o Prefeito não promulgou em 48h) é o PRESIDENTE DA CÂMARA; 2) A iniciativa para criar/extinguir cargos e fixar vencimentos do quadro da Câmara é colegiada da Mesa Diretora."
@@ -475,9 +475,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Aplicando-se subsidiariamente e estatutariamente a Lei Complementar Municipal nº 93/2003 aos servidores efetivos de Cuiabá, assinale a alternativa que conceitua com precisão as formas de provimento denominadas \"Readaptação\", \"Reversão\" e \"Aproveitamento\":",
     "alternativas": [
-      "Readaptação é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental verificada em inspeção médica.",
-      "Readaptação é o retorno do servidor aposentado ao trabalho, enquanto Reversão é a punição disciplinar de rebaixamento salarial, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes.",
-      "Extinto o cargo ou declarada a sua desnecessidade, o servidor estável será demitido sem qualquer remuneração, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
+      "Readaptação é a investidura do servidor em cargo compatível com limitação física ou mental apurada em inspeção médica.",
+      "Readaptação é o retorno do servidor aposentado ao trabalho, enquanto Reversão é a punição disciplinar de rebaixamento salarial.",
+      "Extinto o cargo ou declarada a sua desnecessidade, o servidor estável será demitido sem qualquer remuneração.",
       "Na Readaptação por limitação de saúde, o servidor sofre redução obrigatória de 40% em seu vencimento básico."
     ],
     "gabarito": "A",
@@ -496,9 +496,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Dentre as espécies normativas primárias elaboradas pela Câmara Municipal de Cuiabá (Emendas à LOM, Leis Complementares, Leis Ordinárias, Decretos Legislativos e Resoluções), o \"Decreto Legislativo\" e a \"Resolução\" possuem em comum o fato de regularem matérias de competência exclusiva da Câmara e não se sujeitarem a sanção ou veto do Prefeito.\n\nA diferença técnica tradicionalmente estabelecida nos Regimentos Internos e na Lei Orgânica entre Decreto Legislativo e Resolução consiste em que:",
     "alternativas": [
-      "O Decreto Legislativo é editado pelo Prefeito Municipal para regulamentar leis tributárias, enquanto a Resolução é editada pelo Tribunal de Justiça, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes.",
-      "O Decreto Legislativo destina-se a regular matérias de competência exclusiva da Câmara que produzam efeitos predominantemente EXTERNOS, enquanto a Resolução regula matérias de caráter político-administrativo de efeitos predominantemente INTERNOS.",
-      "A Resolução exige sempre sanção do Prefeito Municipal, ao passo que o Decreto Legislativo é votado apenas pela Mesa Diretora sem passar pelo Plenário, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora.",
+      "O Decreto Legislativo é editado pelo Prefeito Municipal para regulamentar leis tributárias, enquanto a Resolução é editada pelo Tribunal de Justiça.",
+      "O Decreto Legislativo regula matérias exclusivas da Câmara de efeito externo; a Resolução regula matérias de efeito interno.",
+      "A Resolução exige sempre sanção do Prefeito Municipal, ao passo que o Decreto Legislativo é votado apenas pela Mesa Diretora sem passar pelo Plenário.",
       "Ambos exigem votação em três turnos por unanimidade dos vereadores."
     ],
     "gabarito": "B",
@@ -559,10 +559,10 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Quando o Técnico Legislativo assessora a redação de um projeto de lei que modifica dispositivos de uma lei municipal já existente, deve observar estritamente as regras de alteração de atos normativos previstas no Art. 12 da Lei Complementar nº 95/1998. De acordo com a referida norma de Técnica Legislativa:",
     "alternativas": [
-      "É vedada a renumeração de artigos e de unidades superiores ao artigo referidas no inciso V do art. 10, devendo-se utilizar, quando for necessário inserir novos artigos no corpo da lei, o mesmo número do artigo imediatamente anterior seguido de letras maiúsculas, em ordem alfabética, tantas quantas forem necessárias para identificar os acréscimos, além de identificar o artigo modificado com as letras \"(NR)\" ao final de seu texto.",
+      "Veda renumeração de artigos; novos artigos usam letras maiúsculas após o número anterior e alterações levam \"(NR)\" ao final.",
       "Sempre que um artigo for revogado no meio de uma lei, todos os artigos seguintes deverão ser renumerados para não deixar lacunas numéricas.",
-      "É permitido aproveitar o número de um artigo que já havia sido revogado anteriormente para inserir nele uma matéria totalmente nova e diversa, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora.",
-      "As alterações substanciais de um código municipal devem ser feitas sempre por meio de reprodução integral em cinco leis esparsas simultâneas, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes."
+      "É permitido aproveitar o número de um artigo que já havia sido revogado anteriormente para inserir nele uma matéria totalmente nova e diversa.",
+      "As alterações substanciais de um código municipal devem ser feitas sempre por meio de reprodução integral em cinco leis esparsas simultâneas."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Regras literais do Art. 12, alíneas \"b\", \"c\" e \"d\" da LC nº 95/1998: 1) É VEDADA a renumeração de artigos e unidades superiores (para não quebrar a jurisprudência e as remissões existentes); 2) É VEDADO o aproveitamento do número de dispositivo revogado, vetado ou declarado inconstitucional; 3) Para inserir novos artigos entre dispositivos existentes, usa-se o número anterior seguido de hífen e letra maiúscula (\"Art. 2º-A.\"); 4) Ao final do dispositivo alterado, coloca-se a sigla \"(NR)\"."
@@ -581,9 +581,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "enunciado": "Segundo o Manual de Redação da Presidência da República (3ª edição), o atributo da \"Impessoalidade\" na redação oficial decorre diretamente do Art. 37 da Constituição Federal e manifesta-se sob três prismas fundamentais: em relação ao emissor, ao receptor e ao próprio assunto/texto. Assinale a alternativa correta acerca desse atributo:",
     "alternativas": [
       "A impessoalidade exige que nenhum ofício contenha assinatura nem identificação do cargo do remetente, devendo todo expediente público ser anônimo.",
-      "A comunicação oficial é sempre feita em nome do serviço público, tem como destinatário o serviço público ou o conjunto dos cidadãos tratados de forma isonômica, e o texto deve ser isento de impressões individuais de quem assina.",
-      "Para garantir a impessoalidade, o servidor deve redigir os ofícios utilizando gírias regionais e expressando suas opiniões político-partidárias pessoais sobre o tema, facultando-se o emprego de locuções corteses tradicionais e a renumeração automática dos artigos.",
-      "O Manual de Redação recomenda iniciar todos os ofícios com a fórmula clássica \"Venho, por meio deste, com imensa satisfação pessoal, comunicar...\", dispensando a padronização de margens e a identificação funcional do signatário no expediente."
+      "A comunicação oficial é sempre feita em nome do serviço público, destina-se ao cidadão ou órgão público e deve ser isenta de impressões individuais de quem a assina.",
+      "Para garantir a impessoalidade, o servidor deve redigir os ofícios utilizando gírias regionais e expressando suas opiniões político-partidárias pessoais sobre o tema.",
+      "O Manual de Redação recomenda iniciar todos os ofícios com a fórmula clássica \"Venho, por meio deste, com imensa satisfação pessoal, comunicar...\"."
     ],
     "gabarito": "B",
     "explicacao": "Gabarito: B. Conforme o MRPR (3ª ed.), a impessoalidade repousa em três pilares: 1) Quem comunica é sempre o Serviço Público (mesmo que assinado pelo Chefe de Setor); 2) O destinatário é o público ou outro órgão público; 3) O tratamento do assunto deve ser estritamente objetivo, sem marcas de sentimentalismo, subjetivismo ou circunlóquios obsoletos (\"Tenho a honra de\", \"Venho por meio deste\"). Deve-se ir direto ao assunto (\"Informo que...\", \"Encaminho...\")."
@@ -603,7 +603,7 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "alternativas": [
       "O local e a data do documento no Padrão Ofício devem ser colocados apenas no rodapé da última página, após a assinatura, com o mês grafado em algarismos numéricos e abreviado.",
       "No Padrão Ofício, tanto o vocativo quanto o primeiro parágrafo e o fecho \"Atenciosamente,\" recebem numeração obrigatória em algarismos romanos.",
-      "O texto dos documentos oficiais estrutura-se em Introdução, Desenvolvimento e Conclusão; além disso, todos os parágrafos do texto devem ser numerados com algarismos arábicos, EXCETO o primeiro parágrafo e o fecho.",
+      "O texto oficial estrutura-se em Introdução, Desenvolvimento e Conclusão, e todos os parágrafos devem ser numerados com algarismos arábicos, exceto o primeiro parágrafo e o fecho.",
       "O campo \"Assunto\" é proibido no Padrão Ofício por violar o sigilo da correspondência."
     ],
     "gabarito": "C",
@@ -623,9 +623,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "enunciado": "O correio eletrônico (e-mail institucional) converteu-se em meio cotidiano de transmissão de comunicações oficiais na Administração Pública. De acordo com o Manual de Redação da Presidência da República (3ª edição), sobre o uso do e-mail oficial e os pronomes de tratamento, assinale a afirmativa correta:",
     "alternativas": [
       "Não é permitido anexar documentos em formato PDF em comunicações eletrônicas de órgãos públicos.",
-      "Como o e-mail é um meio digital flexível, dispensa-se o uso da norma-padrão da língua portuguesa, recomendando-se o uso de abreviações como \"vc\", \"att\" e \"abs\", facultando-se o emprego de locuções corteses tradicionais e a renumeração automática dos artigos, dispensando a padronização de margens e a identificação funcional do signatário no expediente.",
-      "O pronome de tratamento \"Vossa Excelência\" tem seu título abreviado obrigatoriamente quando dirigido ao Presidente da República, ao Presidente do Congresso Nacional e ao Presidente do STF, permitindo a utilização de sinonímia estilística livre e o aproveitamento de números de artigos revogados.",
-      "Para que a mensagem de correio eletrônico tenha valor documental oficial, deve ser utilizada certificação digital, devendo o campo \"Assunto\" ser preenchido de modo preciso e informativo, evitando-se abreviações informais de internet, emojis ou textos integralmente em caixa-alta."
+      "Como o e-mail é um meio digital flexível, dispensa-se o uso da norma-padrão da língua portuguesa, recomendando-se o uso de abreviações como \"vc\", \"att\" e \"abs\".",
+      "O pronome de tratamento \"Vossa Excelência\" tem seu título abreviado obrigatoriamente quando dirigido ao Presidente da República, ao Presidente do Congresso Nacional e ao Presidente do STF.",
+      "Exige certificação digital, campo \"Assunto\" preciso e informativo, evitando abreviações informais, emojis ou caixa-alta."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Conforme o MRPR (3ª ed.): 1) O e-mail oficial deve manter a formalidade, clareza e norma-padrão (proibido \"att.\", recomendando-se os fechos \"Atenciosamente,\" ou \"Respeitosamente,\"); 2) \"Vossa Magnificência\" (vocativo: \"Magnífico Reitor,\") é exclusivo de Reitores de Universidades; 3) Para os Chefes dos Três Poderes Federais (Presidente da República, Presidente do Congresso Nacional e Presidente do STF), o pronome \"Vossa Excelência\" NUNCA é abreviado."
@@ -641,11 +641,11 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "points": 1.75,
     "banca": "Instituto Selecon",
     "origem": "Inédita Padrão Selecon CMC 2026",
-    "enunciado": "Na doutrina de Redação Oficial e Atos Enunciativos cobrada pelo Instituto Selecon, distingue-se tecnicamente a \"Certidão\" do \"Atestado\", bem como a finalidade tradicional do \"Memorando\" em face do \"Ofício\". Assinale a alternativa correta:",
+    "enunciado": "Na doutrina de Redação Oficial e Atos Enunciativos consagrada na Administração Pública brasileira, distingue-se tecnicamente a \"Certidão\" do \"Atestado\", bem como a finalidade tradicional do \"Memorando\" em face do \"Ofício\". Assinale a alternativa correta:",
     "alternativas": [
-      "A Certidão é a cópia ou reprodução fiel de atos ou fatos que constam registrados em livro, processo ou arquivo permanente da repartição, ao passo que o Atestado é a declaração administrativa sobre um fato ou situação transeunte; já na classificação tradicional de correspondências, o Memorando caracteriza-se pela agilidade na comunicação eminentemente INTERNA entre unidades administrativas de um mesmo órgão.",
-      "A Certidão declara apenas fatos transitórios que não estão registrados em nenhum arquivo público, enquanto o Atestado reproduz assentamentos perpétuos de cartório, facultando-se o emprego de locuções corteses tradicionais e a renumeração automática dos artigos, dispensando a padronização de margens e a identificação funcional do signatário no expediente.",
-      "O Memorando é utilizado exclusivamente para comunicações diplomáticas internacionais com embaixadas estrangeiras, dispensando a padronização de margens e a identificação funcional do signatário no expediente, permitindo a utilização de sinonímia estilística livre e o aproveitamento de números de artigos revogados.",
+      "Certidão copia registro em arquivo permanente; Atestado declara fato transitório; Memorando é comunicação eminentemente interna.",
+      "A Certidão declara apenas fatos transitórios que não estão registrados em nenhum arquivo público, enquanto o Atestado reproduz assentamentos perpétuos de cartório.",
+      "O Memorando é utilizado exclusivamente para comunicações diplomáticas internacionais com embaixadas estrangeiras.",
       "A Exposição de Motivos é o documento utilizado pelo porteiro da Câmara para registrar a entrada de visitantes."
     ],
     "gabarito": "A",
@@ -664,9 +664,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Na terminologia arquivística (Dicionário Brasileiro de Terminologia Arquivística — Arquivo Nacional), é fundamental não confundir \"Suporte\", \"Gênero Documental\", \"Espécie Documental\" e \"Tipologia Documental\" (ou Tipo Documental). Assinale a alternativa que apresenta os conceitos e exemplos corretos:",
     "alternativas": [
-      "Espécie documental é o material físico (papel ou pendrive), enquanto Suporte é a função administrativa, autorizando o descarte imediato de documentos de valor histórico sem prévia análise da comissão permanente, independentemente dos prazos de guarda fixados na Tabela de Temporalidade Documental do órgão.",
-      "Suporte é o material físico sobre o qual as informações são registradas; Gênero é a configuração que assume um documento de acordo com o sistema de signos utilizado na comunicação; Espécie é a configuração que assume um documento de acordo com a disposição e a natureza das informações; e Tipologia Documental é a soma da Espécie + a Atividade/Função que a gerou.",
-      "Fotografias, gravuras e desenhos classificam-se quanto ao gênero documental como documentos cartográficos, dispensando a lavratura de termo formal de avaliação, transferência ou recolhimento arquivístico, autorizando o descarte imediato de documentos de valor histórico sem prévia análise da comissão permanente.",
+      "Espécie documental é o material físico (papel ou pendrive), enquanto Suporte é a função administrativa.",
+      "Suporte é o material físico; Gênero, o sistema de signos; Espécie, a disposição textual; Tipologia, a soma de espécie e atividade.",
+      "Fotografias, gravuras e desenhos classificam-se quanto ao gênero documental como documentos cartográficos.",
       "Mapas e plantas arquitetônicas classificam-se quanto ao gênero documental como documentos sonoros."
     ],
     "gabarito": "B",
@@ -707,9 +707,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "enunciado": "A avaliação de documentos de arquivo na Administração Pública resulta na elaboração do Código de Classificação e da Tabela de Temporalidade e Destinação de Documentos (TTDD). De acordo com o Art. 9º da Lei Federal nº 8.159/1991 (Lei de Arquivos) e as normas do CONARQ, a eliminação (descarte/fragmentação) de documentos produzidos por instituições públicas:",
     "alternativas": [
       "consiste em transferir os documentos para a biblioteca municipal para empréstimo domiciliar.",
-      "pode ser feita livremente por qualquer estagiário ou servidor sempre que os armários do setor estiverem cheios, sem necessidade de registro ou listagem de eliminação, independentemente dos prazos de guarda fixados na Tabela de Temporalidade Documental do órgão, dispensando a lavratura de termo formal de avaliação, transferência ou recolhimento arquivístico.",
-      "é aplicada prioritariamente aos documentos do arquivo permanente que já completaram cem anos de existência, dispensando a lavratura de termo formal de avaliação, transferência ou recolhimento arquivístico, autorizando o descarte imediato de documentos de valor histórico sem prévia análise da comissão permanente.",
-      "realizar-se-á mediante autorização da instituição arquivística pública, na sua específica esfera de competência, após cumpridos os prazos de guarda previstos na Tabela de Temporalidade e desde que os documentos tenham sido avaliados como desprovidos de valor secundário permanente."
+      "pode ser feita livremente por qualquer estagiário ou servidor sempre que os armários do setor estiverem cheios, sem necessidade de registro ou listagem de eliminação.",
+      "é aplicada prioritariamente aos documentos do arquivo permanente que já completaram cem anos de existência.",
+      "realizar-se-á mediante autorização da instituição arquivística pública competente, cumpridos os prazos de guarda da Tabela de Temporalidade e após avaliação de ausência de valor permanente."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Conforme o Art. 9º da Lei nº 8.159/1991: \"A eliminação de documentos produzidos por instituições públicas e de caráter público será realizada mediante autorização da instituição arquivística pública, na sua específica esfera de competência\", observada a Tabela de Temporalidade elaborada pela Comissão Permanente de Avaliação de Documentos (CPAD) e mediante publicação de Edital de Ciência de Eliminação e Termo de Eliminação."
@@ -832,9 +832,9 @@ export const QUESTS_ESPECIFICOS_SIM_02 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Acerca da Comissão Interna de Prevenção de Acidentes e de Assédio — CIPA (Norma Regulamentadora nº 5 — NR-5, atualizada pela Lei nº 14.457/2022) e dos conceitos técnicos de Insalubridade e Periculosidade, assinale a afirmativa correta:",
     "alternativas": [
-      "A CIPA é composta exclusivamente por representantes indicados pelo empregador, sendo proibida a eleição de representantes pelos trabalhadores, dispensando a exigência de Certificado de Aprovação válido e o registro formal de comunicação de acidente, transferindo exclusivamente ao servidor a responsabilidade financeira pela aquisição e manutenção do equipamento.",
-      "A CIPA tem como objetivo a prevenção de acidentes e doenças decorrentes do trabalho, de modo a tornar compatível permanentemente o trabalho com a preservação da vida e a promoção da saúde do trabalhador, tendo também atribuições voltadas à prevenção e ao combate ao assédio sexual e a outras formas de violência no âmbito do trabalho.",
-      "O trabalhador exposto simultaneamente a agente insalubre e perigoso recebe obrigatoriamente os dois adicionais somados em folha sem possibilidade de opção, eximindo a instituição do fornecimento gratuito de equipamentos e da implementação de medidas coletivas, dispensando a exigência de Certificado de Aprovação válido e o registro formal de comunicação de acidente.",
+      "A CIPA é composta exclusivamente por representantes indicados pelo empregador, sendo proibida a eleição de representantes pelos trabalhadores.",
+      "Prevenir acidentes e doenças decorrentes do trabalho para preservar a vida e a saúde do trabalhador, além de atuar na prevenção e combate ao assédio sexual e à violência no trabalho.",
+      "O trabalhador exposto simultaneamente a agente insalubre e perigoso recebe obrigatoriamente os dois adicionais somados em folha sem possibilidade de opção.",
       "A insalubridade independe de perícia técnica e nunca pode ser neutralizada pelo uso correto de Equipamento de Proteção Individual (EPI)."
     ],
     "gabarito": "B",

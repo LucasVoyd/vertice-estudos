@@ -255,7 +255,8 @@ export function loadFeedPracticeState(profileOverride) {
     sourceFilter: 'all',
     statusFilter: 'all',
     customLimit: 20,
-    customMode: 'treino'
+    customMode: 'treino',
+    shuffleOptions: false
   };
   const parsed = readJsonWithLegacyFallback(FEED_PRACTICE_KEY, profileOverride, fallback);
   if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return fallback;
@@ -288,6 +289,7 @@ export function loadFeedPracticeState(profileOverride) {
     subjectId: subjectIds.length === 1 ? subjectIds[0] : 'all',
     topicId: topicIds.length === 1 ? topicIds[0] : 'all',
     customLimit,
+    shuffleOptions: Boolean(parsed.shuffleOptions),
     answers: parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : {},
     eliminated: parsed.eliminated && typeof parsed.eliminated === 'object' ? parsed.eliminated : {},
     revealed: parsed.revealed && typeof parsed.revealed === 'object' ? parsed.revealed : {}

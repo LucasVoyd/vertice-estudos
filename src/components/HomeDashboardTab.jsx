@@ -20,16 +20,23 @@ import {
   Layers,
   Download,
   Activity,
-  Trash2
+  Trash2,
+  RefreshCw
 } from 'lucide-react';
 import { computeWeeklyGoalAlert } from '../utils/editalParser';
-import { getLocalDateIso, getCurrentWeekDays, getLastNDays } from '../utils/dateUtils';
+import {
+  getLocalDateIso,
+  getCurrentWeekDays,
+  getLastNDays,
+  formatBrazilianDate
+} from '../utils/dateUtils';
 import {
   loadActiveSimuladoAttempts,
   loadCompletedSimulados,
   loadQuestionHistory
 } from '../utils/simuladosStore';
-import { ALL_SIMULADO_QUESTIONS } from '../data/simulados/simuladosCmc2026';
+import { ALL_SIMULADO_QUESTIONS, SIMULADOS_CATALOG } from '../data/simulados/simuladosCmc2026';
+import { getDailyMotivationalQuote } from '../data/motivationalQuotes';
 import { computePlanProficiency } from '../utils/proficiencyEngine';
 import ExportReportModal from './ExportReportModal';
 
@@ -59,6 +66,7 @@ export default function HomeDashboardTab({
   const [goalQuestionsInput, setGoalQuestionsInput] = useState(plan?.weeklyGoalQuestions || 60);
   const [weeklyChartMode, setWeeklyChartMode] = useState('tempo'); // 'tempo' | 'questoes'
   const [exportModalOpen, setExportModalOpen] = useState(false);
+  const [quoteOffset, setQuoteOffset] = useState(0);
 
   const profileKey = state?.activeProfile || 'lucas';
   const questionHistory = useMemo(() => loadQuestionHistory(profileKey), [profileKey]);
@@ -105,17 +113,15 @@ export default function HomeDashboardTab({
   const doneTopics = allTopics.filter(t => t.finished).length;
   const editalPct = allTopics.length > 0 ? Math.round((doneTopics / allTopics.length) * 100) : 0;
 
-  // Dias até a prova
+  // Dias até a prova (com sinal para evitar "Faltam 0 dias" após data passada)
   const todayIso = getLocalDateIso(new Date());
-  const daysToExam = plan.examDate
-    ? Math.max(
-        0,
-        Math.ceil(
-          (new Date(plan.examDate + 'T12:00:00') - new Date(todayIso + 'T12:00:00')) /
-            (1000 * 60 * 60 * 24)
-        )
+  const rawDaysToExam = plan.examDate
+    ? Math.ceil(
+        (new Date(plan.examDate + 'T12:00:00') - new Date(todayIso + 'T12:00:00')) /
+          (1000 * 60 * 60 * 24)
       )
     : null;
+  const dailyQuote = getDailyMotivationalQuote(todayIso, quoteOffset);
 
   // Constância nos últimos 7 dias (baseado estritamente no fuso local, sem offset UTC)
   const last7Days = getLastNDays(7).map(item => {
@@ -220,12 +226,29 @@ export default function HomeDashboardTab({
         </div>
       </div>
 
-      {/* Frase motivacional */}
-      <div className="p-4 rounded-2xl bg-[#2c3148] border border-slate-700/60 text-center">
-        <p className="text-sm text-slate-200 italic">
-          “A distância entre seus sonhos e a realidade se chama ação.”
+      {/* Frase motivacional diária (rotaciona automaticamente a cada dia local) */}
+      <div className="p-4 rounded-2xl bg-[#2c3148] border border-slate-700/60 text-center space-y-2 relative">
+        <div className="flex items-center justify-between gap-2 text-[10px] font-bold uppercase tracking-wider text-slate-400">
+          <span className="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/25">
+            Frase do dia • {dailyQuote.index + 1}/{dailyQuote.total}
+          </span>
+          <button
+            type="button"
+            onClick={() => setQuoteOffset(prev => prev + 1)}
+            title="Sortear outra frase motivacional"
+            className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-emerald-300 border border-slate-700 transition-colors"
+          >
+            <RefreshCw className="w-3 h-3" />
+            <span>Outra frase</span>
+          </button>
+        </div>
+        <p className="text-sm text-slate-100 italic leading-relaxed px-1">
+          “{dailyQuote.text}”
         </p>
-        <span className="text-[11px] text-emerald-400 font-bold mt-1.5 inline-block">
+        {dailyQuote.author && (
+          <p className="text-[11px] text-slate-400 font-medium">— {dailyQuote.author}</p>
+        )}
+        <span className="text-[11px] text-emerald-400 font-bold inline-block">
           {plan.cargo} • {plan.banca}
         </span>
       </div>
@@ -359,12 +382,16 @@ export default function HomeDashboardTab({
       <div className="p-4 rounded-2xl bg-[#2c3148] border border-slate-700/60 flex flex-wrap items-center justify-between gap-3">
         <div>
           <h3 className="text-sm font-bold text-white">
-            {daysToExam !== null
-              ? `Faltam ${daysToExam} dias para a sua prova!`
-              : 'Acompanhe aqui quantos dias faltam para a sua prova!'}
+            {rawDaysToExam === null
+              ? 'Acompanhe aqui quantos dias faltam para a sua prova!'
+              : rawDaysToExam > 0
+              ? `Faltam ${rawDaysToExam} ${rawDaysToExam === 1 ? 'dia' : 'dias'} para a sua prova!`
+              : rawDaysToExam === 0
+              ? '🎯 Hoje é o dia da sua prova! Confie na sua preparação!'
+              : `Data-alvo anterior (${formatBrazilianDate(plan.examDate)}) concluída — defina a próxima data ao lado`}
           </h3>
           <p className="text-xs text-slate-300 mt-0.5">
-            {plan.name} • Data alvo: {plan.examDate || 'Não definida'}
+            {plan.name} • Data alvo: {plan.examDate ? formatBrazilianDate(plan.examDate) : 'Não definida'}
           </p>
         </div>
         <input
@@ -383,6 +410,8 @@ export default function HomeDashboardTab({
         const firstActive = activeAttempts[0] || null;
         const ansCount = firstActive ? Object.keys(firstActive.answers || {}).length : 0;
         const totalQ = firstActive?.totalQuestions || 70;
+        const oficialCount = SIMULADOS_CATALOG.filter(s => s.category === 'oficial_70').length;
+        const taticoCount = SIMULADOS_CATALOG.filter(s => s.category === 'tatico').length;
 
         return (
           <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-[#252a41] via-[#1f293d] to-[#1a1d2e] border border-cyan-500/40 shadow-xl space-y-3">
@@ -390,7 +419,7 @@ export default function HomeDashboardTab({
               <div className="space-y-1">
                 <div className="flex flex-wrap items-center gap-1.5">
                   <span className="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[10px] font-extrabold uppercase">
-                    Novo • Auto-Save Instantâneo
+                    Auto-Save Instantâneo
                   </span>
                   <span className="px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 text-[10px] font-extrabold uppercase">
                     {ALL_SIMULADO_QUESTIONS.length} Questões Selecon CMC 2026
@@ -401,7 +430,7 @@ export default function HomeDashboardTab({
                   Simulados Oficiais (70q) & App de Questões
                 </h3>
                 <p className="text-xs text-slate-300">
-                  4 Simulados Oficiais Completos (70 questões • 100 pts + Discursiva) + 6 Baterias Táticas/Exclusivas e Gerador de Cadernos. Suas respostas ficam salvas a cada clique.
+                  {oficialCount} Simulados Oficiais / Provas Completas (incl. Clone Fiel DNA Selecon) + {taticoCount} Baterias Táticas e Gerador de Cadernos. Suas respostas ficam salvas a cada clique.
                 </p>
               </div>
             </div>

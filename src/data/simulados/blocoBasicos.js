@@ -77,8 +77,8 @@ export const QUESTS_BLOCO_BASICOS = [
     "enunciado": "[Instituto Selecon]\nNo trecho \"disse à reportagem o professor universitário\", observa-se a ocorrência correta do acento grave indicativo de crase.\n\nAssinale a alternativa em que, segundo a norma-padrão, DEVE ocorrer obrigatoriamente o acento indicativo de crase na palavra \"a\" destacada:",
     "alternativas": [
       "No entanto, nem todos os servidores obedeciam [a] diretora do departamento legislativo.",
-      "A comissão estava [a] observar tudo o que ocorria durante a audiência pública, mantendo-se inalteradas a função sintática dos termos e a correção gramatical do período.",
-      "Aquela proposta era [a] que mais se aproximava do perfil exigido pela Câmara, conforme prescrevem as regras de concordância e regência da norma-padrão contemporânea.",
+      "A comissão estava [a] observar tudo o que ocorria durante a audiência pública.",
+      "Aquela proposta era [a] que mais se aproximava do perfil exigido pela Câmara.",
       "Tudo aquilo nada tinha [a] ver com os temas pautados na sessão ordinária."
     ],
     "gabarito": "A",
@@ -203,9 +203,9 @@ export const QUESTS_BLOCO_BASICOS = [
     "enunciado": "No âmbito da redação legislativa e administrativa, o domínio da paronímia é indispensável para evitar equívocos semânticos. Assinale a alternativa em que os vocábulos parônimos foram empregados com total precisão semântica no contexto da Câmara Municipal:",
     "alternativas": [
       "O vereador solicitou a ratificação do texto da ata para corrigir um erro de digitação, após o Presidente deferir o requerimento.",
-      "A Mesa Diretora determinou a retificação dos dados cadastrais incorretos e decidiu infringir a penalidade de advertência ao servidor faltoso, mantendo-se inalteradas a função sintática dos termos e a correção gramatical do período.",
+      "A Mesa Diretora determinou a retificação dos dados cadastrais incorretos e decidiu infringir a penalidade de advertência ao servidor faltoso.",
       "O parecer da Comissão de Constituição e Justiça buscou ratificar a validade jurídica do projeto, cabendo ao Plenário cassar o mandato em caso de infração.",
-      "O servidor requereu a dispensa de ponto para tratar de assunto eminente, comprometendo-se a discriminar as despesas no relatório, conforme prescrevem as regras de concordância e regência da norma-padrão contemporânea."
+      "O servidor requereu a dispensa de ponto para tratar de assunto eminente, comprometendo-se a discriminar as despesas no relatório."
     ],
     "gabarito": "C",
     "explicacao": "Gabarito: C. Ratificar = confirmar/validar (correto em C); Cassar = tornar sem efeito/anular mandato ou licença (diferente de caçar). Erros nas demais: em A, corrigir erro é RETIFICAÇÃO (e não ratificação); em B, aplicar pena é INFLIGIR (e não infringir, que significa violar); em D, urgente/prestes a ocorrer é IMINENTE (e não eminente, que significa ilustre/elevado)."
@@ -223,9 +223,9 @@ export const QUESTS_BLOCO_BASICOS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A respeito das variedades linguísticas e dos níveis de registro (formal e informal) na interação comunicativa, assinale a afirmativa correta segundo os preceitos da linguística contemporânea cobrados pelo Instituto Selecon:",
     "alternativas": [
-      "A variedade padrão equivale à única forma dotada de lógica gramatical interna, sendo as variedades regionais consideradas desvios caóticos da língua, conforme prescrevem as regras de concordância e regência da norma-padrão contemporânea.",
+      "A variedade padrão equivale à única forma dotada de lógica gramatical interna, sendo as variedades regionais consideradas desvios caóticos da língua.",
       "O emprego de expressões regionais mato-grossenses em conversas familiares configura erro gramatical grave que deve ser corrigido pela norma culta.",
-      "A variação diafásica refere-se exclusivamente às diferenças fonéticas e lexicais observadas entre falantes de diferentes regiões geográficas do país, preservando-se a coesão referencial e as relações lógico-semânticas do texto original.",
+      "A variação diafásica refere-se exclusivamente às diferenças fonéticas e lexicais observadas entre falantes de diferentes regiões geográficas do país.",
       "A adequação linguística exige que o falante selecione o registro compatível com a situação comunicativa, o interlocutor e o gênero discursivo, sendo o registro formal indispensável nos atos oficiais."
     ],
     "gabarito": "D",
@@ -245,9 +245,9 @@ export const QUESTS_BLOCO_BASICOS = [
     "enunciado": "[Instituto Selecon]\nNa frase \"enfrentam determinados problemas nas suas relações mútuas, tomam decisões e realizam certos atos para resolvê-los\", observa-se o uso correto do pronome pessoal oblíquo.\n\nEstá correta, de acordo com a língua padrão formal, a colocação pronominal na seguinte construção:",
     "alternativas": [
       "O diretor legislativo aceitar-me-ia como assistente técnico no segundo semestre daquele ano.",
-      "Todos acusariam-me de ter promovido atrasos na tramitação dos processos, mantendo-se inalteradas a função sintática dos termos e a correção gramatical do período.",
+      "Todos acusariam-me de ter promovido atrasos na tramitação dos processos.",
       "Nunca vi-o tão concentrado em terminar a redação das atas das comissões.",
-      "Se lembrasse de suas atribuições regimentais, não deixaria-os aguardando resposta, preservando-se a coesão referencial e as relações lógico-semânticas do texto original."
+      "Se lembrasse de suas atribuições regimentais, não deixaria-os aguardando resposta."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Diante de verbo no futuro do presente ou futuro do pretérito (\"aceitaria\") sem palavra atrativa antes do verbo, a norma culta exige a MESÓCLISE (\"aceitar-me-ia\") e proíbe a ênclise (\"acusariam-me\" em B está incorreto). Em C e D há palavras atrativas (\"Nunca\" e \"não\"), que obrigam a próclise (\"Nunca o vi\", \"não os deixaria\")."
@@ -665,7 +665,7 @@ export const QUESTS_BLOCO_BASICOS = [
     "enunciado": "Sobre o uso e os recursos dos sistemas operacionais Windows 10/11 (versão em português) e distribuições Linux no ambiente corporativo, assinale a afirmativa correta:",
     "alternativas": [
       "No Explorador de Arquivos do Windows 10/11 em português, o atalho Ctrl + A seleciona todos os itens da pasta atual, e Shift + Delete exclui o arquivo selecionado sem enviá-lo para a Lixeira.",
-      "No Windows 11, o atalho de teclado Tecla Windows + L minimiza todas as janelas abertas para exibir a Área de Trabalho, enquanto Tecla Windows + D bloqueia a estação de trabalho, operando de forma nativa sem necessidade de configuração de permissões pelo administrador.",
+      "No Windows 11, o atalho de teclado Tecla Windows + L minimiza todas as janelas abertas para exibir a Área de Trabalho, enquanto Tecla Windows + D bloqueia a estação de trabalho.",
       "No terminal de distribuições Linux, o comando \"rm\" serve exclusivamente para renomear diretórios, ao passo que \"chmod\" exibe o caminho do diretório atual, substituindo integralmente a verificação de certificados digitais e o controle de firewall.",
       "O sistema operacional Linux não suporta multitarefa preemptiva nem controle de permissões de leitura, escrita e execução por grupos de usuários."
     ],
@@ -707,7 +707,7 @@ export const QUESTS_BLOCO_BASICOS = [
     "enunciado": "[Instituto Selecon]\nA Câmara Municipal utiliza tanto o pacote Microsoft Office quanto a suíte livre LibreOffice 7+ (Writer, Calc e Impress) em português. Sobre as diferenças de atalhos de teclado padrão e recursos entre os dois pacotes, é correto afirmar que:",
     "alternativas": [
       "Para aplicar negrito a uma palavra selecionada, utiliza-se Ctrl + N no Microsoft Word (PT-BR), ao passo que no LibreOffice Writer o atalho padrão para negrito é Ctrl + B.",
-      "Tanto no Microsoft Word quanto no LibreOffice Writer, o formato nativo padrão de salvamento de documentos de texto editáveis é o \".docx\", operando de forma nativa sem necessidade de configuração de permissões pelo administrador.",
+      "Tanto no Microsoft Word quanto no LibreOffice Writer, o formato nativo padrão de salvamento de documentos de texto editáveis é o \".docx\".",
       "No LibreOffice Impress, o atalho padrão para salvar uma apresentação em edição é Ctrl + B, enquanto a tecla F12 inicia a apresentação de slides desde o começo, dispensando a exigência de criptografia ponta a ponta ou de autenticação em dois fatores.",
       "No LibreOffice Calc, as fórmulas iniciam-se obrigatoriamente pelo símbolo \"@\" em vez do sinal de igualdade \"=\" utilizado no Excel."
     ],
@@ -812,8 +812,8 @@ export const QUESTS_BLOCO_BASICOS = [
     "enunciado": "A Lei Complementar Municipal nº 235/2011, com as atualizações promovidas pela Lei Complementar nº 609/2026, dispõe sobre o Plano de Cargos, Carreiras e Vencimentos (PCCV) dos servidores efetivos da Câmara Municipal de Cuiabá. A respeito da estrutura da carreira e do cargo de Técnico Legislativo (Nível Médio), assinale a afirmativa correta:",
     "alternativas": [
       "A jornada de trabalho e a tabela de vencimentos dos servidores efetivos da Câmara Municipal são fixadas por decreto autônomo do Prefeito Municipal de Cuiabá.",
-      "O desenvolvimento funcional do servidor na carreira ocorre por livre indicação política da Mesa Diretora, independentemente de interstício temporal, avaliação de desempenho ou qualificação, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
-      "Os servidores ocupantes exclusivamente de cargos em comissão integram o quadro de carreira permanente e fazem jus à progressão vertical por titulação acadêmica, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora.",
+      "O desenvolvimento funcional do servidor na carreira ocorre por livre indicação política da Mesa Diretora, independentemente de interstício temporal, avaliação de desempenho ou qualificação.",
+      "Os servidores ocupantes exclusivamente de cargos em comissão integram o quadro de carreira permanente e fazem jus à progressão vertical por titulação acadêmica.",
       "O ingresso no cargo de Técnico Legislativo dá-se na classe e padrão iniciais da carreira mediante aprovação em concurso público de provas ou de provas e títulos, exigindo-se escolaridade de ensino médio completo."
     ],
     "gabarito": "D",
@@ -832,10 +832,10 @@ export const QUESTS_BLOCO_BASICOS = [
     "origem": "Inédita Padrão Selecon CMC 2026 (Resolução nº 08/2016)",
     "enunciado": "De acordo com o Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 08, de 15 de dezembro de 2016), o Plenário é o órgão deliberativo e soberano do Poder Legislativo Municipal, enquanto a Mesa Diretora é o órgão colegiado de direção dos trabalhos legislativos e administrativos. Sobre o direito de voto do Presidente da Câmara em Plenário, é correto afirmar que ele votará:",
     "alternativas": [
-      "em todas as matérias submetidas ao Plenário, tendo seu voto peso duplo nas deliberações sobre leis ordinárias, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes.",
+      "em todas as matérias submetidas ao Plenário, tendo seu voto peso duplo nas deliberações sobre leis ordinárias.",
       "unicamente nas sessões solenes e especiais, sendo-lhe vedado votar na eleição da Mesa Diretora.",
-      "na eleição da Mesa Diretora, quando a matéria exigir para sua aprovação quórum qualificado de dois terços ou maioria absoluta, e quando ocorrer empate nas votações.",
-      "apenas nos requerimentos verbais de urgência, abstendo-se obrigatoriamente nas votações de projetos de lei complementar, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora."
+      "exercer com zelo e dedicação as atribuições do cargo e cumprir as ordens superiores, exceto quando manifestamente ilegais.",
+      "apenas nos requerimentos verbais de urgência, abstendo-se obrigatoriamente nas votações de projetos de lei complementar."
     ],
     "gabarito": "C",
     "explicacao": "Gabarito: C. Regra regimental clássica cobrada pela Selecon: o Presidente da Câmara (ou quem o substituir na direção dos trabalhos) não vota nas deliberações comuns de maioria simples, EXCETO: 1) na eleição da Mesa Diretora; 2) quando a matéria exigir quórum qualificado de 2/3 ou maioria absoluta dos membros; e 3) para desempatar votações (voto de qualidade/Minerva)."
@@ -874,10 +874,10 @@ export const QUESTS_BLOCO_BASICOS = [
     "origem": "Inédita Padrão Selecon CMC 2026 (Lei Orgânica de Cuiabá)",
     "enunciado": "A Lei Orgânica do Município de Cuiabá distingue as matérias de competência legislativa da Câmara Municipal que dependem da sanção do Prefeito daquelas que constituem competência privativa/exclusiva da Câmara Municipal (promulgadas diretamente pela Mesa/Presidência por Resolução ou Decreto Legislativo).\n\nAssinale a alternativa que apresenta uma competência EXCLUSIVA da Câmara Municipal de Cuiabá, que independe de sanção do Prefeito:",
     "alternativas": [
-      "Elaborar seu Regimento Interno, julgar as contas anuais do Prefeito e sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar.",
-      "Dispor sobre o plano plurianual, as diretrizes orçamentárias e o orçamento anual do Município, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora.",
+      "a exigência de três anos de efetivo exercício e avaliação especial de desempenho para adquirir estabilidade funcional.",
+      "Dispor sobre o plano plurianual, as diretrizes orçamentárias e o orçamento anual do Município.",
       "Instituir e arrecadar os tributos de competência do Município, bem como aplicar suas rendas.",
-      "Fixar e modificar o efetivo da Guarda Municipal e criar secretarias municipais na estrutura da Prefeitura, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental."
+      "Fixar e modificar o efetivo da Guarda Municipal e criar secretarias municipais na estrutura da Prefeitura."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Elaborar o Regimento Interno, dispor sobre sua organização interna, julgar as contas do Prefeito (após parecer prévio do TCE-MT) e sustar atos normativos exorbitantes do Executivo são competências exclusivas/privativas da Câmara Municipal (materializadas por Resolução ou Decreto Legislativo, sem sanção do Prefeito). Tributos, orçamento (PPA/LDO/LOA) e estrutura da Prefeitura exigem Lei sancionada pelo Prefeito."
@@ -896,8 +896,8 @@ export const QUESTS_BLOCO_BASICOS = [
     "enunciado": "Acerca do Regime Disciplinar previsto na Lei Complementar Municipal nº 93/2003 (Estatuto dos Servidores de Cuiabá), assinale a alternativa correta quanto às penalidades disciplinares e ao procedimento de apuração:",
     "alternativas": [
       "A penalidade de suspensão aplicada ao servidor infrator poderá estender-se por até 180 (cento e oitenta) dias, mantendo-se metade da remuneração durante o afastamento.",
-      "As penalidades de advertência e de suspensão nunca têm seus registros cancelados dos assentamentos funcionais do servidor, mesmo após anos de efetivo exercício sem nova infração, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora.",
-      "A simples sindicância administrativa, ainda que sem contraditório, é instrumento suficiente para aplicar diretamente a penalidade de demissão a servidor efetivo estável, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes.",
+      "As penalidades de advertência e de suspensão nunca têm seus registros cancelados dos assentamentos funcionais do servidor, mesmo após anos de efetivo exercício sem nova infração.",
+      "A simples sindicância administrativa, ainda que sem contraditório, é instrumento suficiente para aplicar diretamente a penalidade de demissão a servidor efetivo estável.",
       "Quando houver conveniência para o serviço público, a penalidade de suspensão poderá ser convertida em multa, na base de 50% por dia de vencimento ou remuneração, ficando o servidor obrigado a permanecer em serviço."
     ],
     "gabarito": "D",

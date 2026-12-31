@@ -17,7 +17,7 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
       "O sentido orgânico confunde-se com o conceito de Governo soberano e independente, enquanto o sentido material designa o conjunto de bens imóveis dominicais pertencentes ao Município.",
       "O sentido subjetivo refere-se exclusivamente às decisões políticas de cúpula tomadas pelo Chefe do Poder Executivo, enquanto o sentido objetivo restringe-se à atividade jurisdicional típica dos Tribunais.",
       "O sentido objetivo abrange apenas as autarquias e fundações públicas municipais, ao passo que o sentido subjetivo compreende as atividades privadas exercidas em regime de livre iniciativa.",
-      "O sentido subjetivo (orgânico) designa o conjunto de órgãos, entidades e agentes públicos aos quais a lei atribui o exercício da função administrativa; já o sentido objetivo (material) designa a própria atividade concreta e imediata exercida pelo Estado sob regime de direito público."
+      "O sentido orgânico designa órgãos, entidades e agentes públicos; o sentido material designa a própria atividade concreta exercida pelo Estado sob direito público."
     ],
     "answer": 3,
     "explanation": "Gabarito: D. Em sentido subjetivo, formal ou orgânico (grafado com iniciais maiúsculas: Administração Pública), a expressão responde à pergunta \"quem administra?\" (conjunto de órgãos, pessoas jurídicas e agentes públicos). Em sentido objetivo, material ou funcional (administração pública), responde à pergunta \"o que faz?\" (a própria função administrativa: serviço público, poder de polícia, fomento e intervenção)."
@@ -58,9 +58,9 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "De acordo com a classificação doutrinária dos órgãos públicos (Hely Lopes Meirelles) quanto à posição estatal e quanto à atuação funcional, assinale a alternativa que classifica CORRETAMENTE os órgãos da estrutura político-administrativa municipal:",
     "options": [
-      "As Secretarias Municipais classificam-se como órgãos independentes de origem constitucional, ao passo que a Prefeitura e a Câmara Municipal são órgãos autônomos subordinados, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
+      "As Secretarias Municipais classificam-se como órgãos independentes de origem constitucional, ao passo que a Prefeitura e a Câmara Municipal são órgãos autônomos subordinados.",
       "Os órgãos independentes são os originários da Constituição e representativos dos Poderes de Estado, sem qualquer subordinação hierárquica ou funcional, tais como a Câmara Municipal e a Chefia do Executivo.",
-      "Os órgãos singulares (ou unipessoais) são aqueles que decidem pela manifestação conjunta e majoritária de seus membros, tendo como exemplo típico o Plenário da Câmara Municipal, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
+      "Os órgãos singulares (ou unipessoais) são aqueles que decidem pela manifestação conjunta e majoritária de seus membros, tendo como exemplo típico o Plenário da Câmara Municipal.",
       "Os órgãos subalternos gozam de ampla autonomia administrativa, financeira e política, exercendo funções de planejamento estratégico e direção superior no âmbito do Município."
     ],
     "answer": 1,
@@ -81,9 +81,9 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "enunciado": "A respeito das entidades que compõem a Administração Pública Indireta e das regras constitucionais previstas no artigo 37, incisos XIX e XX, da Constituição Federal de 1988, assinale a afirmativa CORRETA:",
     "options": [
       "A criação de subsidiárias de empresas públicas e sociedades de economia mista independe de autorização legislativa, bastando resolução interna da diretoria executiva.",
-      "As empresas públicas e as sociedades de economia mista gozam de imunidade tributária irrestrita mesmo quando exploram atividade econômica em regime de concorrência com o setor privado e distribuem lucros a acionistas, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato.",
+      "As empresas públicas e as sociedades de economia mista gozam de imunidade tributária irrestrita mesmo quando exploram atividade econômica em regime de concorrência com o setor privado e distribuem lucros a acionistas.",
       "Somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação.",
-      "As fundações instituídas pelo Poder Público somente podem ostentar personalidade jurídica de direito privado, sendo vedada pelo Supremo Tribunal Federal a figura da fundação pública de direito público (autarquia fundacional), independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa."
+      "As fundações instituídas pelo Poder Público somente podem ostentar personalidade jurídica de direito privado, sendo vedada pelo Supremo Tribunal Federal a figura da fundação pública de direito público (autarquia fundacional)."
     ],
     "answer": 2,
     "explanation": "Gabarito: C. Literalidade do art. 37, XIX, da CF/88: a lei específica CRIA diretamente a autarquia e AUTORIZA a instituição de EP, SEM e fundação, cabendo à lei complementar definir as áreas de atuação das fundações. Pelo inciso XX, a criação de subsidiárias depende de autorização legislativa em cada caso. E segundo o STF, as fundações públicas podem ser tanto de direito público (fundações autárquicas, criadas diretamente por lei) quanto de direito privado (autorizadas por lei)."
@@ -124,9 +124,9 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "No Direito Administrativo e no regime estatutário municipal (LC nº 093/2003), o provimento de cargos públicos classifica-se em originário (nomeação) e derivado (promoção, readaptação, reversão, aproveitamento, reintegração e recondução). À luz da jurisprudência consolidada na Súmula Vinculante nº 43 do Supremo Tribunal Federal, assinale a alternativa CORRETA:",
     "options": [
-      "É inconstitucional toda modalidade de provimento que propicie ao servidor investir-se, sem prévia aprovação em concurso público destinado ao seu provimento, em cargo que não integra a carreira na qual anteriormente investido.",
-      "É constitucional a transposição ou ascensão funcional de Técnico Legislativo (nível médio) para Analista Legislativo (nível superior) mediante simples apresentação de diploma universitário, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
-      "A readaptação funcional permite que o servidor com limitação de saúde seja investido em cargo de carreira diversa e de nível de escolaridade superior, independentemente de concurso público, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato.",
+      "É inconstitucional investir-se, sem concurso público específico, em cargo de carreira diversa daquela anteriormente ocupada pelo servidor.",
+      "É constitucional a transposição ou ascensão funcional de Técnico Legislativo (nível médio) para Analista Legislativo (nível superior) mediante simples apresentação de diploma universitário.",
+      "A readaptação funcional permite que o servidor com limitação de saúde seja investido em cargo de carreira diversa e de nível de escolaridade superior, independentemente de concurso público.",
       "A reintegração é a forma de provimento originário pela qual o candidato aprovado em lista de espera assume vaga decorrente de aposentadoria voluntária."
     ],
     "answer": 0,
@@ -168,10 +168,10 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "O abuso de poder ocorre quando o agente público ultrapassa os limites de suas atribuições ou se afasta do interesse público, dividindo-se doutrinariamente em duas espécies: Excesso de Poder e Desvio de Poder (ou desvio de finalidade). Assinale a alternativa que caracteriza CORRETAMENTE o Desvio de Poder (desvio de finalidade):",
     "options": [
-      "O agente público atua fora dos limites materiais de sua competência legal, invadindo atribuição privativa de autoridade superior, embora busque atender ao interesse público, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato.",
+      "O agente público atua fora dos limites materiais de sua competência legal, invadindo atribuição privativa de autoridade superior, embora busque atender ao interesse público.",
       "O servidor público cumpre estritamente o comando de norma vinculada ao aplicar penalidade disciplinar após regular processo administrativo com ampla defesa.",
       "O agente público atua dentro dos limites formais de sua competência legal, mas pratica o ato visando a fim diverso daquele previsto na regra de competência, como remover servidor ex officio para puni-lo.",
-      "A autoridade administrativa competente revoga um ato administrativo precário e discricionário em razão de fato superveniente que o tornou inconveniente ao serviço, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa."
+      "A autoridade administrativa competente revoga um ato administrativo precário e discricionário em razão de fato superveniente que o tornou inconveniente ao serviço."
     ],
     "answer": 2,
     "explanation": "Gabarito: C. Enquanto no Excesso de Poder o vício incide no elemento Competência (o agente extrapola suas atribuições legais), no Desvio de Poder (ou desvio de finalidade) o vício incide no elemento Finalidade: o agente possui competência formal para praticar o ato, mas o maneja para alcançar fim privado, perseguição política ou finalidade diversa da prevista em lei."
@@ -257,9 +257,9 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "enunciado": "Nos termos da Lei Orgânica do Município de Cuiabá e do artigo 31 da Constituição Federal, a fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Município é exercida pela Câmara Municipal, mediante controle externo, com o auxílio do Tribunal de Contas do Estado de Mato Grosso (TCE-MT). Sobre o parecer prévio emitido pelo TCE-MT acerca das contas anuais do Prefeito de Cuiabá:",
     "options": [
       "O parecer prévio do TCE-MT possui natureza meramente opinativa e deixa de prevalecer por deliberação de maioria simples dos Vereadores presentes à sessão ordinária.",
-      "Se a Câmara Municipal não julgar as contas do Prefeito no prazo de sessenta dias, o parecer do TCE-MT converte-se automaticamente em acórdão condenatório definitivo, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
+      "Se a Câmara Municipal não julgar as contas do Prefeito no prazo de sessenta dias, o parecer do TCE-MT converte-se automaticamente em acórdão condenatório definitivo.",
       "O parecer prévio emitido pelo órgão competente sobre as contas que o Prefeito deve anualmente prestar só deixará de prevalecer por decisão de dois terços (2/3) dos membros da Câmara Municipal.",
-      "Cabe exclusivamente ao TCE-MT julgar em definitivo tanto as contas anuais de governo quanto as contas de gestão do Prefeito Municipal, sem participação deliberativa do Plenário, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa."
+      "Cabe exclusivamente ao TCE-MT julgar em definitivo tanto as contas anuais de governo quanto as contas de gestão do Prefeito Municipal, sem participação deliberativa do Plenário."
     ],
     "answer": 2,
     "explanation": "Gabarito: C. Nos termos do art. 31, § 2º, da CF/88, da Lei Orgânica de Cuiabá e da tese de Repercussão Geral do STF (Temas 835 e 157), o julgamento político-administrativo tanto das contas de governo quanto das contas de gestão do Prefeito compete exclusivamente à Câmara Municipal, e o parecer prévio do Tribunal de Contas somente deixará de prevalecer por voto de 2/3 (dois terços) dos membros da Câmara."
@@ -281,7 +281,7 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
       "Pelo prazo improrrogável de 15 (quinze) anos, tornando-se de acesso público irrestrito caso o titular seja servidor público municipal.",
       "Pelo prazo máximo de 5 (cinco) anos a contar da posse da Mesa Diretora, mediante decreto de classificação de sigilo reservado.",
       "Pelo prazo de 25 (vinte e cinco) anos prorrogável uma única vez por comissão mista de reavaliação de informações ultrassecretas.",
-      "Independentemente de classificação de sigilo e pelo prazo máximo de 100 (cem) anos a contar da sua data de produção, a agentes públicos legalmente autorizados e à pessoa a que elas se referirem."
+      "Pelo prazo máximo de 100 anos, acessíveis a agentes autorizados e à pessoa a quem se referirem."
     ],
     "answer": 3,
     "explanation": "Gabarito: D. Conforme o art. 31, § 1º, inciso I, da Lei nº 12.527/2011 (LAI), as informações pessoais relativas à intimidade, vida privada, honra e imagem terão seu acesso restrito, independentemente de classificação de sigilo e pelo prazo máximo de 100 (cem) anos a contar da sua data de produção, a agentes públicos legalmente autorizados e à pessoa a que elas se referirem (diferentemente dos prazos de classificação por risco à segurança da sociedade/Estado do art. 24: Reservada = 5 anos; Secreta = 15 anos; Ultrassecreta = 25 anos)."
@@ -322,10 +322,10 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "No estudo da Responsabilidade Civil do Estado aplicada ao Poder Legislativo e à Fazenda Pública Municipal, discute-se a possibilidade de responsabilização civil do ente público por atos legislativos. Sobre o tema, assinale a afirmativa CORRETA:",
     "options": [
-      "Qualquer lei municipal que aumente alíquota de tributo dentro dos limites constitucionais gera dever automático de indenizar todos os contribuintes do Município por dano moral, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
-      "Como regra geral, o Estado não responde civilmente por leis abstratas e constitucionais, mas responde objetivamente pelos danos diretos causados por leis declaradas inconstitucionais pelo Poder Judiciário e por leis de efeitos concretos lesivas.",
+      "Qualquer lei municipal que aumente alíquota de tributo dentro dos limites constitucionais gera dever automático de indenizar todos os contribuintes do Município por dano moral.",
+      "Não responde por leis gerais constitucionais, salvo leis inconstitucionais ou de efeitos concretos lesivos.",
       "A ação regressiva da Fazenda Pública contra o servidor que agiu com culpa prescreve em sessenta dias contados da data do fato danoso.",
-      "Na ação indenizatória movida pelo cidadão contra o Município, é obrigatória a denunciação da lide ao servidor público, sob pena de extinção do processo sem resolução do mérito, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa."
+      "Na ação indenizatória movida pelo cidadão contra o Município, é obrigatória a denunciação da lide ao servidor público, sob pena de extinção do processo sem resolução do mérito."
     ],
     "answer": 1,
     "explanation": "Gabarito: B. Em regra, atos legislativos típicos (leis gerais, abstratas e constitucionais) não geram responsabilidade civil do Estado. Contudo, a jurisprudência do STF reconhece o dever de indenizar em duas hipóteses: (1) leis declaradas inconstitucionais que tenham causado dano anormal e específico ao particular; e (2) leis de efeitos concretos (materialmente administrativas) que imponham sacrifício especial a pessoas determinadas."
@@ -388,10 +388,10 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "Segundo o artigo 37, §§ 4º e 5º, da Constituição Federal de 1988, os atos de improbidade administrativa importarão, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível:",
     "options": [
-      "A suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, ressalvadas as respectivas ações de ressarcimento dos prazos prescricionais ordinários.",
+      "Suspensão dos direitos políticos, perda da função pública, indisponibilidade de bens e ressarcimento ao erário.",
       "A cassação perpétua dos direitos políticos, a pena de banimento do serviço público estadual e o confisco automático dos bens de parentes até o terceiro grau.",
-      "Apenas advertência escrita e multa administrativa de até dois salários mínimos, sendo constitucionalmente vedada a perda da função pública de servidor estável, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
-      "A prisão administrativa imediata decretada pela Mesa Diretora da Câmara Municipal pelo prazo máximo de noventa dias, inafiançável e insuscetível de habeas corpus, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa."
+      "Apenas advertência escrita e multa administrativa de até dois salários mínimos, sendo constitucionalmente vedada a perda da função pública de servidor estável.",
+      "A prisão administrativa imediata decretada pela Mesa Diretora da Câmara Municipal pelo prazo máximo de noventa dias, inafiançável e insuscetível de habeas corpus."
     ],
     "answer": 0,
     "explanation": "Gabarito: A. O art. 37, § 4º, da CF/88 fixa as 4 consequências constitucionais da improbidade administrativa: (1) suspensão dos direitos políticos (lembrando que o art. 15 da CF/88 veda a cassação de direitos políticos); (2) perda da função pública; (3) indisponibilidade dos bens; e (4) ressarcimento ao erário. O § 5º ressalva as ações de ressarcimento ao erário (sendo imprescritíveis, segundo o Tema 897 do STF, as ações de ressarcimento ao erário fundadas em ato doloso de improbidade)."
@@ -410,9 +410,9 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "De acordo com o artigo 40 da Constituição Federal de 1988 (com a redação dada pela Emenda Constitucional nº 103/2019), o regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário. Sobre as regras constitucionais de previdência do servidor público, assinale a alternativa CORRETA:",
     "options": [
-      "É permitida a existência de mais de um regime próprio de previdência social para os servidores civis em cada Município, podendo a Câmara Municipal instituir gestora previdenciária própria, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
-      "Os servidores abrangidos pelo regime próprio de previdência serão aposentados compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 anos de idade, na forma de lei complementar.",
-      "Aos ocupantes exclusivamente de cargo em comissão declarado em lei de livre nomeação e exoneração aplica-se obrigatoriamente o Regime Próprio de Previdência Social dos servidores efetivos, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato.",
+      "É permitida a existência de mais de um regime próprio de previdência social para os servidores civis em cada Município, podendo a Câmara Municipal instituir gestora previdenciária própria.",
+      "Aposentadoria compulsória com proventos proporcionais aos 70 anos, ou aos 75 anos na forma de lei complementar.",
+      "Aos ocupantes exclusivamente de cargo em comissão declarado em lei de livre nomeação e exoneração aplica-se obrigatoriamente o Regime Próprio de Previdência Social dos servidores efetivos.",
       "Os ocupantes de mandato eletivo e de emprego público temporário permanecem vinculados ao Regime Próprio de Previdência Social mesmo após a Emenda Constitucional nº 103/2019."
     ],
     "answer": 1,
@@ -432,8 +432,8 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "Nos termos do Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 008/2016), os requerimentos sujeitos à deliberação do Plenário ou ao despacho do Presidente da Câmara obedecem a regras estritas de tramitação. Acerca das espécies de proposições acessórias e requerimentos, assinale a alternativa CORRETA:",
     "options": [
-      "O requerimento de informações oficiais a Secretário Municipal independe de despacho da Presidência, podendo ser enviado diretamente pelo gabinete do Vereador com prazo coercitivo de 48 horas, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes.",
-      "O requerimento de constituição de Comissão Parlamentar de Inquérito (CPI) depende de aprovação prévia por maioria absoluta do Plenário em dois turnos de votação para ser instalado, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
+      "O requerimento de informações oficiais a Secretário Municipal independe de despacho da Presidência, podendo ser enviado diretamente pelo gabinete do Vereador com prazo coercitivo de 48 horas.",
+      "O requerimento de constituição de Comissão Parlamentar de Inquérito (CPI) depende de aprovação prévia por maioria absoluta do Plenário em dois turnos de votação para ser instalado.",
       "Requerimentos verbais ou escritos de simples expediente, como pedido de retirada de proposição pelo próprio autor antes da votação ou verificação de votação, são decididos pelo Presidente da Câmara na forma regimental.",
       "A Moção de Aplauso ou de Repúdio possui força cogente de lei ordinária e vincula obrigatoriamente o Poder Executivo Municipal à execução imediata de despesas orçamentárias."
     ],
@@ -477,9 +477,9 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "enunciado": "Com base na Lei Orgânica do Município de Cuiabá e no Regimento Interno da Câmara Municipal (Resolução nº 008/2016), a Comissão Parlamentar de Inquérito (CPI) terá poderes de investigação próprios das autoridades judiciais, além de outros previstos no Regimento. Para a criação de uma CPI na Câmara Municipal de Cuiabá, exige-se:",
     "options": [
       "Requerimento de, no mínimo, um terço (1/3) dos membros da Câmara Municipal, para apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público.",
-      "Proposta exclusiva da Mesa Diretora aprovada por dois terços (2/3) dos Vereadores, para apuração de quaisquer atos genéricos da Administração Municipal por prazo indeterminado, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora.",
+      "Proposta exclusiva da Mesa Diretora aprovada por dois terços (2/3) dos Vereadores, para apuração de quaisquer atos genéricos da Administração Municipal por prazo indeterminado.",
       "Autorização prévia do Tribunal de Justiça do Estado de Mato Grosso e requerimento subscrito pela maioria absoluta dos líderes partidários com assento na Casa.",
-      "Iniciativa popular subscrita por 5% do eleitorado municipal, cabendo à própria CPI decretar diretamente prisão preventiva, interceptação telefônica e indisponibilidade de bens, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes."
+      "Iniciativa popular subscrita por 5% do eleitorado municipal, cabendo à própria CPI decretar diretamente prisão preventiva, interceptação telefônica e indisponibilidade de bens."
     ],
     "answer": 0,
     "explanation": "Gabarito: A. Em simetria com o art. 58, § 3º, da CF/88, a LOM de Cuiabá e a Resolução nº 008/2016 exigem três requisitos cumulativos para criação de CPI: (1) requerimento de no mínimo 1/3 dos membros da Câmara (9 Vereadores em uma Casa de 27); (2) fato determinado; e (3) prazo certo. Suas conclusões são remetidas ao Ministério Público para responsabilização civil ou criminal dos infratores, respeitada a cláusula de reserva de jurisdição."
@@ -498,10 +498,10 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "O Técnico Legislativo que assessora a Secretaria das Comissões Permanentes e a Mesa Diretora deve dominar as regras de votação de emendas e substitutivos no Regimento Interno da Câmara de Cuiabá. Quando um projeto principal recebe um Substitutivo integral apresentado por Comissão Permanente competente, a regra geral regimental na Ordem do Dia estabelece que:",
     "options": [
-      "O substitutivo é automaticamente arquivado pela Mesa Diretora caso o autor do projeto original manifeste discordância verbal durante a discussão, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
-      "O substitutivo tem preferência regimental na votação sobre a proposição principal; se aprovado o substitutivo, ficam prejudicados o projeto original e as emendas a este oferecidas.",
+      "O substitutivo é automaticamente arquivado pela Mesa Diretora caso o autor do projeto original manifeste discordância verbal durante a discussão.",
+      "O substitutivo tem preferência regimental; se aprovado, prejudica o projeto original e suas emendas.",
       "As emendas supressivas e os substitutivos somente podem ser apreciados após a sanção ou o veto parcial do projeto pelo Prefeito Municipal.",
-      "Tanto o projeto original quanto o substitutivo devem ser votados conjuntamente e promulgados na forma de duas leis autônomas sobre a mesma matéria, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes."
+      "Tanto o projeto original quanto o substitutivo devem ser votados conjuntamente e promulgados na forma de duas leis autônomas sobre a mesma matéria."
     ],
     "answer": 1,
     "explanation": "Gabarito: B. Na técnica do processo legislativo regimental, o Substitutivo (proposição sucedânea que altera substancial, formal ou integralmente o projeto original) goza de preferência na votação sobre o projeto primitivo. Aprovado o substitutivo, o projeto original e as emendas a ele apresentadas restam prejudicados."
@@ -520,10 +520,10 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "A soberania popular no âmbito do Município de Cuiabá é exercida pelo sufrágio universal e pelo voto direto e secreto, bem como mediante plebiscito, referendo e iniciativa popular. Segundo a Lei Orgânica do Município de Cuiabá (em simetria com o art. 29, XIII, da CF/88), a iniciativa popular de projetos de lei de interesse específico do Município, da cidade ou de bairros poderá ser exercida pela manifestação de, pelo menos:",
     "options": [
-      "Um por cento (1%) dos habitantes recenseados no Estado de Mato Grosso, distribuídos por no mínimo três distritos municipais, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora.",
+      "Um por cento (1%) dos habitantes recenseados no Estado de Mato Grosso, distribuídos por no mínimo três distritos municipais.",
       "Três décimos por cento (0,3%) dos cidadãos inscritos nas zonas eleitorais da Região Metropolitana do Vale do Rio Cuiabá.",
       "Cinco por cento (5%) do eleitorado municipal, em projetos de lei de interesse específico do Município, da cidade ou de bairros.",
-      "Dez por cento (10%) dos servidores públicos efetivos da Prefeitura e da Câmara Municipal, mediante abaixo-assinado eletrônico, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental."
+      "Dez por cento (10%) dos servidores públicos efetivos da Prefeitura e da Câmara Municipal, mediante abaixo-assinado eletrônico."
     ],
     "answer": 2,
     "explanation": "Gabarito: C. Nos termos do art. 29, inciso XIII, da Constituição Federal e da Lei Orgânica do Município de Cuiabá, a iniciativa popular de projetos de lei de interesse específico do Município, da cidade ou de bairros exige a manifestação de, pelo menos, 5% (cinco por cento) do eleitorado municipal (não confundir com a iniciativa popular federal do art. 61, § 2º, da CF/88, que exige 1% do eleitorado nacional distribuído por 5 Estados com 0,3% em cada um)."
@@ -586,9 +586,9 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "As espécies normativas previstas no artigo 59 da Constituição Federal e na Lei Orgânica de Cuiabá incluem os Decretos Legislativos e as Resoluções. Acerca das características formais que distinguem o processo de elaboração dos Decretos Legislativos e das Resoluções em relação às Leis Ordinárias, assinale a alternativa CORRETA:",
     "options": [
-      "Os Decretos Legislativos dependem de sanção do Prefeito Municipal no prazo de quinze dias úteis, ao passo que as Resoluções são promulgadas pelo Tribunal de Contas, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
-      "Tanto os Decretos Legislativos quanto as Resoluções tratam de matérias de competência exclusiva da Câmara Municipal, NÃO se submetendo à sanção ou ao veto do Prefeito Municipal, sendo promulgados pelo Presidente da Câmara.",
-      "As Resoluções destinam-se a aprovar as contas anuais do Prefeito com efeitos externos, enquanto os Decretos Legislativos disciplinam apenas o Regimento Interno, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora.",
+      "Os Decretos Legislativos dependem de sanção do Prefeito Municipal no prazo de quinze dias úteis, ao passo que as Resoluções são promulgadas pelo Tribunal de Contas.",
+      "Tratam de matérias exclusivas da Câmara, sem sanção ou veto do Prefeito, promulgados pelo Presidente.",
+      "As Resoluções destinam-se a aprovar as contas anuais do Prefeito com efeitos externos, enquanto os Decretos Legislativos disciplinam apenas o Regimento Interno.",
       "Os Decretos Legislativos exigem aprovação unânime dos membros da Casa em dois turnos e destinam-se à instituição de tributos e isenções fiscais municipais."
     ],
     "answer": 1,
@@ -608,10 +608,10 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "Segundo o Manual de Redação da Presidência da República (3ª ed.), acerca da \"Identificação do Signatário\" nos expedientes oficiais e da definição da modalidade \"Mensagem\", assinale a alternativa CORRETA:",
     "options": [
-      "Todas as comunicações oficiais, sem nenhuma exceção, devem trazer o nome e o cargo da autoridade que as expede, inclusive aquelas assinadas pelo Presidente da República, dispensando a padronização de margens e a identificação funcional do signatário no expediente.",
+      "Todas as comunicações oficiais, sem nenhuma exceção, devem trazer o nome e o cargo da autoridade que as expede, inclusive aquelas assinadas pelo Presidente da República.",
       "Para evitar equívocos formais, o Manual recomenda que a assinatura da autoridade fique isolada na última página do expediente, separada da conclusão e do fecho.",
       "Excluídas as comunicações assinadas pelo Presidente da República, todas as demais devem informar o signatário; e a \"Mensagem\" é o instrumento de comunicação oficial entre os Chefes dos Poderes Públicos.",
-      "A \"Exposição de Motivos\" é o expediente interno utilizado por servidores de nível médio para solicitar férias, licenças ou materiais de expediente ao setor de recursos humanos, facultando-se o emprego de locuções corteses tradicionais e a renumeração automática dos artigos."
+      "A \"Exposição de Motivos\" é o expediente interno utilizado por servidores de nível médio para solicitar férias, licenças ou materiais de expediente ao setor de recursos humanos."
     ],
     "answer": 2,
     "explanation": "Gabarito: C. Conforme o MRPR (3ª ed.): (1) excluídas as comunicações assinadas pelo Presidente da República, todas as demais devem informar o signatário (nome em letras maiúsculas, sem negrito, e cargo abaixo); (2) para evitar equívocos, recomenda-se NÃO deixar a assinatura em página isolada do expediente (deve-se transferir ao menos a última frase do texto e o fecho para a página da assinatura); (3) a Mensagem é o instrumento oficial entre os Chefes dos Poderes Públicos (ex.: envio de projeto de lei ou razões de veto do Executivo ao Legislativo)."
@@ -633,7 +633,7 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
       "O emprego de siglas e acrônimos dispensa qualquer explicitação de seu significado por extenso na primeira referência quando o texto for dirigido a órgãos públicos.",
       "Deve-se empregar sinonímia abundante ao longo do texto legal, utilizando palavras diferentes em cada parágrafo para designar o mesmo instituto jurídico.",
       "Quando um artigo de lei for revogado, todos os artigos subsequentes devem ser renumerados automaticamente, aproveitando-se o número do dispositivo revogado para matéria nova.",
-      "Para a obtenção de precisão, deve-se expressar a ideia, quando repetida no texto, por meio das mesmas palavras, evitando sinonímia com propósito meramente estilístico, sendo vedada toda renumeração de artigos."
+      "Expressar a ideia repetida com as mesmas palavras, evitando sinonímia estilística e vedações de renumeração."
     ],
     "answer": 3,
     "explanation": "Gabarito: D. Conforme os arts. 11, II, \"b\", e 12, III, \"b\" e \"c\", da LC nº 95/1998: para obter precisão, deve-se expressar a ideia repetida pelas mesmas palavras (evitando sinonímia meramente estilística que gere ambiguidade jurídica), explicitar o significado da sigla na primeira referência, vedar o aproveitamento de número de dispositivo revogado/vetado/inconstitucional e vedar toda renumeração de artigos (usando letras maiúsculas para acréscimos, como art. 10-A, e a sigla \"(NR)\" ao final de dispositivo alterado)."
@@ -653,8 +653,8 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "enunciado": "O Manual de Redação da Presidência da República (3ª edição, revista, atualizada e ampliada) simplificou drasticamente os fechos para comunicações oficiais, reduzindo-os a apenas dois padrões para todas as modalidades de comunicação oficial (exceto para autoridades estrangeiras). Assinale a alternativa que apresenta CORRETAMENTE o emprego desses dois fechos:",
     "options": [
       "\"Respeitosamente,\" para autoridades superiores, inclusive o Presidente da República; e \"Atenciosamente,\" para autoridades de mesma hierarquia, de hierarquia inferior ou demais casos.",
-      "\"Respeitosamente,\" para autoridades de mesma hierarquia ou de hierarquia inferior; e \"Atenciosamente,\" exclusivamente para autoridades de hierarquia superior, permitindo a utilização de sinonímia estilística livre e o aproveitamento de números de artigos revogados.",
-      "\"Cordialmente,\" para comunicações dirigidas a Vereadores e \"Respeitosamente,\" apenas para comunicações encaminhadas a membros do Poder Judiciário, facultando-se o emprego de locuções corteses tradicionais e a renumeração automática dos artigos.",
+      "\"Respeitosamente,\" para autoridades de mesma hierarquia ou de hierarquia inferior; e \"Atenciosamente,\" exclusivamente para autoridades de hierarquia superior.",
+      "\"Cordialmente,\" para comunicações dirigidas a Vereadores e \"Respeitosamente,\" apenas para comunicações encaminhadas a membros do Poder Judiciário.",
       "\"Sem mais para o momento, reitero protestos de elevada estima e distinta consideração,\" como fecho padrão obrigatório nos ofícios legislativos."
     ],
     "answer": 0,
@@ -741,8 +741,8 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "enunciado": "De acordo com a Teoria das Três Idades e a Tabela de Temporalidade Documental, os documentos cumprem seu ciclo vital transitando entre os arquivos corrente, intermediário e permanente. As operações de passagem de documentos denominadas \"Transferência\" e \"Recolhimento\" correspondem, respectivamente, a:",
     "options": [
       "Transferência: passagem de documentos do arquivo corrente para o arquivo intermediário; Recolhimento: entrada de documentos no arquivo permanente.",
-      "Transferência: eliminação de documentos sem valor legal por fragmentação mecânica; Recolhimento: empréstimo de autos ao gabinete parlamentar, dispensando a lavratura de termo formal de avaliação, transferência ou recolhimento arquivístico.",
-      "Transferência: passagem de documentos do arquivo intermediário para o permanente; Recolhimento: passagem do arquivo corrente para o intermediário, independentemente dos prazos de guarda fixados na Tabela de Temporalidade Documental do órgão.",
+      "Transferência: eliminação de documentos sem valor legal por fragmentação mecânica; Recolhimento: empréstimo de autos ao gabinete parlamentar.",
+      "Transferência: passagem de documentos do arquivo intermediário para o permanente; Recolhimento: passagem do arquivo corrente para o intermediário.",
       "Transferência: remessa de correspondência externa pelos Correios; Recolhimento: autuação da capa do processo no setor de protocolo."
     ],
     "answer": 0,
@@ -762,9 +762,9 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "De acordo com a Lei Federal nº 10.048/2000 (atualizada pela Lei nº 14.626/2023), as repartições públicas, como a Câmara Municipal de Cuiabá, estão obrigadas a dispensar atendimento prioritário a grupos legalmente especificados. Assinale a alternativa que apresenta grupos que possuem direito legal ao atendimento prioritário:",
     "options": [
-      "Apenas autoridades políticas em exercício de mandato, magistrados e dirigentes sindicais credenciados junto à Mesa Diretora, centralizando unilateralmente as decisões sem abertura para o feedback construtivo da equipe.",
-      "Pessoas com deficiência, pessoas com transtorno do espectro autista (TEA), pessoas idosas (60+ anos), gestantes, lactantes, pessoas com criança de colo, obesos, pessoas com mobilidade reduzida e doadores de sangue.",
-      "Somente cidadãos com idade igual ou superior a 75 anos que comprovem renda familiar inferior a dois salários mínimos, substituindo a comunicação assertiva e o acolhimento institucional pela imposição hierárquica, priorizando a rigidez burocrática do setor sobre a escuta ativa e a empatia no atendimento.",
+      "Apenas autoridades políticas em exercício de mandato, magistrados e dirigentes sindicais credenciados junto à Mesa Diretora.",
+      "PcD, TEA, idosos (60+), gestantes, lactantes, criança de colo, obesos, mobilidade reduzida e doadores.",
+      "Somente cidadãos com idade igual ou superior a 75 anos que comprovem renda familiar inferior a dois salários mínimos.",
       "Exclusivamente gestantes a partir do oitavo mês de gestação e pessoas com deficiência física motora cadeirantes."
     ],
     "answer": 1,
@@ -785,9 +785,9 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "enunciado": "Um cidadão comparece à recepção da Câmara Municipal de Cuiabá exaltado porque uma demanda de seu bairro ainda não entrou na pauta de votação. Diante de um usuário insatisfeito ou alterado, a postura técnica recomendada pelas boas práticas de atendimento no serviço público e gestão de conflitos ao Técnico Legislativo consiste em:",
     "options": [
       "Elevar o tom de voz acima do cidadão para impor autoridade hierárquica e determinar sua retirada imediata da recepção.",
-      "Culpar nominalmente os Vereadores pela demora regimental e aconselhar o munícipe a interromper a sessão plenária a partir das galerias, substituindo a comunicação assertiva e o acolhimento institucional pela imposição hierárquica.",
-      "Manter o autocontrole emocional, praticar a escuta ativa sem interromper abruptamente o cidadão, acolher a demanda com urbanidade e orientá-lo sobre os canais formais.",
-      "Prometer ao cidadão que o próprio servidor incluirá o projeto na Ordem do Dia da sessão seguinte, mesmo sem competência regimental, priorizando a rigidez burocrática do setor sobre a escuta ativa e a empatia no atendimento."
+      "Culpar nominalmente os Vereadores pela demora regimental e aconselhar o munícipe a interromper a sessão plenária a partir das galerias.",
+      "Manter autocontrole emocional, escuta ativa, urbanidade e orientar pelos canais formais.",
+      "Prometer ao cidadão que o próprio servidor incluirá o projeto na Ordem do Dia da sessão seguinte, mesmo sem competência regimental."
     ],
     "answer": 2,
     "explanation": "Gabarito: C. No atendimento público de excelência, diante de usuários exaltados, o servidor deve preservar o equilíbrio emocional, utilizar escuta ativa e comunicação assertiva/não violenta, separar a pessoa do problema e fornecer informações precisas e verdadeiras, encaminhando a manifestação pelos canais institucionais (Ouvidoria Legislativa e SIC)."
@@ -809,7 +809,7 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
       "A destinação de recursos orçamentários para a manutenção das atividades administrativas do Poder Legislativo Municipal e de suas comissões.",
       "A abertura de créditos suplementares ou especiais mediante prévia autorização legislativa e indicação dos recursos correspondentes.",
       "A inclusão de autorização na Lei Orçamentária Anual para a contratação de operações de crédito por antecipação de receita orçamentária (ARO).",
-      "O início de programas ou projetos não incluídos na lei orçamentária anual; a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais; e a concessão ou utilização de créditos ilimitados."
+      "Programas fora da LOA, despesas acima dos créditos e abertura de créditos ilimitados."
     ],
     "answer": 3,
     "explanation": "Gabarito: D. O art. 167 da CF/88 veda expressamente: o início de programas ou projetos não incluídos na LOA (inciso I); a realização de despesas ou assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais (inciso II); e a concessão ou utilização de créditos ilimitados (inciso VII), além da transposição, remanejamento ou transferência de recursos sem prévia autorização legislativa (inciso VI)."
@@ -851,9 +851,9 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "enunciado": "Nas atividades de arquivo, manutenção e apoio administrativo da Câmara Municipal, a Norma Regulamentadora nº 6 (NR-6) disciplina o fornecimento e uso dos Equipamentos de Proteção Individual (EPI), como luvas, máscaras respiratórias PFF2 e óculos de proteção no manuseio de acervos antigos com poeira e fungos. Acerca das responsabilidades quanto ao EPI previstas na NR-6, assinale a alternativa CORRETA:",
     "options": [
       "Cabe ao servidor adquirir com recursos próprios o Equipamento de Proteção Individual no comércio local e apresentá-lo anualmente ao setor de recursos humanos.",
-      "Cabe à organização fornecer gratuitamente ao trabalhador o EPI adequado ao risco, em perfeito estado de conservação e funcionamento e com Certificado de Aprovação (CA) válido, cabendo ao trabalhador utilizá-lo apenas para a finalidade a que se destina e responsabilizar-se pela sua guarda e conservação.",
-      "O EPI pode ser comercializado e distribuído aos trabalhadores mesmo sem possuir o Certificado de Aprovação (CA) expedido pelo órgão nacional competente em matéria de segurança e saúde no trabalho, transferindo exclusivamente ao servidor a responsabilidade financeira pela aquisição e manutenção do equipamento.",
-      "O uso de Equipamento de Proteção Individual dispensa o órgão público de adotar prioritariamente medidas de proteção coletiva (EPC) e de organização administrativa do ambiente laboral, eximindo a instituição do fornecimento gratuito de equipamentos e da implementação de medidas coletivas, dispensando a exigência de Certificado de Aprovação válido e o registro formal de comunicação de acidente."
+      "A organização fornece gratuitamente EPI com CA válido; o trabalhador utiliza para a finalidade correta e cuida de sua guarda e conservação.",
+      "O EPI pode ser comercializado e distribuído aos trabalhadores mesmo sem possuir o Certificado de Aprovação (CA) expedido pelo órgão nacional competente em matéria de segurança e saúde no trabalho.",
+      "O uso de Equipamento de Proteção Individual dispensa o órgão público de adotar prioritariamente medidas de proteção coletiva (EPC) e de organização administrativa do ambiente laboral."
     ],
     "answer": 1,
     "explanation": "Gabarito: B. De acordo com a NR-6: (1) o empregador/órgão é obrigado a fornecer os EPIs gratuitamente, adequados ao risco, com Certificado de Aprovação (CA) válido, higienizá-los periodicamente e treinar o trabalhador; (2) o trabalhador deve usar o EPI apenas para a finalidade a que se destina, responsabilizar-se pela guarda e conservação e comunicar qualquer alteração que o torne impróprio para uso; e (3) na hierarquia de controle de riscos (NR-1/NR-6), o EPI é medida complementar quando as medidas de proteção coletiva (EPC) não oferecem proteção completa ou estão sendo implantadas."
@@ -872,8 +872,8 @@ export const QUESTS_ESPECIFICOS_SIM_03 = [
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
     "enunciado": "No âmbito das normas de Higiene e Segurança do Trabalho e da legislação acidentária (arts. 19 e 20 da Lei nº 8.213/1991 e LC Municipal nº 093/2003), equiparam-se ao acidente de trabalho as doenças ocupacionais, que se subdividem em \"Doença Profissional\" (tecnopatia) e \"Doença do Trabalho\" (mesopatia), além dos conceitos técnicos de \"Ato Inseguro\" e \"Condição Insegura\". Sobre esses conceitos, é CORRETO afirmar que:",
     "options": [
-      "As doenças degenerativas naturais da idade e as doenças endêmicas comuns que não guardam relação com a função exercida pelo servidor são sempre classificadas como acidentes de trabalho típicos, dispensando a exigência de Certificado de Aprovação válido e o registro formal de comunicação de acidente.",
-      "A Condição Insegura refere-se exclusivamente à imprudência voluntária do trabalhador que retira os dispositivos de proteção das máquinas, ao passo que o Ato Inseguro é sinônimo de desastre natural, eximindo a instituição do fornecimento gratuito de equipamentos e da implementação de medidas coletivas.",
+      "As doenças degenerativas naturais da idade e as doenças endêmicas comuns que não guardam relação com a função exercida pelo servidor são sempre classificadas como acidentes de trabalho típicos.",
+      "A Condição Insegura refere-se exclusivamente à imprudência voluntária do trabalhador que retira os dispositivos de proteção das máquinas, ao passo que o Ato Inseguro é sinônimo de desastre natural.",
       "A Condição Insegura consiste na falha física ou irregularidade existente no próprio ambiente ou equipamento de trabalho, enquanto o Ato Inseguro decorre do comportamento humano contrário às normas de segurança.",
       "Acidentes sofridos pelo servidor em viagem a serviço da instituição ou durante o expediente no local de trabalho não geram dever de registro ou comunicação oficial pela chefia."
     ],

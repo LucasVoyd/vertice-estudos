@@ -12,7 +12,7 @@ export const QUESTS_BASICOS_SIM_04 = [
     "banca": "Instituto Selecon",
     "year": 2026,
     "cargo": "Técnico Legislativo — Câmara de Cuiabá",
-    "enunciado": "Na concepção sociolinguística contemporânea adotada pela banca Instituto Selecon, a língua portuguesa apresenta múltiplas variedades determinadas por fatores geográficos, sociais, etários, históricos e contextuais. Considerando um cidadão cuiabano que, ao depor em audiência pública na Câmara Municipal, emprega expressões regionais como \"tchê\" ou \"vixe, num deu certo não\", o Técnico Legislativo deve compreender que:",
+    "enunciado": "Na concepção sociolinguística contemporânea aplicada aos estudos da linguagem, a língua portuguesa apresenta múltiplas variedades determinadas por fatores geográficos, sociais, etários, históricos e contextuais. Considerando um cidadão cuiabano que, ao depor em audiência pública na Câmara Municipal, emprega expressões regionais como \"tchê\" ou \"vixe, num deu certo não\", o Técnico Legislativo deve compreender que:",
     "options": [
       "A variedade regional oral constitui desvio gramatical patológico que invalida o registro da manifestação popular nos anais da audiência.",
       "As variedades regionais (diatópicas) e sociais (diastráticas) são realizações legítimas da língua conforme o contexto e a origem do falante, cabendo distinguir adequação comunicativa de erro absoluto.",

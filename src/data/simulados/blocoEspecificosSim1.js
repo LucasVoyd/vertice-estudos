@@ -55,10 +55,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Quando a Câmara Municipal de Cuiabá, por meio de norma interna de organização administrativa, subdivide sua Secretaria-Geral em Coordenadoria de Processo Legislativo e Coordenadoria de Protocolo e Arquivo, distribuindo internamente competências dentro da mesma estrutura organizacional, ocorre o fenômeno administrativo denominado:",
     "alternativas": [
-      "Descentralização por outorga legal, criando-se novas pessoas jurídicas de direito público com patrimônio próprio, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
-      "Controle finalístico ou tutela ministerial, no qual inexiste hierarquia ou subordinação entre as coordenadorias e a Mesa Diretora, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
+      "Descentralização por outorga legal, criando-se novas pessoas jurídicas de direito público com patrimônio próprio.",
+      "Controle finalístico ou tutela ministerial, no qual inexiste hierarquia ou subordinação entre as coordenadorias e a Mesa Diretora.",
       "Descentralização por delegação negocial, mediante contrato de concessão firmado com particular.",
-      "Desconcentração administrativa, que consiste na distribuição interna de competências dentro de uma mesma pessoa jurídica, mantendo-se o vínculo de subordinação hierárquica entre os órgãos criados."
+      "Desconcentração administrativa, que distribui competências internamente na mesma pessoa jurídica com vínculo hierárquico."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Mnemônico essencial para a Selecon: DESCONCENTRAÇÃO = \"CO\" de Criação de Órgãos dentro da MESMA pessoa jurídica (há hierarquia e subordinação!). DESCENTRALIZAÇÃO = \"CE\" de Criação de Entidades (Autarquia, Fundação, EP, SEM) ou delegação a terceiros — envolve DUAS pessoas jurídicas distintas (não há hierarquia, apenas controle finalístico/tutela/supervisão)."
@@ -76,10 +76,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A Câmara Municipal de Cuiabá é o órgão legislativo do Município. Sob a ótica da Teoria do Órgão (formulada por Otto Gierke) e da classificação doutrinária dos órgãos públicos (Hely Lopes Meirelles), é correto afirmar que a Câmara Municipal:",
     "alternativas": [
-      "é um órgão público despersonalizado, classificado quanto à posição estatal como órgão independente e quanto à atuação funcional como órgão colegiado, detendo, contudo, capacidade processual para defender em juízo suas prerrogativas institucionais.",
-      "possui personalidade jurídica própria de direito público, distinta da personalidade jurídica do Município de Cuiabá, respondendo com patrimônio próprio por todas as dívidas civis, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
+      "é órgão público despersonalizado, independente e colegiado, mas dotado de capacidade processual para defender suas prerrogativas.",
+      "possui personalidade jurídica própria de direito público, distinta da personalidade jurídica do Município de Cuiabá, respondendo com patrimônio próprio por todas as dívidas civis.",
       "classifica-se quanto à posição estatal como órgão subalterno subordinado hierarquicamente à Prefeitura Municipal de Cuiabá.",
-      "atua perante os cidadãos por meio de contrato de mandato civil de representação, de modo que os atos de seus servidores não são imputados ao Município, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato."
+      "atua perante os cidadãos por meio de contrato de mandato civil de representação, de modo que os atos de seus servidores não são imputados ao Município."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Órgãos públicos NÃO possuem personalidade jurídica própria (quem tem personalidade jurídica é o Município de Cuiabá). Todavia, a jurisprudência (Súmula 525 do STJ) reconhece que a Câmara Municipal possui \"personalidade judiciária\" (capacidade processual ativa e passiva restrita) para defender em juízo seus direitos institucionais e prerrogativas próprias. Quanto à posição estatal, a Câmara é Órgão Independente (previsto diretamente na Constituição/Lei Orgânica, no topo de Poder) e Colegiado (pluripessoal)."
@@ -97,7 +97,7 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A Constituição Federal (art. 37, inciso V) e a doutrina administrativa estabelecem distinções rigorosas entre cargo efetivo, cargo em comissão, emprego público e função de confiança. Assinale a alternativa correta acerca dessas categorias no serviço público:",
     "alternativas": [
-      "As funções de confiança destinam-se às atribuições de direção, chefia e assessoramento e são exercidas exclusivamente por servidores ocupantes de cargo efetivo, enquanto os cargos em comissão são de livre nomeação e exoneração, devendo a lei reservar um percentual mínimo destes para servidores de carreira.",
+      "As funções de confiança são exclusivas de servidores efetivos; os cargos em comissão reservam percentual mínimo para carreira.",
       "Tanto as funções de confiança quanto os cargos de provimento efetivo podem ser livremente preenchidos por pessoas sem vínculo prévio com a Administração Pública (\"ad nutum\").",
       "Os titulares de emprego público nas empresas estatais submetem-se ao regime estatutário da Lei Complementar nº 93/2003 e adquirem estabilidade constitucional automática após dois anos de exercício.",
       "Os Vereadores e o Prefeito Municipal classificam-se doutrinariamente como \"particulares em colaboração com o Poder Público\", equiparando-se aos mesários eleitorais e jurados."
@@ -224,9 +224,9 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "enunciado": "No exercício do Controle Administrativo (ou Controle Interno / Autotutela), a Administração Pública revê seus próprios atos. De acordo com a Súmula 473 do Supremo Tribunal Federal e a doutrina administrativa, assinale a alternativa que distingue corretamente a Anulação da Revogação do ato administrativo:",
     "alternativas": [
       "A anulação recai apenas sobre atos válidos e oportunos, operando efeitos ex nunc (não retroativos).",
-      "Tanto a Administração Pública quanto o Poder Judiciário podem revogar atos administrativos discricionários legítimos do Poder Legislativo quando discordarem de sua conveniência, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato.",
-      "Os atos administrativos vinculados e os atos já exauridos (consumados) são plenamente passíveis de revogação a qualquer tempo, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
-      "A Administração pode anular seus próprios atos quando eivados de vícios que os tornem ilegais, produzindo efeitos retroativos (ex tunc), ou revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, produzindo efeitos prospectivos (ex nunc)."
+      "Tanto a Administração Pública quanto o Poder Judiciário podem revogar atos administrativos discricionários legítimos do Poder Legislativo quando discordarem de sua conveniência.",
+      "Os atos administrativos vinculados e os atos já exauridos (consumados) são plenamente passíveis de revogação a qualquer tempo.",
+      "A Administração pode anular atos ilegais (efeitos ex tunc) ou revogar atos inconvenientes (ex nunc), respeitados direitos adquiridos."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Súmula 473 do STF: 1) ANULAÇÃO: recai sobre ato ILEGAL (vinculado ou discricionário), pode ser feita pela Administração ou pelo Judiciário, e produz efeitos EX TUNC (retroage à origem); 2) REVOGAÇÃO: recai sobre ato VÁLIDO/LEGAL e DISCRICIONÁRIO que se tornou inconveniente ou inoportuno, é PRIVATIVA da Administração que o praticou (Judiciário NUNCA revoga ato de outro Poder!) e produz efeitos EX NUNC (daqui para a frente)."
@@ -244,10 +244,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Nos termos do Art. 31 da Constituição Federal e da Lei Orgânica do Município de Cuiabá, a fiscalização do Município é exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei. Sobre o controle externo das contas anuais do Prefeito Municipal de Cuiabá, é correto afirmar que:",
     "alternativas": [
-      "O controle externo da Câmara Municipal de Cuiabá será exercido com o auxílio do Tribunal de Contas do Estado de Mato Grosso (TCE-MT), cujo parecer prévio sobre as contas que o Prefeito deve anualmente prestar só deixará de prevalecer por decisão de 2/3 (dois terços) dos membros da Câmara Municipal.",
+      "O controle externo é exercido com auxílio do TCE-MT, cujo parecer prévio só deixa de prevalecer por decisão de 2/3 da Câmara.",
       "É permitida a criação de um Tribunal ou Conselho de Contas próprio do Município de Cuiabá por meio de resolução da Câmara Municipal.",
-      "O parecer prévio emitido pelo Tribunal de Contas do Estado sobre as contas de governo do Prefeito pode ser derrubado pelo voto da maioria simples dos vereadores presentes na sessão, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
-      "Cabe exclusivamente ao Tribunal de Contas do Estado julgar em definitivo as contas anuais de governo do Prefeito, tendo a Câmara Municipal papel meramente consultivo, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato."
+      "O parecer prévio emitido pelo Tribunal de Contas do Estado sobre as contas de governo do Prefeito pode ser derrubado pelo voto da maioria simples dos vereadores presentes na sessão.",
+      "Cabe exclusivamente ao Tribunal de Contas do Estado julgar em definitivo as contas anuais de governo do Prefeito, tendo a Câmara Municipal papel meramente consultivo."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Conforme o Art. 31, §§ 1º a 4º da CF/88 e a Lei Orgânica de Cuiabá: 1) Quem JULGA as contas anuais do Prefeito é a CÂMARA MUNICIPAL; 2) O TCE-MT auxilia a Câmara emitindo PARECER PRÉVIO; 3) Esse parecer prévio do TCE só deixa de prevalecer por decisão de 2/3 (dois terços) dos membros da Câmara; 4) É VEDADA a criação de Tribunais, Conselhos ou órgãos de Contas Municipais (Art. 31, § 4º)."
@@ -308,8 +308,8 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "enunciado": "Acerca dos Direitos e Deveres Individuais e Coletivos insculpidos no Art. 5º da Constituição Federal de 1988, assinale a afirmativa correta:",
     "alternativas": [
       "A obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal, depende sempre do pagamento prévio de taxa de expediente.",
-      "É plena a liberdade de associação para fins lícitos, inclusive a de caráter paramilitar, podendo as associações ser compulsoriamente dissolvidas em definitivo por simples ato administrativo do Prefeito, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
-      "Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, desde que obtenham autorização prévia formal da autoridade policial com antecedência mínima de trinta dias, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa.",
+      "É plena a liberdade de associação para fins lícitos, inclusive a de caráter paramilitar, podendo as associações ser compulsoriamente dissolvidas em definitivo por simples ato administrativo do Prefeito.",
+      "Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, desde que obtenham autorização prévia formal da autoridade policial com antecedência mínima de trinta dias.",
       "A casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial."
     ],
     "gabarito": "D",
@@ -350,7 +350,7 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "enunciado": "Nos termos do Art. 12, § 3º da Constituição Federal de 1988, a lei não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos na própria Constituição. Assinale a alternativa que apresenta APENAS cargos que são privativos de brasileiro NATO:",
     "alternativas": [
       "Prefeito Municipal, Presidente da Câmara Municipal de Vereadores, Governador de Estado e Juiz de Direito.",
-      "Presidente e Vice-Presidente da República, Presidente da Câmara dos Deputados, Presidente do Senado Federal, Ministro do Supremo Tribunal Federal, membros da carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa.",
+      "Presidente e Vice-Presidente, Presidentes da Câmara e Senado, Ministro do STF, diplomata, oficial das Forças Armadas e Min. da Defesa.",
       "Senador da República, Deputado Federal, Ministro do Superior Tribunal de Justiça e Procurador-Geral da República.",
       "Vereador, Secretário Municipal, Auditor do Tribunal de Contas e Delegado da Polícia Federal."
     ],
@@ -370,10 +370,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "O Art. 37, inciso XVI da Constituição Federal veda, como regra geral, a acumulação remunerada de cargos, empregos e funções públicas. Contudo, desde que haja compatibilidade de horários e seja observado o teto remuneratório constitucional, é permitida a acumulação remunerada de:",
     "alternativas": [
-      "dois cargos de Técnico Legislativo em câmaras municipais vizinhas, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato.",
+      "dois cargos de Técnico Legislativo em câmaras municipais vizinhas.",
       "três cargos de médico no âmbito do Sistema Único de Saúde.",
-      "dois cargos de professor; a de um cargo de professor com outro técnico ou científico; ou a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.",
-      "um cargo de Técnico Legislativo de nível médio com qualquer outro cargo administrativo de nível médio na Prefeitura, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa."
+      "dois cargos de professor; um de professor com técnico ou científico; ou dois cargos privativos de profissionais de saúde.",
+      "um cargo de Técnico Legislativo de nível médio com qualquer outro cargo administrativo de nível médio na Prefeitura."
     ],
     "gabarito": "C",
     "explicacao": "Gabarito: C. Conforme o Art. 37, XVI da CF/88, as únicas exceções constitucionais ordinárias de acumulação remunerada (havendo compatibilidade de horários) são: a) dois cargos de professor; b) um cargo de professor com outro técnico ou científico; c) dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. Nota: o STJ consolida que \"cargo técnico ou científico\" exige nível superior ou habilitação profissional específica, não abrangendo cargos de rotina administrativa de nível médio geral."
@@ -391,10 +391,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Segundo o Art. 41 da Constituição Federal de 1988, são estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público, sendo condição obrigatória para a aquisição da estabilidade a avaliação especial de desempenho por comissão instituída para essa finalidade. Uma vez adquirida a estabilidade, o servidor público estável SÓ perderá o cargo:",
     "alternativas": [
-      "automaticamente ao atingir sessenta anos de idade ou vinte e cinco anos de serviço público, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato, operando efeitos patrimoniais automáticos sem possibilidade de revisão por autotutela administrativa.",
-      "por livre conveniência política da nova Mesa Diretora eleita ao início de cada legislatura, independentemente de previsão em lei específica ou de instauração de contraditório e ampla defesa, ficando afastado o controle jurisdicional ou administrativo sobre a legalidade e o mérito do ato.",
+      "automaticamente ao atingir sessenta anos de idade ou vinte e cinco anos de serviço público.",
+      "por livre conveniência política da nova Mesa Diretora eleita ao início de cada legislatura.",
       "mediante simples decisão monocrática em sindicância sumária sem contraditório.",
-      "em virtude de sentença judicial transitada em julgado; mediante processo administrativo em que lhe seja assegurada ampla defesa; mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa; ou para adequação aos limites de despesa com pessoal."
+      "sentença judicial transitada em julgado, processo administrativo, avaliação periódica de desempenho ou limite de pessoal."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. As 4 hipóteses constitucionais de perda do cargo pelo servidor estável (Art. 41, § 1º, I a III c/c Art. 169, § 4º da CF/88) são: 1) sentença judicial transitada em julgado; 2) processo administrativo disciplinar com ampla defesa; 3) avaliação periódica de desempenho (na forma de lei complementar, com ampla defesa); e 4) excesso de despesa com pessoal (após redução de pelo menos 20% dos cargos em comissão/funções de confiança e exoneração dos servidores não estáveis)."
@@ -412,10 +412,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "De acordo com o Regimento Interno da Câmara Municipal de Cuiabá (Resolução nº 08/2016) e a Lei Orgânica Municipal, a respeito da estrutura e funcionamento da Mesa Diretora e das Sessões da Câmara, assinale a afirmativa correta:",
     "alternativas": [
-      "A Mesa Diretora é o órgão colegiado diretor dos trabalhos legislativos e administrativos da Câmara, composta pelo Presidente, 1º e 2º Vice-Presidentes e 1º e 2º Secretários, eleitos para mandato de 2 (dois) anos.",
-      "O Plenário da Câmara Municipal é subordinado hierarquicamente às Comissões Temporárias de Representação, que podem anular leis aprovadas pelos Vereadores, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
+      "A Mesa Diretora é colegiada (Presidente, 1º e 2º Vices, 1º e 2º Secretários), eleita para mandato bienal de dois anos.",
+      "O Plenário da Câmara Municipal é subordinado hierarquicamente às Comissões Temporárias de Representação, que podem anular leis aprovadas pelos Vereadores.",
       "As sessões ordinárias da Câmara Municipal de Cuiabá são realizadas em sigilo absoluto, sendo vedado o acesso da imprensa ou de cidadãos às galerias.",
-      "A posse dos Vereadores, do Prefeito e do Vice-Prefeito eleitos ocorre no dia 15 de março do primeiro ano da legislatura, sob a presidência do Juiz Eleitoral, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes."
+      "A posse dos Vereadores, do Prefeito e do Vice-Prefeito eleitos ocorre no dia 15 de março do primeiro ano da legislatura, sob a presidência do Juiz Eleitoral."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Conforme o Regimento Interno (Resolução nº 08/2016) e a LOM de Cuiabá: a Mesa Diretora compõe-se de Presidente, 1º e 2º Vice-Presidentes e 1º e 2º Secretários, com mandato de 2 anos; o Plenário é o órgão deliberativo soberano; as sessões são públicas; e a sessão preparatória de posse ocorre em 1º de janeiro do primeiro ano da legislatura."
@@ -434,7 +434,7 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "enunciado": "No âmbito da Câmara Municipal de Cuiabá, as Comissões técnicas desempenham papel central no estudo e emissão de pareceres sobre proposições legislativas. Sobre as Comissões Permanentes e Temporárias previstas no Regimento Interno (Resolução nº 08/2016), é correto afirmar que:",
     "alternativas": [
       "As Comissões Permanentes extinguem-se automaticamente a cada trinta dias ou logo após emitirem seu primeiro parecer.",
-      "Na constituição da Mesa e de cada Comissão é assegurada, tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares que participam da Câmara.",
+      "Na constituição da Mesa e das Comissões é assegurada, tanto quanto possível, a representação proporcional de partidos e blocos.",
       "O Presidente da Câmara Municipal é membro nato e relator obrigatório de todas as Comissões Permanentes e Parlamentares de Inquérito.",
       "O parecer contrário da Comissão de Cultura sobre o mérito artístico de um projeto impede que a CCJR analise sua constitucionalidade."
     ],
@@ -454,9 +454,9 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Uma Comissão Parlamentar de Inquérito (CPI) regularmente instaurada na Câmara Municipal de Cuiabá detém poderes de investigação próprios das autoridades judiciais, mas submete-se à cláusula constitucional da \"reserva de jurisdição\". Assim, no exercício de seus trabalhos investigativos, a CPI municipal:",
     "alternativas": [
-      "pode julgar e condenar criminalmente os investigados, aplicando penas privativas de liberdade ao final do relatório, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
-      "pode decretar diretamente a prisão temporária de secretários municipais e expedir mandado de busca e apreensão na residência de empresários, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes.",
-      "pode ouvir testemunhas sob compromisso, requisitar documentos públicos e determinar a oitiva de investigados, mas NÃO pode determinar interceptação telefônica (grampo), busca e apreensão domiciliar nem decretar prisão preventiva.",
+      "pode julgar e condenar criminalmente os investigados, aplicando penas privativas de liberdade ao final do relatório.",
+      "pode decretar diretamente a prisão temporária de secretários municipais e expedir mandado de busca e apreensão na residência de empresários.",
+      "pode ouvir testemunhas e requisitar documentos públicos, mas não decretar interceptação telefônica nem prisão.",
       "não possui competência para convocar servidores municipais nem requisitar informações de órgãos da Prefeitura."
     ],
     "gabarito": "C",
@@ -475,10 +475,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "No funcionamento do Plenário da Câmara Municipal de Cuiabá, a distinção técnica entre \"maioria simples\" (ou relativa), \"maioria absoluta\" e \"maioria qualificada de dois terços (2/3)\" é essencial para o controle das votações pelo Técnico Legislativo. Assinale a alternativa que conceitua corretamente esses quóruns:",
     "alternativas": [
-      "Em uma Câmara Municipal composta por 27 vereadores, a maioria absoluta corresponde a exatamente 10 vereadores, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora.",
-      "Maioria simples exige o voto favorável da totalidade dos membros da Câmara, enquanto maioria absoluta exige apenas um terço dos presentes, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes.",
+      "Em uma Câmara Municipal composta por 27 vereadores, a maioria absoluta corresponde a exatamente 10 vereadores.",
+      "Maioria simples exige o voto favorável da totalidade dos membros da Câmara, enquanto maioria absoluta exige apenas um terço dos presentes.",
       "Para a aprovação de uma Lei Complementar Municipal basta o quórum de maioria simples dos presentes.",
-      "Maioria simples corresponde a mais da metade dos vereadores presentes na sessão, enquanto maioria absoluta corresponde ao primeiro número inteiro superior à metade do total de membros integrantes da Câmara Municipal."
+      "Maioria simples é mais da metade dos presentes na sessão; maioria absoluta é mais da metade do total de membros."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Regra constitucional (Art. 47 e Art. 69 da CF/88) e da LOM de Cuiabá: 1) Maioria Simples (regra geral das Leis Ordinárias): mais da metade dos PRESENTES na sessão, desde que esteja presente a maioria absoluta dos membros da Casa; 2) Maioria Absoluta (exigida para Leis Complementares e derrubada de veto): primeiro número inteiro acima da metade do TOTAL de membros da Casa (ex: em 27 membros, metade é 13,5 -> maioria absoluta = 14 vereadores!)."
@@ -496,9 +496,9 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Conforme o Art. 29 da Constituição Federal e a Lei Orgânica do Município de Cuiabá, o processo legislativo de reforma da própria Lei Orgânica Municipal (Emenda à Lei Orgânica) exige rito especial e quórum qualificado. Para que uma proposta de Emenda à Lei Orgânica de Cuiabá seja aprovada, ela deve ser:",
     "alternativas": [
-      "votada em dois turnos, com o interstício mínimo de 10 (dez) dias, e aprovada por 2/3 (dois terços) dos membros da Câmara Municipal, sendo promulgada pela Mesa da Câmara com o respectivo número de ordem.",
-      "votada em turno único por maioria simples e encaminhada obrigatoriamente à sanção ou veto do Prefeito Municipal, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
-      "proposta exclusivamente pelo Presidente do Tribunal de Justiça de Mato Grosso e votada em três turnos, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes.",
+      "votada em dois turnos, com interstício mínimo de 10 dias, e aprovada por dois terços dos membros da Câmara.",
+      "votada em turno único por maioria simples e encaminhada obrigatoriamente à sanção ou veto do Prefeito Municipal.",
+      "proposta exclusivamente pelo Presidente do Tribunal de Justiça de Mato Grosso e votada em três turnos.",
       "aprovada por maioria absoluta e sancionada pelo Governador do Estado."
     ],
     "gabarito": "A",
@@ -518,7 +518,7 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "enunciado": "Concluída a votação de um Projeto de Lei Ordinária na Câmara Municipal de Cuiabá, o autógrafo é enviado ao Prefeito Municipal para a fase executiva de deliberação (sanção ou veto). Acerca das regras constitucionais e da Lei Orgânica sobre sanção e veto, assinale a alternativa correta:",
     "alternativas": [
       "É permitido ao Prefeito Municipal apor veto parcial suprimindo apenas a palavra \"não\" do meio de uma frase do artigo, alterando o sentido da norma aprovada pelos vereadores.",
-      "Se o Prefeito considerar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á total ou parcialmente no prazo de 15 (quinze) dias úteis, contados da data do recebimento, sendo que o veto parcial somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea.",
+      "Vetar em até 15 dias úteis; o veto parcial abrange texto integral de artigo, parágrafo, inciso ou alínea.",
       "Decorrido o prazo de quinze dias úteis em silêncio do Prefeito, importa isso em veto tácito integral do projeto de lei.",
       "O veto do Prefeito é irrecorrível e definitivo, não podendo ser reapreciado pela Câmara Municipal."
     ],
@@ -539,9 +539,9 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "enunciado": "A elaboração, a redação, a alteração e a consolidação das leis obedecem às normas de Técnica Legislativa fixadas na Lei Complementar nº 95/1998. Sobre a estruturação e a articulação dos textos legais, é correto afirmar que:",
     "alternativas": [
       "Quando o artigo possuir apenas um parágrafo, este deverá ser grafado obrigatoriamente com o símbolo \"§ 1º - único\".",
-      "Os artigos desdobram-se diretamente em alíneas representadas por algarismos romanos, sendo vedado o uso de parágrafos e incisos, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
-      "A lei estrutura-se em três partes básicas; a unidade básica de articulação é o artigo, indicado pela abreviatura \"Art.\", seguida de numeração ordinal até o nono e cardinal a partir do décimo.",
-      "A cláusula de revogação nos projetos de lei atuais deve ser sempre genérica (\"Revogam-se as disposições em contrário\"), sendo proibido enumerar expressamente as leis revogadas, ficando dispensada a exigência de quórum qualificado ou de parecer das comissões permanentes."
+      "Os artigos desdobram-se diretamente em alíneas representadas por algarismos romanos, sendo vedado o uso de parágrafos e incisos.",
+      "Estrutura-se em três partes básicas; o artigo usa numeração ordinal até o nono e cardinal a partir do décimo.",
+      "A cláusula de revogação nos projetos de lei atuais deve ser sempre genérica (\"Revogam-se as disposições em contrário\"), sendo proibido enumerar expressamente as leis revogadas."
     ],
     "gabarito": "C",
     "explicacao": "Gabarito: C. Regras de ouro da LC nº 95/1998 (Arts. 3º, 9º e 10): 1) Estrutura: Parte Preliminar (epígrafe, ementa, preâmbulo, enunciado do objeto), Parte Normativa e Parte Final (disposições transitórias, vigência e cláusula de revogação); 2) Numeração: ordinal até o Art. 9º e cardinal a partir do Art. 10 (sem \"º\"!); 3) Quando houver apenas um parágrafo, escreve-se por extenso \"Parágrafo único.\" (e não \"§ único\"); 4) Os artigos desdobram-se em parágrafos (§) ou incisos (algarismos romanos: I, II), estes em alíneas (a, b) e estas em itens (1, 2); 5) O Art. 9º da LC 95/98 exige revogação EXPRESSA e específica, vedando a velha fórmula \"revogam-se as disposições em contrário\"."
@@ -559,9 +559,9 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "No processo legislativo municipal, o respeito às regras de iniciativa (capacidade de deflagrar o processo legislativo) é essencial para evitar o chamado \"vício formal subjetivo de inconstitucionalidade\". Segundo a Constituição Federal e a Lei Orgânica de Cuiabá, são de iniciativa PRIVATIVA do Prefeito Municipal as leis que disponham sobre:",
     "alternativas": [
-      "a criação, transformação ou extinção de cargos, funções ou empregos públicos na Administração Direta e Autárquica do Poder Executivo, ou aumento de sua remuneração.",
-      "a organização interna dos serviços administrativos da Câmara Municipal e a fixação dos vencimentos dos cargos efetivos do quadro do Poder Legislativo, produzindo efeitos normativos imediatos sem necessidade de sanção ou promulgação regimental.",
-      "a denominação de vias e logradouros públicos e a concessão de títulos de cidadão cuiabano, independentemente de deliberação plenária ou de manifestação prévia da Mesa Diretora.",
+      "a criação, transformação ou extinção de cargos públicos e a fixação da remuneração no âmbito do Poder Executivo.",
+      "a organização interna dos serviços administrativos da Câmara Municipal e a fixação dos vencimentos dos cargos efetivos do quadro do Poder Legislativo.",
+      "a denominação de vias e logradouros públicos e a concessão de títulos de cidadão cuiabano.",
       "a criação de Comissões Parlamentares de Inquérito no âmbito da Câmara Municipal."
     ],
     "gabarito": "A",
@@ -581,8 +581,8 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "enunciado": "De acordo com o Manual de Redação da Presidência da República (3ª edição, revista, atualizada e ampliada), a redação oficial é a maneira pela qual o Poder Público redige comunicações oficiais e atos normativos. Acerca dos atributos da redação oficial e da unificação do \"Padrão Ofício\", assinale a afirmativa correta:",
     "alternativas": [
       "A redação oficial caracteriza-se pelos atributos da clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, e uso da norma-padrão.",
-      "A redação oficial estimula a polissemia literária, o subjetivismo pessoal do redator e o uso abundante de adjetivos laudatórios para demonstrar erudição, facultando-se o emprego de locuções corteses tradicionais e a renumeração automática dos artigos.",
-      "Na 3ª edição do Manual, o \"Aviso\" passou a ser o único documento permitido para a comunicação interna entre servidores de mesmo nível hierárquico, dispensando a padronização de margens e a identificação funcional do signatário no expediente.",
+      "A redação oficial estimula a polissemia literária, o subjetivismo pessoal do redator e o uso abundante de adjetivos laudatórios para demonstrar erudição.",
+      "Na 3ª edição do Manual, o \"Aviso\" passou a ser o único documento permitido para a comunicação interna entre servidores de mesmo nível hierárquico.",
       "O atributo da concisão exige que o texto omita informações essenciais do processo para que o documento nunca ultrapasse cinco linhas."
     ],
     "gabarito": "A",
@@ -602,7 +602,7 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "enunciado": "Um Técnico Legislativo está redigindo um ofício assinado pelo Diretor-Geral da Câmara Municipal e endereçado a um Vereador da Câmara Municipal de Cuiabá. Quanto ao emprego correto do pronome de tratamento, da concordância gramatical e do fecho da comunicação, assinale a alternativa correta:",
     "alternativas": [
       "Deve-se empregar \"Vossa Senhoria\", com verbos flexionados na 2ª pessoa do plural (\"encaminheis vosso parecer\") e fecho \"Sem mais para o momento,\".",
-      "Deve-se empregar o pronome de tratamento \"Vossa Excelência\", fazendo-se a concordância verbal e pronominal na 3ª pessoa e com o gênero da pessoa a quem se refere, encerrando-se com o fecho \"Respeitosamente,\".",
+      "Emprega-se \"Vossa Excelência\", concordância em 3ª pessoa e fecho \"Respeitosamente,\".",
       "Deve-se iniciar com o vocativo \"Ilustríssimo e Digníssimo Doutor Vereador,\" e encerrar com \"Atenciosamente,\".",
       "Ao dirigir-se ao Presidente da Câmara Municipal no corpo do texto, deve-se usar a forma \"Sua Excelência\", reservando-se \"Vossa Excelência\" apenas quando se fala sobre ele a uma terceira pessoa."
     ],
@@ -641,7 +641,7 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "points": 1.75,
     "banca": "Instituto Selecon",
     "origem": "Inédita Padrão Selecon CMC 2026",
-    "enunciado": "Relacione corretamente as espécies de documentos administrativos/legislativos previstas no item 8 do Edital às suas respectivas finalidades técnicas:\nI. Requerimento.\nII. Sinopse Legislativa.\nIII. Relatório Administrativo.\n\n(__) Documento que apresenta a exposição circunstanciada de atividades realizadas por uma comissão ou setor em determinado período, contendo introdução, desenvolvimento analítico de dados/fatos e conclusão/recomendações.\n(__) Instrumento pelo qual uma pessoa física, servidor ou parlamentar dirige-se a uma autoridade pública para pleitear um direito, certidão, informação ou providência amparada no ordenamento jurídico ou regimental.\n(__) Síntese estruturada e objetiva do conteúdo, autoria, ementa e histórico de tramitação de proposições legislativas, destinada a facilitar a consulta rápida.\n\nA sequência correta, de cima para baixo, é:",
+    "enunciado": "Relacione corretamente as espécies de documentos administrativos/legislativos empregadas na Administração Pública e no Poder Legislativo às suas respectivas finalidades técnicas:\nI. Requerimento.\nII. Sinopse Legislativa.\nIII. Relatório Administrativo.\n\n(__) Documento que apresenta a exposição circunstanciada de atividades realizadas por uma comissão ou setor em determinado período, contendo introdução, desenvolvimento analítico de dados/fatos e conclusão/recomendações.\n(__) Instrumento pelo qual uma pessoa física, servidor ou parlamentar dirige-se a uma autoridade pública para pleitear um direito, certidão, informação ou providência amparada no ordenamento jurídico ou regimental.\n(__) Síntese estruturada e objetiva do conteúdo, autoria, ementa e histórico de tramitação de proposições legislativas, destinada a facilitar a consulta rápida.\n\nA sequência correta, de cima para baixo, é:",
     "alternativas": [
       "I – II – III.",
       "III – II – I.",
@@ -664,10 +664,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Segundo a Teoria das Três Idades (Ciclo Vital dos Documentos) e os preceitos da Lei Federal nº 8.159/1991 (Política Nacional de Arquivos), os arquivos classificam-se em correntes, intermediários e permanentes. Acerca do valor documental e das operações de passagem entre essas idades, assinale a alternativa correta:",
     "alternativas": [
-      "Os arquivos correntes e intermediários possuem valor primário; a passagem de documentos do arquivo corrente para o intermediário denomina-se \"Transferência\", enquanto a entrada de documentos no arquivo permanente denomina-se \"Recolhimento\".",
+      "A passagem do corrente ao intermediário denomina-se Transferência; a entrada no arquivo permanente, Recolhimento.",
       "O arquivo intermediário abriga apenas documentos de valor secundário histórico, cuja consulta é vedada ao órgão produtor.",
-      "A passagem direta de documentos do arquivo corrente para o arquivo intermediário denomina-se \"Recolhimento\", e do intermediário para o permanente denomina-se \"Transferência\", dispensando a lavratura de termo formal de avaliação, transferência ou recolhimento arquivístico.",
-      "Os documentos do arquivo permanente podem ser livremente eliminados (incinerados) a cada cinco anos por decisão do chefe do protocolo, autorizando o descarte imediato de documentos de valor histórico sem prévia análise da comissão permanente."
+      "A passagem direta de documentos do arquivo corrente para o arquivo intermediário denomina-se \"Recolhimento\", e do intermediário para o permanente denomina-se \"Transferência\".",
+      "Os documentos do arquivo permanente podem ser livremente eliminados (incinerados) a cada cinco anos por decisão do chefe do protocolo."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Conceito mais cobrado de Arquivologia em concursos: 1) Valor Primário (razão funcional/administrativa pela qual o documento nasceu): presente na 1ª idade (Corrente — uso frequente) e na 2ª idade (Intermediário — uso pouco frequente, aguarda prazos prescricionais na Tabela de Temporalidade); 2) Valor Secundário (histórico, cultural, probatório permanente): presente na 3ª idade (Permanente — JAMAIS pode ser eliminado, é imprescritível e inalienável); 3) Passagem para o Intermediário = TRANSFERÊNCIA; passagem para o Permanente = RECOLHIMENTO."
@@ -706,10 +706,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Nas rotinas de Protocolo e Gestão de Processos Administrativos na Câmara Municipal, ocorrem procedimentos específicos de movimentação, união e retirada de documentos/processos. Assinale a alternativa que define com exatidão técnica os procedimentos de \"Autuação\", \"Juntada por Anexação\", \"Juntada por Apensação\" e \"Desentranhamento\":",
     "alternativas": [
-      "Autuação é o termo que caracteriza a abertura/formação oficial do processo; Juntada por Anexação é a união definitiva e irreversível de um processo a outro; Juntada por Apensação é a união provisória de processos que mantêm sua autonomia e numeração própria; e Desentranhamento é a retirada de folhas/peças de um processo mediante termo próprio.",
-      "Juntada por Apensação é a união definitiva de processos com renumeração única de todas as páginas, enquanto Juntada por Anexação é a união temporária, dispensando a lavratura de termo formal de avaliação, transferência ou recolhimento arquivístico, autorizando o descarte imediato de documentos de valor histórico sem prévia análise da comissão permanente.",
+      "Autuação abre o processo; Anexação é definitiva; Apensação, provisória; Desentranhamento retira peças.",
+      "Juntada por Apensação é a união definitiva de processos com renumeração única de todas as páginas, enquanto Juntada por Anexação é a união temporária.",
       "Autuação é o ato de incinerar documentos sem valor legal no protocolo, e Desentranhamento é a abertura da correspondência sigilosa pelo porteiro.",
-      "No protocolo público, qualquer correspondência endereçada como \"Particular / Confidencial\" a um vereador deve ser aberta, lida e carimbada pelos servidores da recepção, independentemente dos prazos de guarda fixados na Tabela de Temporalidade Documental do órgão, dispensando a lavratura de termo formal de avaliação, transferência ou recolhimento arquivístico."
+      "No protocolo público, qualquer correspondência endereçada como \"Particular / Confidencial\" a um vereador deve ser aberta, lida e carimbada pelos servidores da recepção."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Distinções cruciais de Protocolo: 1) AUTUAÇÃO: formação/abertura formal de um processo (capa, numeração e rubrica das folhas); 2) JUNTADA POR ANEXAÇÃO: união DEFINITIVA de um ou mais processos a um processo principal (mesmo interessado e assunto, passando a formar um único corpo); 3) JUNTADA POR APENSAÇÃO: união PROVISÓRIA/TEMPORÁRIA de um processo a outro para estudo/instrução conjunta, mantendo cada um sua identidade; 4) DESENTRANHAMENTO: retirada de folha/peça de um processo (diferente de DESMEMBRAMENTO, que retira folhas para formar um NOVO processo). Nota em D: correspondência particular/sigilosa não é aberta pelo protocolo geral."
@@ -727,10 +727,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Considerando o clima quente de Cuiabá, a conservação preventiva do acervo documental em suporte papel da Câmara Municipal exige controle rigoroso dos agentes físicos, químicos e biológicos de deterioração. Constituem práticas tecnicamente RECOMENDADAS na conservação preventiva de documentos em papel:",
     "alternativas": [
-      "Realizar a limpeza das folhas de papel com pano úmido embebido em água sanitária (hipoclorito de sódio) e armazenar alimentos nas estantes do arquivo, autorizando o descarte imediato de documentos de valor histórico sem prévia análise da comissão permanente, independentemente dos prazos de guarda fixados na Tabela de Temporalidade Documental do órgão.",
-      "Expor os documentos históricos diretamente à luz solar intensa do meio-dia para eliminar fungos e utilizar fita adesiva comum (durex) e cola plástica escolar para remendar folhas rasgadas, dispensando a lavratura de termo formal de avaliação, transferência ou recolhimento arquivístico, autorizando o descarte imediato de documentos de valor histórico sem prévia análise da comissão permanente.",
+      "Realizar a limpeza das folhas de papel com pano úmido embebido em água sanitária (hipoclorito de sódio) e armazenar alimentos nas estantes do arquivo.",
+      "Expor os documentos históricos diretamente à luz solar intensa do meio-dia para eliminar fungos e utilizar fita adesiva comum (durex) e cola plástica escolar para remendar folhas rasgadas.",
       "Manter a umidade relativa do ar acima de 85% e temperatura superior a 35 °C para evitar o ressecamento das fibras de celulose.",
-      "Manter a temperatura do depósito climatizado em torno de 18 °C a 22 °C e a umidade relativa do ar controlada entre 45% e 55%, controlar a incidência de radiação ultravioleta, realizar higienização mecânica a seco com trincha/pincel macio e substituir clipes metálicos oxidáveis por prendedores plásticos."
+      "Temperatura de 18–22 °C, umidade de 45–55%, controle UV e limpeza mecânica a seco."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Segundo as recomendações do CONARQ (Conselho Nacional de Arquivos): para papel, a faixa ideal é temperatura de 18°C a 22°C e umidade relativa de 45% a 55% (calor + alta umidade proliferam fungos e insetos bibliófagos como traças, cupins e brocas). A luz solar direta (radiação UV) degrada a lignina/celulose (amarelamento e fragilização). Clipes metálicos enferrujam e fitas adesivas comuns oxidam e mancham irreversivelmente o documento."
@@ -749,9 +749,9 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "enunciado": "Na recepção da Câmara Municipal de Cuiabá, aguardam atendimento na fila: um cidadão de 62 anos de idade, uma senhora de 83 anos de idade, uma gestante de 28 anos e um jovem de 22 anos sem condição de prioridade. À luz da Lei Federal nº 10.048/2000 (Atendimento Prioritário) e da Lei nº 10.741/2003 (Estatuto da Pessoa Idosa, com a redação dada pela Lei nº 13.466/2017), assinale a afirmativa correta sobre a ordem de prioridade legal:",
     "alternativas": [
       "A senhora de 83 anos detém \"prioridade especial\", tendo preferência no atendimento em relação aos demais idosos e aos outros grupos prioritários.",
-      "Apenas pessoas com idade igual ou superior a 65 anos têm direito ao atendimento prioritário nas repartições públicas municipais, priorizando a rigidez burocrática do setor sobre a escuta ativa e a empatia no atendimento.",
+      "Apenas pessoas com idade igual ou superior a 65 anos têm direito ao atendimento prioritário nas repartições públicas municipais.",
       "A legislação brasileira não prevê qualquer distinção de prioridade para idosos octogenários (80 anos ou mais).",
-      "Doadores regulares de sangue e pessoas com transtorno do espectro autista (TEA) foram excluídos do rol legal de atendimento prioritário, substituindo a comunicação assertiva e o acolhimento institucional pela imposição hierárquica."
+      "Doadores regulares de sangue e pessoas com transtorno do espectro autista (TEA) foram excluídos do rol legal de atendimento prioritário."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Conforme o Art. 1º da Lei nº 10.048/2000 (atualizado pela Lei nº 14.626/2023) e o Art. 3º, § 2º do Estatuto da Pessoa Idosa (Lei nº 10.741/2003): 1) Considera-se pessoa idosa quem tem idade igual ou superior a 60 (sessenta) anos; 2) Dentre os idosos, é assegurada PRIORIDADE ESPECIAL aos maiores de 80 (oitenta) anos, atendendo-se suas necessidades sempre preferencialmente em relação aos demais idosos; 3) Têm direito a atendimento prioritário: pessoas com deficiência, com TEA, idosos (60+), gestantes, lactantes, pessoas com criança de colo, obesos, com mobilidade reduzida e doadores de sangue."
@@ -770,7 +770,7 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "enunciado": "Na Contabilidade Aplicada ao Setor Público e no Direito Financeiro (Lei Federal nº 4.320/1964), a execução da Despesa Pública Orçamentária percorre estágios obrigatórios e sucessivos após a sua Fixação na Lei Orçamentária Anual (LOA).\n\nAssinale a alternativa que apresenta na ordem cronológica exata os três estágios da execução da despesa pública e a definição legal do \"Empenho\" (Art. 58 da Lei nº 4.320/1964):",
     "alternativas": [
       "Lançamento → Arrecadação → Recolhimento; sendo o Lançamento o ato de entrega de numerário ao fornecedor.",
-      "Empenho → Liquidação → Pagamento; sendo o Empenho o ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição.",
+      "Empenho, Liquidação e Pagamento; empenho cria obrigação pendente ou não de condição.",
       "Liquidação → Empenho → Pagamento; sendo permitido realizar despesa pública sem prévio empenho em qualquer hipótese.",
       "Previsão → Empenho → Arrecadação; sendo o Empenho a verificação do direito adquirido pelo credor mediante conferência da nota fiscal."
     ],
@@ -832,10 +832,10 @@ export const QUESTS_ESPECIFICOS_SIM_01 = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Em um setor de informática e arquivo da Câmara Municipal, ocorreu um princípio de incêndio em um quadro elétrico energizado e em servidores de rede ligados à tomada. De acordo com a classificação técnica das classes de incêndio e dos agentes extintores de segurança do trabalho, esse incêndio classifica-se como:",
     "alternativas": [
-      "Incêndio de Classe C, devendo ser combatido com extintor de Gás Carbônico (CO₂) ou Pó Químico Seco (PQS), sendo estritamente PROIBIDO o uso de água pressurizada devido ao risco de eletrocussão.",
-      "Incêndio de Classe A, devendo ser combatido imediatamente com jato de água comum sobre os cabos energizados, eximindo a instituição do fornecimento gratuito de equipamentos e da implementação de medidas coletivas.",
+      "Classe C, combatido com CO₂ ou PQS, vedado o uso de água pressurizada.",
+      "Incêndio de Classe A, devendo ser combatido imediatamente com jato de água comum sobre os cabos energizados.",
       "Incêndio de Classe B (líquidos inflamáveis), devendo ser apagado apenas com areia molhada.",
-      "Incêndio de Classe K (óleos de cozinha), para o qual qualquer extintor de água é recomendado, dispensando a exigência de Certificado de Aprovação válido e o registro formal de comunicação de acidente."
+      "Incêndio de Classe K (óleos de cozinha), para o qual qualquer extintor de água é recomendado."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Classificação clássica de incêndios em provas da Selecon: Classe A = materiais sólidos combustíveis que queimam em superfície e profundidade deixando resíduos/cinzas (papel, madeira, tecido — usa-se Água); Classe B = líquidos e gases inflamáveis que queimam na superfície sem deixar resíduos (gasolina, álcool — usa-se Pó Químico ou Espuma); Classe C = equipamentos elétricos ENERGIZADOS (quadros de força, computadores ligados — usa-se CO₂ ou Pó Químico Seco, pois não conduzem eletricidade; NUNCA usar água!)."

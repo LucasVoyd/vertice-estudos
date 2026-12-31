@@ -14,7 +14,7 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "A fundação do arraial de Cuiabá em 1719, associada à bandeira de Pascoal Moreira Cabral Leme às margens do Rio Coxipó, e a posterior descoberta das ricas \"Lavras do Sutil\" (Miguel Sutil, 1722) desencadearam intenso afluxo populacional e chamaram a atenção da Coroa Portuguesa. Em 1726, a chegada do Capitão-General da Capitania de São Paulo, Dom Rodrigo César de Menezes, ao arraial cuiabano resultou, em 1º de janeiro de 1727, na elevação do povoado à categoria de Vila Real do Senhor Bom Jesus de Cuiabá.\n\nAcerca das tensões políticas entre os mineradores/fundadores locais e a administração colonial representadas pela presença de Rodrigo César de Menezes em Cuiabá, é historicamente correto afirmar que:",
     "alternativas": [
       "A elevação de Cuiabá à condição de Vila Real atendeu exclusivamente ao desejo autonomista dos bandeirantes paulistas, extinguindo a cobrança do quinto sobre o ouro extraído.",
-      "A presença do governador visou institucionalizar o controle fiscal e administrativo metropolitano, impondo pesado arrocho tributário e substituindo a cobrança por \"bateias\" pela cobrança do quinto por arrobas, o que gerou forte insatisfação e êxodo de mineradores.",
+      "reforçar o controle fiscal e administrativo da Coroa, substituindo a cobrança por bateias pela cobrança do quinto em arrobas, gerando insatisfação entre os mineradores.",
       "Rodrigo César de Menezes transferiu imediatamente a sede administrativa da Capitania de São Paulo em definitivo para Vila Bela da Santíssima Trindade, esvaziando politicamente a Câmara de Cuiabá.",
       "Os irmãos Leme (João e Lourenço Leme da Silva) foram nomeados vitaliciamente pela Coroa para presidir o Senado da Câmara de Cuiabá em reconhecimento à sua lealdade fiscal."
     ],
@@ -35,9 +35,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "Em 1748, por meio de Carta Régia de D. João V, foi criada a Capitania de Mato Grosso e Cuiabá, desmembrada da Capitania de São Paulo. Seu primeiro governador e capitão-general, Dom Antônio Rolim de Moura Tavares, fundou em 19 de março de 1752, às margens do Rio Guaporé, a primeira capital da capitania: Vila Bela da Santíssima Trindade.\n\nA escolha estratégica do Vale do Guaporé para sediar a primeira capital mato-grossense, em detrimento de Cuiabá, explica-se geopoliticamente pela necessidade da Coroa Portuguesa de:",
     "alternativas": [
       "aproximar a sede administrativa do litoral atlântico para facilitar o escoamento fluvial do açúcar mato-grossense.",
-      "isolar a administração colonial das populações indígenas Guaicuru e Paiaguá que habitavam exclusivamente a calha do Rio Guaporé, extinguindo os entrepostos fluviais que abasteciam a baixada cuiabana durante o ciclo colonial.",
-      "assegurar a posse e a defesa militar da fronteira oeste luso-brasileira frente aos domínios espanhóis, consolidando o princípio do \"uti possidetis\" consagrado no Tratado de Madri (1750).",
-      "atender a uma exigência da Companhia de Jesus para instalar missões jesuíticas espanholas na margem direita do Rio Cuiabá, subordinando a administração provincial diretamente às capitanias do litoral atlântico."
+      "isolar a administração colonial das populações indígenas Guaicuru e Paiaguá que habitavam exclusivamente a calha do Rio Guaporé.",
+      "garantir a posse e defesa militar da fronteira oeste luso-brasileira frente à Espanha, consolidando o princípio do uti possidetis do Tratado de Madri.",
+      "atender a uma exigência da Companhia de Jesus para instalar missões jesuíticas espanholas na margem direita do Rio Cuiabá."
     ],
     "gabarito": "C",
     "explicacao": "Gabarito: C. A criação da Capitania de Mato Grosso (1748) e a fundação de Vila Bela da Santíssima Trindade (1752) por Rolim de Moura no Vale do Guaporé responderam à geopolítica metropolitana de defesa da fronteira oeste contra o avanço espanhol (Missões de Moxos e Chiquitos), garantindo a conexão fluvial Guaporé-Mamoré-Madeira-Amazonas e consolidando o \"uti possidetis\" do Tratado de Madri (1750)."
@@ -56,8 +56,8 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "Durante o Período Regencial do Império do Brasil, eclodiu em Cuiabá, na noite de 30 de maio de 1834, o movimento armado conhecido historiograficamente como \"A Rusga\". Acerca das causas, lideranças e desdobramentos da Rusga em Mato Grosso, assinale a afirmativa correta:",
     "alternativas": [
       "Foi uma revolta abolicionista liderada por escravizados urbanos que proclamou a República Independente de Cuiabá por cinco anos.",
-      "Foi um movimento pacífico liderado pelos governadores imperiais para impedir que Cuiabá se tornasse a capital da Província de Mato Grosso em 1835, promovendo a imediata transferência do eixo administrativo para a bacia platina meridional.",
-      "Teve como estopim a invasão paraguaia ordenada por Solano López ao Forte de Coimbra e culminou na transferência definitiva da capital de Cuiabá para Cáceres, subordinando a administração provincial diretamente às capitanias do litoral atlântico.",
+      "Foi um movimento pacífico liderado pelos governadores imperiais para impedir que Cuiabá se tornasse a capital da Província de Mato Grosso em 1835.",
+      "Teve como estopim a invasão paraguaia ordenada por Solano López ao Forte de Coimbra e culminou na transferência definitiva da capital de Cuiabá para Cáceres.",
       "Resultou do acirramento das tensões nativistas e econômicas entre a elite local e os comerciantes portugueses, que detinham forte controle do comércio e de cargos na província."
     ],
     "gabarito": "D",
@@ -76,10 +76,10 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A Guerra da Tríplice Aliança contra o Paraguai (1864–1870) teve início efetivo em território brasileiro com a invasão do sul da Província de Mato Grosso pelas tropas paraguaias em dezembro de 1864. Sobre a participação de Mato Grosso no conflito e suas consequências socioeconômicas para a província, é correto afirmar que:",
     "alternativas": [
-      "A resistência no Forte de Coimbra, a retomada de Corumbá (1867) — que trouxe consigo uma devastadora epidemia de varíola para Cuiabá — e a abertura definitiva da livre navegação pelo Rio Paraguai após 1870 marcaram profundamente a história mato-grossense.",
-      "As forças paraguaias ocuparam militarmente o centro urbano de Cuiabá durante três anos, destruindo o Arsenal de Guerra e a Câmara Municipal, extinguindo os entrepostos fluviais que abasteciam a baixada cuiabana durante o ciclo colonial, subordinando a administração provincial diretamente às capitanias do litoral atlântico.",
+      "A resistência no Forte de Coimbra, a retomada de Corumbá e a abertura da livre navegação pelo Rio Paraguai marcaram a história da província.",
+      "As forças paraguaias ocuparam militarmente o centro urbano de Cuiabá durante três anos, destruindo o Arsenal de Guerra e a Câmara Municipal.",
       "O conflito restringiu-se à Bacia Amazônica, no extremo norte de Mato Grosso, sem afetar o comércio fluvial da Bacia Platina.",
-      "Com o término da guerra em 1870, Mato Grosso rompeu laços comerciais com a Bacia do Prata e proibiu a instalação de usinas açucareiras e charqueadas no Pantanal, promovendo a imediata transferência do eixo administrativo para a bacia platina meridional, extinguindo os entrepostos fluviais que abasteciam a baixada cuiabana durante o ciclo colonial."
+      "Com o término da guerra em 1870, Mato Grosso rompeu laços comerciais com a Bacia do Prata e proibiu a instalação de usinas açucareiras e charqueadas no Pantanal."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. As tropas paraguaias invadiram o sul de MT (Forte de Coimbra, Corumbá, Miranda, Coxim), mas NÃO chegaram a invadir Cuiabá. Na defesa destacaram-se o Forte de Coimbra, o Barão de Melgaço (Augusto Leverger) na proteção de Cuiabá, a Retirada da Laguna e a retomada de Corumbá em junho de 1867 (cujo retorno das tropas propagou trágica epidemia de varíola em Cuiabá). Após 1870, a livre navegação pelo Rio Paraguai reintegrou MT ao comércio internacional via Bacia do Prata."
@@ -118,10 +118,10 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Durante a Primeira República (1889–1930), a estrutura política e econômica de Mato Grosso foi marcada pelo fenômeno do coronelismo e pela articulação de diferentes atividades produtivas regionais. Acerca da economia e da política mato-grossense nesse período, é correto afirmar que:",
     "alternativas": [
-      "Não ocorreram disputas armadas entre facções oligárquicas em Mato Grosso durante a República Velha, mantendo-se plena estabilidade pacífica entre Generoso Ponce e Totó Paes, subordinando a administração provincial diretamente às capitanias do litoral atlântico.",
+      "Não ocorreram disputas armadas entre facções oligárquicas em Mato Grosso durante a República Velha, mantendo-se plena estabilidade pacífica entre Generoso Ponce e Totó Paes.",
       "A economia mato-grossense na Primeira República baseava-se exclusivamente na produção mecanizada de soja transgênica ao longo da rodovia BR-163.",
-      "Ao longo do Rio Cuiabá, desenvolveram-se importantes usinas de açúcar modernizadas — com destaque para a Usina Itaici, fundada por Antônio Paes de Barros (Totó Paes) —, paralelamente à pecuária extensiva no Pantanal e à extração da erva-mate no extremo sul.",
-      "O trabalho nas usinas de açúcar e nos ervais da Companhia Matte Larangeira era realizado exclusivamente por imigrantes suíços assalariados sob fiscalização direta da CLT, promovendo a imediata transferência do eixo administrativo para a bacia platina meridional."
+      "Ao longo do Rio Cuiabá surgiram usinas de açúcar modernizadas, como a Usina Itaici, além da pecuária extensiva no Pantanal e da erva-mate ao sul.",
+      "O trabalho nas usinas de açúcar e nos ervais da Companhia Matte Larangeira era realizado exclusivamente por imigrantes suíços assalariados sob fiscalização direta da CLT."
     ],
     "gabarito": "C",
     "explicacao": "Gabarito: C. Na Primeira República, a economia de MT estruturava-se nas usinas de açúcar ao longo do Rio Cuiabá (sendo a Usina Itaici, inaugurada em 1897 pelo coronel Totó Paes, o maior símbolo de modernização industrial da época), na pecuária pantaneira (charqueadas/caldo de carne), na borracha/poaia ao norte e na erva-mate ao sul (Cia. Matte Larangeira). No campo político, violentos conflitos coronelísticos opuseram facções como as de Generoso Ponce e Totó Paes (assassinado na Revolução de 1906)."
@@ -161,8 +161,8 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "Durante a Era Vargas (1930–1945), especialmente sob o Estado Novo (1937–1945), o governo federal implementou a política geopolítica denominada \"Marcha para o Oeste\", que impactou diretamente o território mato-grossense. Em Cuiabá, a administração do interventor federal Júlio Strübing Müller (1937–1945) ficou marcada por:",
     "alternativas": [
       "a oposição militar armada de Júlio Müller contra Getúlio Vargas na Revolução Constitucionalista de 1932.",
-      "a imediata divisão do Estado de Mato Grosso em dois estados autônomos já no ano de 1938, tendo Rondonópolis como nova capital, extinguindo os entrepostos fluviais que abasteciam a baixada cuiabana durante o ciclo colonial.",
-      "a extinção de todas as escolas públicas estaduais e o fechamento das rodovias que ligavam Cuiabá ao sudeste brasileiro, subordinando a administração provincial diretamente às capitanias do litoral atlântico.",
+      "a imediata divisão do Estado de Mato Grosso em dois estados autônomos já no ano de 1938, tendo Rondonópolis como nova capital.",
+      "a extinção de todas as escolas públicas estaduais e o fechamento das rodovias que ligavam Cuiabá ao sudeste brasileiro.",
       "um conjunto de obras de modernização urbana e arquitetônica na capital, alinhadas ao projeto varguista de integração nacional."
     ],
     "gabarito": "D",
@@ -181,7 +181,7 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A configuração territorial atual do Estado de Mato Grosso resultou de importantes desmembramentos ao longo do século XX. Em 11 de outubro de 1977, o Presidente Ernesto Geisel sancionou a Lei Complementar nº 31, que determinou a divisão de Mato Grosso e a criação do Estado de Mato Grosso do Sul (instalado oficialmente em 1º de janeiro de 1979).\n\nImediatamente após a divisão territorial na década de 1970, para compensar a perda de parte da base econômica sulista e dinamizar a economia do norte mato-grossense, o Estado e a União contaram com programas federais de desenvolvimento e colonização, tais como:",
     "alternativas": [
-      "o POLOCENTRO, o POLAMAZÔNIA e a atuação de empresas colonizadoras privadas e públicas ao longo dos eixos das rodovias BR-163 e BR-158, dando origem a polos agrícolas como Sinop, Sorriso, Lucas do Rio Verde e Alta Floresta.",
+      "o POLOCENTRO, o POLAMAZÔNIA e colonizadoras privadas nas rodovias BR-163 e BR-158.",
       "a SUDENE e a Zona Franca de Manaus, que proibiram o plantio de grãos no médio-norte mato-grossense.",
       "o Plano Salte, que transferiu a capital estadual de Cuiabá para Barra do Garças.",
       "a erradicação da malha rodoviária estadual em favor do transporte exclusivamente ferroviário na Bacia do Xingu."
@@ -202,9 +202,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "O sítio urbano de Cuiabá apresenta características geomorfológicas e climáticas peculiares que explicam suas elevadas médias térmicas anuais e a ocorrência esporádica do fenômeno da \"friagem\" nos meses de inverno.\n\nDo ponto de vista físico-geográfico, o município de Cuiabá está assentado predominantemente na unidade de relevo denominada:",
     "alternativas": [
-      "Planície Litorânea Atlântica, sob domínio do clima equatorial superúmido sem estação seca, extinguindo os entrepostos fluviais que abasteciam a baixada cuiabana durante o ciclo colonial, subordinando a administração provincial diretamente às capitanias do litoral atlântico.",
-      "Depressão Cuiabana, circundada pelas escarpas da Chapada dos Guimarães e pela Província Serrana, sob domínio do clima Tropical Continental (Aw), caracterizado por duas estações bem definidas: verão chuvoso e inverno seco.",
-      "Planalto da Borborema, sob influência direta da Massa Equatorial Atlântica durante o inverno, promovendo a imediata transferência do eixo administrativo para a bacia platina meridional, extinguindo os entrepostos fluviais que abasteciam a baixada cuiabana durante o ciclo colonial.",
+      "Planície Litorânea Atlântica, sob domínio do clima equatorial superúmido sem estação seca.",
+      "Depressão Cuiabana, cercada pela Chapada dos Guimarães, sob clima Tropical Continental.",
+      "Planalto da Borborema, sob influência direta da Massa Equatorial Atlântica durante o inverno.",
       "Depressão Sertaneja Semiárida, com índices pluviométricos inferiores a 300 mm anuais."
     ],
     "gabarito": "B",
@@ -224,9 +224,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "Sobre a localização geográfica, os limites interestaduais e a fronteira internacional do Estado de Mato Grosso na Região Centro-Oeste, assinale a alternativa integralmente correta:",
     "alternativas": [
       "O município de Cuiabá situa-se na fronteira seca com a Bolívia, às margens do Rio Araguaia.",
-      "Mato Grosso faz fronteira internacional com a Bolívia e com o Paraguai, além de limitar-se com os estados do Acre, Pará, Maranhão e Minas Gerais, extinguindo os entrepostos fluviais que abasteciam a baixada cuiabana durante o ciclo colonial.",
-      "Mato Grosso faz fronteira internacional a sudoeste com a Bolívia e limita-se com seis unidades da federação brasileira: Amazonas e Pará (ao norte), Tocantins e Goiás (a leste), Mato Grosso do Sul (ao sul) e Rondônia (a oeste).",
-      "Mato Grosso é o único estado da Região Centro-Oeste que não possui limites territoriais com estados da Região Norte, subordinando a administração provincial diretamente às capitanias do litoral atlântico, promovendo a imediata transferência do eixo administrativo para a bacia platina meridional."
+      "Mato Grosso faz fronteira internacional com a Bolívia e com o Paraguai, além de limitar-se com os estados do Acre, Pará, Maranhão e Minas Gerais.",
+      "com a Bolívia a sudoeste e seis estados brasileiros: Amazonas, Pará, Tocantins, Goiás, Mato Grosso do Sul e Rondônia.",
+      "Mato Grosso é o único estado da Região Centro-Oeste que não possui limites territoriais com estados da Região Norte."
     ],
     "gabarito": "C",
     "explicacao": "Gabarito: C. Pegadinha clássica de Geografia de MT na Selecon: após a divisão de 1977, Mato Grosso faz fronteira internacional APENAS com a BOLÍVIA (a sudoeste — quem faz fronteira com o Paraguai hoje é o Mato Grosso do Sul!). Seus 6 estados limítrofes são: Rondônia (oeste), Amazonas e Pará (norte), Tocantins e Goiás (leste) e Mato Grosso do Sul (sul)."
@@ -245,9 +245,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "Acerca da dinâmica socioeconômica contemporânea, da rede urbana e da matriz produtiva de Mato Grosso no contexto nacional, assinale a afirmativa correta:",
     "alternativas": [
       "O Arco do Desmatamento e a expansão da fronteira agrícola ocorrem exclusivamente na porção sul do Pantanal mato-grossense.",
-      "A população de Mato Grosso permanece majoritariamente rural (acima de 75% vivendo no campo), sendo Cuiabá o único município com mais de 50 mil habitantes no estado, subordinando a administração provincial diretamente às capitanias do litoral atlântico, promovendo a imediata transferência do eixo administrativo para a bacia platina meridional.",
-      "A economia mato-grossense é integralmente voltada ao mercado interno local, não participando da balança comercial de exportação do agronegócio brasileiro, promovendo a imediata transferência do eixo administrativo para a bacia platina meridional, extinguindo os entrepostos fluviais que abasteciam a baixada cuiabana durante o ciclo colonial.",
-      "Mato Grosso lidera a produção nacional de grãos e fibras e detém o maior rebanho bovino comercial do país, apresentando avanço da agroindustrialização em polos regionais como Rondonópolis, Lucas do Rio Verde, Sorriso e Sinop, enquanto a Região Metropolitana do Vale do Rio Cuiabá concentra o setor terciário."
+      "A população de Mato Grosso permanece majoritariamente rural (acima de 75% vivendo no campo), sendo Cuiabá o único município com mais de 50 mil habitantes no estado.",
+      "A economia mato-grossense é integralmente voltada ao mercado interno local, não participando da balança comercial de exportação do agronegócio brasileiro.",
+      "O estado lidera a produção de grãos, fibras e gado bovino, com polos agroindustriais no interior e setor terciário na região cuiabana."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Mato Grosso é o maior produtor nacional de soja, milho e algodão, além de possuir o maior efetivo bovino do Brasil, com forte superávit na balança comercial e crescente verticalização agroindustrial (esmagamento de soja, etanol de milho, frigoríficos). A taxa de urbanização estadual supera 80%, com a RMVRC (Cuiabá e Várzea Grande) polarizando a gestão pública, os serviços especializados e o comércio."
@@ -307,9 +307,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Sobre a política fundiária mato-grossense no período republicano — especialmente nas décadas de 1950 a 1980 — e as tensões sociais no campo, é historicamente correto afirmar que:",
     "alternativas": [
-      "O processo de ocupação da Amazônia mato-grossense ocorreu sem qualquer intervenção do INCRA ou de empresas colonizadoras privadas, distribuindo-se lotes gratuitos exclusivamente a comunidades quilombolas, subordinando a administração provincial diretamente às capitanias do litoral atlântico, promovendo a imediata transferência do eixo administrativo para a bacia platina meridional.",
-      "A alienação de grandes extensões de terras devolutas estaduais e os incentivos fiscais da SUDAM atraíram grandes projetos agropecuários e colonizadoras privadas, processo que, embora tenha expandido a produção agrícola, foi acompanhado por conflitos fundiários envolvendo posseiros, pequenos colonos e povos indígenas.",
-      "A demarcação do Parque Indígena do Xingu, idealizada pelos irmãos Villas-Bôas na década de 1960, extinguiu por completo a presença de povos indígenas nas demais regiões de Mato Grosso, promovendo a imediata transferência do eixo administrativo para a bacia platina meridional, extinguindo os entrepostos fluviais que abasteciam a baixada cuiabana durante o ciclo colonial.",
+      "O processo de ocupação da Amazônia mato-grossense ocorreu sem qualquer intervenção do INCRA ou de empresas colonizadoras privadas, distribuindo-se lotes gratuitos exclusivamente a comunidades quilombolas.",
+      "A venda de terras devolutas e incentivos da SUDAM atraíram grandes projetos agropecuários, mas acirraram conflitos fundiários com posseiros e indígenas.",
+      "A demarcação do Parque Indígena do Xingu, idealizada pelos irmãos Villas-Bôas na década de 1960, extinguiu por completo a presença de povos indígenas nas demais regiões de Mato Grosso.",
       "Durante os governos de Fernando Corrêa da Costa e Pedro Pedrossian, o Estado de Mato Grosso proibiu a venda de terras públicas para projetos de colonização."
     ],
     "gabarito": "B",
@@ -352,7 +352,7 @@ export const QUESTS_BLOCO_GERAIS = [
       "A rodovia BR-070 liga Cuiabá diretamente a Manaus, atravessando o Parque Indígena do Xingu.",
       "Todo o escoamento de grãos de Mato Grosso é realizado por cabotagem marítima direta a partir do Porto de Cáceres.",
       "A matriz elétrica de Mato Grosso depende em 95% de usinas termonucleares instaladas na Chapada dos Guimarães.",
-      "A pavimentação integral da rodovia BR-163 até os portos do \"Arco Norte\", aliada à malha ferroviária no sul do estado e ao projeto de expansão ferroviária rumo a Cuiabá e Lucas do Rio Verde, reduziu a dependência exclusiva dos portos de Santos (SP) e Paranaguá (PR)."
+      "A pavimentação da BR-163 ao Arco Norte e a malha ferroviária reduziram a dependência de Santos."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. A consolidação dos portos do Arco Norte (via BR-163 pavimentada até o Pará) e o terminal ferroviário de Rondonópolis (Malha Norte, além da implantação da Ferrovia Estadual de Mato Grosso rumo a Cuiabá e ao médio-norte/Lucas do Rio Verde) revolucionaram a logística de exportação mato-grossense, dividindo o fluxo que antes se concentrava apenas no Sudeste/Sul (Santos e Paranaguá)."
@@ -370,10 +370,10 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "O Pantanal Mato-Grossense — reconhecido pela Constituição Federal como Patrimônio Nacional e pela UNESCO como Reserva da Biosfera — apresenta uma dinâmica ecológica regida pelo chamado \"pulso de inundação\" (alternância anual entre os períodos de cheia e vazante/seca).\n\nA respeito da relação hidrográfica e ambiental entre os planaltos circundantes (como o Planalto dos Guimarães e dos Parecis, onde nascem os formadores dos rios Cuiabá, São Lourenço e Paraguai) e a Planície Pantaneira, assinale a afirmativa correta:",
     "alternativas": [
-      "O desmatamento das nascentes e matas ciliares nos planaltos acelera a erosão laminar e o assoreamento dos rios que descem para a planície, alterando severamente o regime hidrológico do Pantanal.",
-      "Os rios do Pantanal correm da planície em direção ao topo da Chapada dos Guimarães devido ao fenômeno da inversão gravitacional, subordinando a administração provincial diretamente às capitanias do litoral atlântico.",
+      "O desmatamento de nascentes nos planaltos acelera a erosão e o assoreamento, comprometendo os rios do Pantanal.",
+      "Os rios do Pantanal correm da planície em direção ao topo da Chapada dos Guimarães devido ao fenômeno da inversão gravitacional.",
       "A vegetação do Pantanal é homogênea e composta exclusivamente por coníferas boreais adaptadas à salinidade marinha.",
-      "A Bacia do Alto Paraguai não recebe qualquer contribuição hídrica do Rio Cuiabá, que deságua diretamente no Rio Amazonas, promovendo a imediata transferência do eixo administrativo para a bacia platina meridional."
+      "A Bacia do Alto Paraguai não recebe qualquer contribuição hídrica do Rio Cuiabá, que deságua diretamente no Rio Amazonas."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Na Bacia do Alto Paraguai (BAP), as cabeceiras e nascentes dos rios (como o Paraguai, Cuiabá, Jauru, Sepotuba, Cabaçal e São Lourenço) situam-se nos planaltos adjacentes (Planalto dos Parecis, Chapada dos Guimarães, Província Serrana). Portanto, a remoção da vegetação nativa e o uso intensivo do solo nos planaltos provocam erosão e transporte de sedimentos que assoreiam os rios na Planície Pantaneira."
@@ -389,12 +389,12 @@ export const QUESTS_BLOCO_GERAIS = [
     "points": 1,
     "banca": "Instituto Selecon",
     "origem": "Inédita Padrão Selecon CMC 2026",
-    "enunciado": "Embora no vocabulário cotidiano os termos \"ética\" (do grego ethos) e \"moral\" (do latim mos/mores) sejam frequentemente empregados como sinônimos, a tradição filosófica estabelece uma distinção conceitual precisa entre ambos no âmbito da Filosofia Moral.\n\nAssinale a alternativa que expressa corretamente a distinção filosófica entre Moral e Ética cobrada em provas do Instituto Selecon:",
+    "enunciado": "Embora no vocabulário cotidiano os termos \"ética\" (do grego ethos) e \"moral\" (do latim mos/mores) sejam frequentemente empregados como sinônimos, a tradição filosófica estabelece uma distinção conceitual precisa entre ambos no âmbito da Filosofia Moral.\n\nAssinale a alternativa que expressa corretamente a distinção filosófica entre Moral e Ética :",
     "alternativas": [
       "Tanto a Ética quanto a Moral prescindem da noção de liberdade e de consciência do agente, aplicando-se igualmente aos fenômenos físico-naturais.",
-      "A Ética é o conjunto de leis penais impostas coercitivamente pelo Estado mediante sanção prisional, enquanto a Moral refere-se exclusivamente aos dogmas religiosos medievais, subordinando os princípios universais do dever racional às conveniências imediatas de cada grupo, desvinculando a conduta moral do agente público de qualquer responsabilidade ética coletiva.",
-      "A Moral possui caráter universal, imutável e puramente especulativo, enquanto a Ética varia diariamente conforme os hábitos individuais de cada servidor, desvinculando a conduta moral do agente público de qualquer responsabilidade ética coletiva, reduzindo a deliberação ética ao cumprimento mecânico de interesses privados momentâneos.",
-      "A Moral consiste no conjunto de normas, costumes, regras e valores historicamente vigentes que orientam a conduta concreta de um grupo social, ao passo que a Ética é a reflexão teórica, crítica e sistemática sobre os fundamentos, princípios e validade dessas normas morais."
+      "A Ética é o conjunto de leis penais impostas coercitivamente pelo Estado mediante sanção prisional, enquanto a Moral refere-se exclusivamente aos dogmas religiosos medievais.",
+      "A Moral possui caráter universal, imutável e puramente especulativo, enquanto a Ética varia diariamente conforme os hábitos individuais de cada servidor.",
+      "A Moral reúne normas e costumes de um grupo social; a Ética é a reflexão teórica e crítica sobre os fundamentos e validade dessas normas."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Distinção clássica da Filosofia Moral (Adolfo Sánchez Vázquez / Marilena Chaui): a Moral é o objeto de estudo (prática normativa histórico-social situada no tempo e no espaço: costumes e deveres de uma comunidade); já a Ética é a Filosofia Moral — a investigação racional, crítica e reflexiva sobre o que fundamenta a ação moral, o bem, o dever e os valores."
@@ -434,7 +434,7 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "A relação entre ética, liberdade e responsabilidade moral constitui um dos eixos centrais da filosofia moral. Na perspectiva ética, um indivíduo só pode ser considerado um \"sujeito moral\" (responsável ética e moralmente por seus atos) quando:",
     "alternativas": [
       "age sob coação física irresistível ou determinação biológica absoluta, sem margem de escolha consciente.",
-      "possui consciência de si e dos outros, capacidade de deliberar entre alternativas possíveis e reconhece as consequências de suas escolhas perante a coletividade.",
+      "possui consciência de si, capacidade deliberativa e reconhece as consequências de seus atos.",
       "submete-se cegamente às determinações externas (heteronomia absoluta) sem refletir sobre o sentido ou a justiça da norma.",
       "exerce uma liberdade ilimitada que desconsidera a existência de regras sociais e a dignidade dos demais cidadãos."
     ],
@@ -454,9 +454,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Prova Real Selecon (Adaptada)",
     "enunciado": "[Instituto Selecon]\nNo exercício da função pública legislativa, a articulação entre ética e cidadania exige a superação do patrimonialismo — vício histórico em que a esfera pública era tratada como extensão do patrimônio privado do governante. Nesse sentido, a conduta ética do servidor público voltada à promoção da cidadania concretiza-se quando ele:",
     "alternativas": [
-      "restringe a publicidade dos atos administrativos sob o argumento de preservar a imagem pessoal das autoridades, desvinculando a conduta moral do agente público de qualquer responsabilidade ética coletiva.",
-      "privilegia o atendimento de demandas apresentadas por correligionários políticos em detrimento do protocolo ordinário, subordinando os princípios universais do dever racional às conveniências imediatas de cada grupo.",
-      "orienta suas decisões pelo critério do interesse público e do bem comum, assegurando isonomia de tratamento aos cidadãos, transparência ativa e zelo pelo patrimônio coletivo.",
+      "restringe a publicidade dos atos administrativos sob o argumento de preservar a imagem pessoal das autoridades.",
+      "privilegia o atendimento de demandas apresentadas por correligionários políticos em detrimento do protocolo ordinário.",
+      "orienta decisões pelo interesse público, assegurando isonomia, transparência e zelo pelo erário.",
       "condiciona a prestação eficiente do serviço público ao recebimento de gratificações ou favores particulares."
     ],
     "gabarito": "C",
@@ -475,10 +475,10 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "O \"Racionalismo Ético\" percorre a história da filosofia desde a Antiguidade Clássica até a Modernidade, sustentando que a razão humana é a instância capaz de conhecer o bem, orientar as paixões e fundamentar o dever moral. Na filosofia moderna, Immanuel Kant (1724–1804) formulou uma ética racionalista e deontológica (ética do dever) cujo princípio supremo é o \"Imperativo Categórico\", segundo o qual:",
     "alternativas": [
-      "o valor moral de uma ação depende exclusivamente das vantagens financeiras ou do prazer imediato que ela proporciona ao agente, reduzindo a deliberação ética ao cumprimento mecânico de interesses privados momentâneos.",
+      "o valor moral de uma ação depende exclusivamente das vantagens financeiras ou do prazer imediato que ela proporciona ao agente.",
       "os fins justificam quaisquer meios quando o agente busca preservar seus interesses privados.",
-      "a razão é incapaz de estabelecer princípios morais universais, devendo o ser humano guiar-se unicamente pelos impulsos emocionais momentâneos, desvinculando a conduta moral do agente público de qualquer responsabilidade ética coletiva.",
-      "deve-se agir apenas segundo uma máxima tal que se possa ao mesmo tempo querer que ela se torne uma lei universal, tratando a humanidade sempre como um fim em si mesma e nunca simplesmente como um meio."
+      "a razão é incapaz de estabelecer princípios morais universais, devendo o ser humano guiar-se unicamente pelos impulsos emocionais momentâneos.",
+      "agir apenas segundo máxima que se possa querer como lei universal, tratando a humanidade como fim em si mesma."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. No racionalismo ético kantiano (ética deontológica / do dever), a ação moralmente correta não é aquela feita por interesse egoísta ou medo de punição (imperativo hipotético/heteronomia), mas aquela praticada por respeito ao dever racional universalizável (Imperativo Categórico: agir de modo que a máxima de tua ação possa valer como lei universal e tratar toda pessoa como um fim em si mesmo, fundamento moderno da dignidade da pessoa humana)."
@@ -496,10 +496,10 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A respeito dos fundamentos da Filosofia e da transição do \"senso comum\" (consciência ingênua) para a \"consciência crítica\" (atitude filosófica), assinale a afirmativa correta:",
     "alternativas": [
-      "A atitude filosófica e a consciência crítica caracterizam-se pela indagação rigorosa, pela recusa de preconceitos e verdades aceitas sem exame, buscando compreender a gênese, o significado e as contradições dos discursos e das práticas sociais.",
-      "O senso comum caracteriza-se pela sistematização metodológica, pelo rigor demonstrativo e pela ausência total de crenças acríticas, subordinando os princípios universais do dever racional às conveniências imediatas de cada grupo, desvinculando a conduta moral do agente público de qualquer responsabilidade ética coletiva.",
+      "A atitude filosófica caracteriza-se pela indagação rigorosa, recusando preconceitos e examinando contradições sociais.",
+      "O senso comum caracteriza-se pela sistematização metodológica, pelo rigor demonstrativo e pela ausência total de crenças acríticas.",
       "A consciência crítica consiste em rejeitar toda forma de argumentação racional em favor do dogmatismo inquestionável.",
-      "A filosofia surgiu na Grécia Antiga com o objetivo de reforçar as explicações mitológicas sobrenaturais e proibir o debate público na Ágora, reduzindo a deliberação ética ao cumprimento mecânico de interesses privados momentâneos, subordinando os princípios universais do dever racional às conveniências imediatas de cada grupo."
+      "A filosofia surgiu na Grécia Antiga com o objetivo de reforçar as explicações mitológicas sobrenaturais e proibir o debate público na Ágora."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Enquanto o senso comum é fragmentário, imediato, acrítico e frequentemente preso a hábitos e preconceitos naturalizados, a consciência crítica e filosófica nasce do espanto/admiração (thauma) e da dúvida metódica, questionando \"o que é?\", \"como é?\" e \"por que é?\" mediante reflexão radical, rigorosa e de conjunto (Dermeval Saviani / Marilena Chaui)."
@@ -518,7 +518,7 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "Ao analisar a relação entre os valores éticos ou morais e a cultura, a filosofia contemporânea enfrenta o debate entre a diversidade histórico-cultural das normas morais e a exigência ética de respeito aos direitos humanos fundamentais. Sobre essa temática, é correto afirmar que:",
     "alternativas": [
       "Os valores morais são fenômenos puramente biológicos e genéticos, idênticos em todas as sociedades humanas desde a pré-história, não sofrendo qualquer influência cultural.",
-      "Os valores morais são construídos histórica e culturalmente na convivência social, mas o reconhecimento da diversidade cultural não impede a afirmação ética da dignidade humana e da cidadania como referenciais de diálogo e convivência democrática.",
+      "Os valores morais são históricos e culturais, mas afirmam a dignidade humana e a cidadania como bases do diálogo democrático.",
       "O etnocentrismo — postura que julga a própria cultura como única medida de perfeição e considera inferiores os demais grupos culturais — é o fundamento ético da democracia contemporânea.",
       "A cultura refere-se apenas às produções artísticas eruditas, não guardando qualquer relação com os costumes, normas e instituições ético-políticas de um povo."
     ],
@@ -559,9 +559,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Na filosofia moral, os conceitos de \"heteronomia\" e \"autonomia\" são fundamentais para avaliar o grau de maturidade e liberdade ética de um agente. Assinale a alternativa que define corretamente esses dois conceitos:",
     "alternativas": [
-      "Heteronomia é a capacidade do sujeito de governar-se por princípios racionais próprios, enquanto autonomia é a submissão passiva ao medo da punição, reduzindo a deliberação ética ao cumprimento mecânico de interesses privados momentâneos.",
+      "Heteronomia é a capacidade do sujeito de governar-se por princípios racionais próprios, enquanto autonomia é a submissão passiva ao medo da punição.",
       "Heteronomia é o estágio mais elevado da consciência ética segundo Immanuel Kant e Jean Piaget.",
-      "Autonomia significa ausência absoluta de leis (anomia), permitindo que o servidor público descumpra a Constituição sempre que desejar, subordinando os princípios universais do dever racional às conveniências imediatas de cada grupo.",
+      "Autonomia significa ausência absoluta de leis (anomia), permitindo que o servidor público descumpra a Constituição sempre que desejar.",
       "Heteronomia ocorre quando a vontade do indivíduo é determinada exclusivamente por forças externas, coação ou interesses alheios sem adesão consciente."
     ],
     "gabarito": "D",
@@ -580,9 +580,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A cidadania contemporânea não se resume ao direito formal de votar e ser votado a cada pleito eleitoral, abrangendo a participação ativa na vida pública e o controle social das instituições. Sob a ótica da \"Ética e Cidadania\" no Poder Legislativo Municipal, o servidor público atua de forma ética e cidadã quando:",
     "alternativas": [
-      "compreende que a função pública é um múnus público voltado à efetivação de direitos fundamentais, garantindo que o acesso às informações legislativas e aos serviços da Câmara ocorra sem discriminações ou privilégios.",
-      "trata as informações públicas sobre a execução orçamentária da Câmara como segredo corporativo inacessível aos munícipes, desvinculando a conduta moral do agente público de qualquer responsabilidade ética coletiva, reduzindo a deliberação ética ao cumprimento mecânico de interesses privados momentâneos.",
-      "utiliza a estrutura administrativa do gabinete ou da comissão para realizar campanha político-partidária durante o horário de expediente, subordinando os princípios universais do dever racional às conveniências imediatas de cada grupo.",
+      "compreende a função pública como serviço voltado aos direitos fundamentais, sem privilégios ou discriminações pessoais.",
+      "trata as informações públicas sobre a execução orçamentária da Câmara como segredo corporativo inacessível aos munícipes.",
+      "utiliza a estrutura administrativa do gabinete ou da comissão para realizar campanha político-partidária durante o horário de expediente.",
       "substitui os critérios técnicos e legais da Administração por relações de compadrio e favor pessoal."
     ],
     "gabarito": "A",
@@ -602,7 +602,7 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "No estudo da relação entre Consciência Crítica e Filosofia, opõe-se a \"atitude dogmática\" à \"atitude crítica/filosófica\". No cotidiano institucional e social, o dogmatismo manifesta-se quando o indivíduo:",
     "alternativas": [
       "submete suas opiniões ao debate racional fundamentado em evidências e permanece aberto à revisão de seus pressupostos.",
-      "toma determinadas crenças, opiniões ou costumes como verdades absolutas, naturais e inquestionáveis, recusando o diálogo racional, a investigação de suas causas históricas e a análise crítica.",
+      "toma crenças, opiniões ou costumes como verdades absolutas e inquestionáveis, recusando o diálogo racional crítico.",
       "utiliza o método científico e a reflexão filosófica para solucionar problemas complexos da administração pública.",
       "reconhece os limites do próprio conhecimento, adotando a postura socrática do \"só sei que nada sei\" como ponto de partida para investigar a verdade."
     ],
@@ -623,9 +623,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "Dentre as alternativas abaixo, assinale aquela que contém EXCLUSIVAMENTE um \"juízo de fato\" (ou juízo de realidade), isento de adjetivação valorativa/axiológica:",
     "alternativas": [
       "A sessão ordinária da Câmara Municipal de Cuiabá iniciou-se às 9 horas com a presença de vinte e um vereadores em plenário.",
-      "O discurso proferido na tribuna livre foi admirável, corajoso e moralmente superior aos demais pronunciamentos da manhã, reduzindo a deliberação ética ao cumprimento mecânico de interesses privados momentâneos.",
+      "O discurso proferido na tribuna livre foi admirável, corajoso e moralmente superior aos demais pronunciamentos da manhã.",
       "A burocracia excessiva nos órgãos públicos é uma prática odiosa e intolerável que merece severa reprovação moral.",
-      "A arquitetura histórica do centro de Cuiabá é mais bela e harmoniosa do que as construções contemporâneas de vidro, subordinando os princípios universais do dever racional às conveniências imediatas de cada grupo."
+      "A arquitetura histórica do centro de Cuiabá é mais bela e harmoniosa do que as construções contemporâneas de vidro."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. A alternativa A limita-se a descrever dados objetivos e empiricamente verificáveis (horário de início e número de vereadores presentes), configurando um juízo de fato/realidade. As alternativas B (\"admirável, moralmente superior\"), C (\"odiosa, intolerável\") e D (\"mais bela e harmoniosa\") emitem juízos de valor (éticos ou estéticos)."
@@ -643,10 +643,10 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Na Filosofia Moral moderna e contemporânea, destacam-se duas grandes matrizes normativas sobre o critério de correção de uma ação: a matriz Deontológica (de inspiração kantiana) e a matriz Consequencialista/Utilitarista (formulada por pensadores como Jeremy Bentham e John Stuart Mill).\n\nA diferença fundamental entre essas duas correntes éticas reside no fato de que:",
     "alternativas": [
-      "a ética deontológica sustenta que a mentira e a corrupção são deveres morais sempre que trouxerem benefício pessoal ao agente, desvinculando a conduta moral do agente público de qualquer responsabilidade ética coletiva, reduzindo a deliberação ética ao cumprimento mecânico de interesses privados momentâneos.",
-      "o utilitarismo proíbe qualquer avaliação das consequências sociais de uma lei pública, enquanto a deontologia defende que apenas o lucro financeiro importa, subordinando os princípios universais do dever racional às conveniências imediatas de cada grupo, desvinculando a conduta moral do agente público de qualquer responsabilidade ética coletiva.",
+      "a ética deontológica sustenta que a mentira e a corrupção são deveres morais sempre que trouxerem benefício pessoal ao agente.",
+      "o utilitarismo proíbe qualquer avaliação das consequências sociais de uma lei pública, enquanto a deontologia defende que apenas o lucro financeiro importa.",
       "ambas as correntes negam o uso da razão humana e defendem que a moralidade depende do acaso.",
-      "a ética deontológica avalia a moralidade da ação pelo cumprimento intrínseco do dever e de princípios racionais universais, enquanto o utilitarismo avalia a ação pelas suas consequências práticas na promoção do maior bem-estar para o maior número de pessoas."
+      "a deontologia julga a moralidade pelo dever racional universal; o utilitarismo, pelas consequências práticas coletivas."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. A ética deontológica (do grego deon = dever) julga a retidão moral pelo princípio/dever que move a ação (ex: não mentir, respeitar a lei e a dignidade humana por dever); já a ética utilitarista/consequencialista julga a ação pelos resultados/consequências que ela produz para a felicidade ou bem-estar coletivo (\"a maior felicidade para o maior número\")."
@@ -664,9 +664,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Ao discutir o tema \"Ética e Liberdade\", a tradição filosófica analisa três grandes concepções: o Determinismo absoluto (que nega a liberdade por entender que tudo é efeito inevitável de causas anteriores), o Libertarismo incondicional (que afirma uma escolha totalmente isenta de condicionantes) e a concepção dialética da \"Liberdade Situada\".\n\nSegundo a concepção da Liberdade Situada (presente na ética contemporânea), a liberdade humana no agir ético consiste em:",
     "alternativas": [
-      "reconhecer que, embora o ser humano viva inserido em condições históricas, materiais e culturais que ele não escolheu, ele possui a capacidade consciente de refletir sobre essas circunstâncias, tomar posição e escolher como agir dentro do campo de possibilidades reais.",
-      "ignorar as leis da física, a história e a sociedade, agindo no vazio absoluto sem qualquer limite material, reduzindo a deliberação ética ao cumprimento mecânico de interesses privados momentâneos, subordinando os princípios universais do dever racional às conveniências imediatas de cada grupo.",
-      "aceitar passivamente o destino fatalista, eximindo-se de qualquer responsabilidade pelos atos praticados no trabalho, desvinculando a conduta moral do agente público de qualquer responsabilidade ética coletiva, reduzindo a deliberação ética ao cumprimento mecânico de interesses privados momentâneos.",
+      "reconhecer que, mesmo situado em condições históricas, o sujeito pode refletir e escolher.",
+      "ignorar as leis da física, a história e a sociedade, agindo no vazio absoluto sem qualquer limite material.",
+      "aceitar passivamente o destino fatalista, eximindo-se de qualquer responsabilidade pelos atos praticados no trabalho.",
       "transferir ao Estado ou à tecnologia toda a responsabilidade pelas decisões morais individuais."
     ],
     "gabarito": "A",
@@ -686,7 +686,7 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "Na reflexão sobre ética, política e administração pública, Max Weber estabeleceu a célebre distinção entre a \"Ética da Convicção\" (orientada unicamente pela pureza das intenções íntimas do agente, sem medir os efeitos práticos) e a \"Ética da Responsabilidade\".\n\nPara o agente público que atua no Poder Legislativo Municipal, a Ética da Responsabilidade exige que:",
     "alternativas": [
       "baste alegar \"boas intenções pessoais\" para justificar o descumprimento de prazos legais ou o extravio de processos legislativos.",
-      "ele considere rigorosamente as consequências previsíveis de seus atos e omissões sobre a coletividade e o erário, respondendo perante a sociedade pelos resultados concretos de sua atuação funcional.",
+      "considere rigorosamente as consequências previsíveis de seus atos e omissões sobre a coletividade e o erário.",
       "ele se preocupe exclusivamente com suas crenças particulares, ignorando o impacto social das leis e dos serviços públicos.",
       "a responsabilidade pelos erros administrativos seja sempre atribuída aos cidadãos que procuram a Câmara Municipal."
     ],
@@ -707,9 +707,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "No ambiente de trabalho legislativo, a qualidade das relações humanas depende diretamente da eficácia da Comunicação Interpessoal e da chamada \"Escuta Ativa\" (capacidade de ouvir). Acerca dos elementos do processo comunicativo, das barreiras (ruídos) e da escuta ativa no atendimento e no convívio profissional, assinale a alternativa correta:",
     "alternativas": [
       "A escuta ativa envolve atenção plena à mensagem verbal e não verbal do interlocutor, ausência de julgamentos precipitados, confirmação da compreensão e empatia, reduzindo ruídos semânticos e psicológicos na comunicação.",
-      "Ouvir e escutar são processos idênticos e puramente fisiológicos, bastando que o servidor permaneça em silêncio enquanto formula mentalmente uma resposta defensiva para interromper o interlocutor, priorizando a rigidez burocrática do setor sobre a escuta ativa e a empatia no atendimento.",
+      "Ouvir e escutar são processos idênticos e puramente fisiológicos, bastando que o servidor permaneça em silêncio enquanto formula mentalmente uma resposta defensiva para interromper o interlocutor.",
       "O uso intensivo de jargões técnicos incompreensíveis (barreiras semânticas) diante de um cidadão leigo aumenta a clareza e a eficiência da comunicação interpessoal.",
-      "A comunicação não verbal (postura corporal, tom de voz, expressão facial e contato visual) é irrelevante no atendimento presencial, pois apenas as palavras ditas produzem impacto no receptor, centralizando unilateralmente as decisões sem abertura para o feedback construtivo da equipe."
+      "A comunicação não verbal (postura corporal, tom de voz, expressão facial e contato visual) é irrelevante no atendimento presencial, pois apenas as palavras ditas produzem impacto no receptor."
     ],
     "gabarito": "A",
     "explicacao": "Gabarito: A. Enquanto \"ouvir\" é o sentido fisiológico de captar sons, a \"capacidade de ouvir / escuta ativa\" é uma competência interpessoal intencional: exige atenção genuína ao emissor (linguagem verbal e não verbal), suspensão de pré-julgamentos, verificação do entendimento (feedback) e adequação da linguagem ao interlocutor (evitando ruídos semânticos)."
@@ -727,10 +727,10 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A \"Empatia\" e a \"Postura Profissional\" figuram expressamente no programa de Relações Interpessoais do concurso da Câmara Municipal de Cuiabá. No exercício das atribuições de Técnico Legislativo, agir com empatia perante colegas e cidadãos significa:",
     "alternativas": [
-      "concordar irrestritamente com pedidos ilegais do cidadão por compaixão emocional, dispensando as exigências normativas do protocolo, substituindo a comunicação assertiva e o acolhimento institucional pela imposição hierárquica.",
-      "compreender a perspectiva, as necessidades e o estado emocional do outro sem pré-julgamentos, oferecendo acolhimento respeitoso e orientação clara dentro dos parâmetros técnicos e da legalidade administrativa.",
+      "concordar irrestritamente com pedidos ilegais do cidadão por compaixão emocional, dispensando as exigências normativas do protocolo.",
+      "compreender a perspectiva e o estado emocional do outro sem pré-julgamentos, orientando com respeito e técnica.",
       "absorver o estresse e a agressividade de terceiros, reagindo no mesmo tom emocional para demonstrar autenticidade.",
-      "manter distanciamento frio e indiferença perante as dificuldades de acessibilidade enfrentadas por usuários idosos ou com deficiência, centralizando unilateralmente as decisões sem abertura para o feedback construtivo da equipe."
+      "manter distanciamento frio e indiferença perante as dificuldades de acessibilidade enfrentadas por usuários idosos ou com deficiência."
     ],
     "gabarito": "B",
     "explicacao": "Gabarito: B. Empatia no serviço público (empatia cognitiva e compassiva aliada à postura profissional) não se confunde com favoritismo nem com quebra da impessoalidade/legalidade: significa colocar-se no lugar do usuário para compreender sua dúvida ou dificuldade real e orientá-lo com urbanidade, clareza e respeito às normas."
@@ -749,9 +749,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "Em equipes multidisciplinares de apoio legislativo, divergências de opinião sobre fluxos de trabalho são naturais. A competência interpessoal denominada \"Argumentação Flexível\" caracteriza-se pela capacidade do profissional de:",
     "alternativas": [
       "impor seu ponto de vista pela intimidação hierárquica ou pela repetição inflexível dos mesmos argumentos, recusando-se a ouvir contrapontos.",
-      "abrir mão imediatamente de qualquer critério técnico ou legal à primeira discordância, adotando postura passiva e omissa para evitar debates, substituindo a comunicação assertiva e o acolhimento institucional pela imposição hierárquica, priorizando a rigidez burocrática do setor sobre a escuta ativa e a empatia no atendimento.",
-      "sustentar ideias com base em dados e fundamentos objetivos de modo assertivo e respeitoso, mantendo abertura intelectual para adaptar estratégias, integrar boas sugestões alheias e construir soluções consensuais orientadas ao resultado institucional.",
-      "utilizar falácias pessoais (argumentum ad hominem) para desacreditar o colega que apresenta uma proposta alternativa de organização do setor, priorizando a rigidez burocrática do setor sobre a escuta ativa e a empatia no atendimento, centralizando unilateralmente as decisões sem abertura para o feedback construtivo da equipe."
+      "abrir mão imediatamente de qualquer critério técnico ou legal à primeira discordância, adotando postura passiva e omissa para evitar debates.",
+      "sustentar ideias com dados e fundamentos objetivos de modo assertivo, mantendo abertura para integrar boas sugestões.",
+      "utilizar falácias pessoais (argumentum ad hominem) para desacreditar o colega que apresenta uma proposta alternativa de organização do setor."
     ],
     "gabarito": "C",
     "explicacao": "Gabarito: C. A Argumentação Flexível combina assertividade (clareza e firmeza técnica sem agressividade) com adaptabilidade cognitiva (escutar os argumentos do outro, ajustar premissas quando surgem melhores evidências e buscar soluções integradoras/ganha-ganha em vez de disputas de ego)."
@@ -772,7 +772,7 @@ export const QUESTS_BLOCO_GERAIS = [
       "A integração entre os setores de protocolo, comissões e plenário é desnecessária na Câmara Municipal, visto que cada departamento funciona como uma ilha autossuficiente.",
       "A integração exige que todos os servidores tenham exatamente a mesma personalidade, as mesmas opiniões pessoais e executem tarefas isoladas sem comunicação entre os setores.",
       "Em um grupo fragmentado, o esforço conjunto gera resultado superior à soma dos esforços individuais, pois a competição interna hostil estimula a cooperação.",
-      "Em uma equipe integrada, prevalece a sinergia positiva: os membros compartilham objetivos comuns da instituição, reconhecem a interdependência de suas tarefas, colaboram mutuamente e assumem responsabilidade coletiva pelos resultados."
+      "Em equipe integrada prevalece a sinergia: objetivos comuns, interdependência, colaboração mútua e responsabilidade coletiva."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. Enquanto no simples \"grupo\" a responsabilidade é estritamente individualizada e o resultado é apenas a soma das partes, na \"equipe integrada\" há sinergia positiva, visão sistêmica do fluxo de trabalho (interdependência entre setores), cooperação e corresponsabilidade pela entrega pública."
@@ -790,9 +790,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Um cidadão comparece ao setor de atendimento da Câmara Municipal de Cuiabá solicitando informações sobre o andamento de um projeto de lei de interesse de seu bairro, demonstrando desconhecimento sobre os termos técnicos do processo legislativo.\n\nNessa situação, constituem características essenciais de um BOM ATENDIMENTO pelo Técnico Legislativo:",
     "alternativas": [
-      "Informar apenas o número do artigo do Regimento Interno e determinar que o próprio cidadão procure um advogado para interpretar a tramitação, centralizando unilateralmente as decisões sem abertura para o feedback construtivo da equipe.",
-      "Acolher o munícipe com urbanidade e presteza, traduzir as informações técnicas para uma linguagem clara e acessível, confirmar se a dúvida foi sanada e indicar objetivamente os canais de acompanhamento.",
-      "Atender rapidamente sem olhar para o cidadão, utilizando siglas internas como \"CCJR\", \"PLO\" e \"Veto Parcial\" sem explicá-las, substituindo a comunicação assertiva e o acolhimento institucional pela imposição hierárquica.",
+      "Informar apenas o número do artigo do Regimento Interno e determinar que o próprio cidadão procure um advogado para interpretar a tramitação.",
+      "Acolher com urbanidade, traduzir termos técnicos em linguagem clara e indicar canais de acompanhamento.",
+      "Atender rapidamente sem olhar para o cidadão, utilizando siglas internas como \"CCJR\", \"PLO\" e \"Veto Parcial\" sem explicá-las.",
       "Priorizar o atendimento apenas se o cidadão demonstrar possuir vínculo pessoal com algum parlamentar da Casa."
     ],
     "gabarito": "B",
@@ -832,10 +832,10 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A Postura Profissional adequada nas interações de trabalho exige o equilíbrio da \"Comunicação Assertiva\". Assinale a alternativa que diferencia corretamente a postura assertiva das posturas passiva e agressiva no ambiente organizacional:",
     "alternativas": [
-      "A assertividade consiste em concordar na frente da chefia e descumprir as orientações pelas costas (comportamento passivo-agressivo), priorizando a rigidez burocrática do setor sobre a escuta ativa e a empatia no atendimento.",
-      "O profissional assertivo evita manifestar qualquer discordância técnica por medo de desagradar, acumulando frustrações em silêncio, centralizando unilateralmente as decisões sem abertura para o feedback construtivo da equipe.",
+      "A assertividade consiste em concordar na frente da chefia e descumprir as orientações pelas costas (comportamento passivo-agressivo).",
+      "O profissional assertivo evita manifestar qualquer discordância técnica por medo de desagradar, acumulando frustrações em silêncio.",
       "O profissional assertivo impõe sua vontade por meio de sarcasmo, elevação do tom de voz e desqualificação pública dos colegas.",
-      "O profissional assertivo expressa suas opiniões, necessidades e limites técnicos com clareza, honestidade e serenidade, defendendo as normas do serviço sem violar ou desrespeitar os direitos do interlocutor."
+      "O profissional assertivo expressa opiniões e limites com clareza e serenidade, sem desrespeitar direitos alheios."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. A assertividade é o ponto de equilíbrio virtuoso da postura profissional: situa-se entre a passividade (omissão/submissão que prejudica o fluxo técnico) e a agressividade (imposição hostil que destrói o clima organizacional)."
@@ -874,10 +874,10 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A \"Capacidade de Ouvir\" é frequentemente comprometida por bloqueios cognitivos e atitudinais durante o diálogo no trabalho. Assinale a alternativa que descreve um comportamento que FAVORECE a escuta genuína e eficaz no atendimento e no trabalho em equipe:",
     "alternativas": [
-      "A escuta seletiva, na qual o servidor filtra apenas os trechos que confirmam sua opinião prévia e ignora o restante da fala do cidadão, substituindo a comunicação assertiva e o acolhimento institucional pela imposição hierárquica.",
+      "A escuta seletiva, na qual o servidor filtra apenas os trechos que confirmam sua opinião prévia e ignora o restante da fala do cidadão.",
       "A interrupção constante da fala do usuário para completar suas frases com base em suposições apressadas.",
-      "A manutenção do foco visual e atencional no interlocutor, a formulação de perguntas abertas ou esclarecedoras quando necessário e a validação do entendimento antes de emitir a orientação final.",
-      "O uso simultâneo do aparelho celular para responder mensagens particulares enquanto o cidadão relata sua demanda no balcão, priorizando a rigidez burocrática do setor sobre a escuta ativa e a empatia no atendimento."
+      "Manutenção do foco atencional, perguntas esclarecedoras e validação antes de emitir a orientação.",
+      "O uso simultâneo do aparelho celular para responder mensagens particulares enquanto o cidadão relata sua demanda no balcão."
     ],
     "gabarito": "C",
     "explicacao": "Gabarito: C. Escuta seletiva, interrupção precoce (ansiedade de resposta) e distração com dispositivos móveis são barreiras clássicas à capacidade de ouvir. A escuta ativa exige presença atencional, perguntas clarificadoras e checagem da compreensão."
@@ -895,10 +895,10 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "Em dias de votações polêmicas na Câmara Municipal, o fluxo de pessoas e a pressão por prazos aumentam consideravelmente. Nesse cenário, a Postura Profissional pautada pela autorregulação emocional (inteligência emocional) permite ao Técnico Legislativo:",
     "alternativas": [
-      "recusar o recebimento de protocolos legítimos sob a justificativa subjetiva de estar indisposto para o atendimento, priorizando a rigidez burocrática do setor sobre a escuta ativa e a empatia no atendimento.",
-      "transferir sua tensão emocional para os cidadãos na recepção, tratando-os com rispidez e impaciência, centralizando unilateralmente as decisões sem abertura para o feedback construtivo da equipe.",
+      "recusar o recebimento de protocolos legítimos sob a justificativa subjetiva de estar indisposto para o atendimento.",
+      "transferir sua tensão emocional para os cidadãos na recepção, tratando-os com rispidez e impaciência.",
       "abandonar o posto de trabalho sem comunicar a chefia sempre que o ambiente estiver movimentado.",
-      "reconhecer as próprias emoções sob pressão e gerenciar seus impulsos, mantendo a serenidade, a urbanidade e o rigor técnico no cumprimento dos procedimentos regimentais."
+      "reconhecer as próprias emoções sob pressão e manter a serenidade, a urbanidade e o rigor técnico."
     ],
     "gabarito": "D",
     "explicacao": "Gabarito: D. A postura profissional madura exige equilíbrio emocional (autocontrole/autorregulação): saber separar a pressão situacional da qualidade técnica e da cortesia devida a colegas, parlamentares e cidadãos."
@@ -916,9 +916,9 @@ export const QUESTS_BLOCO_GERAIS = [
     "origem": "Inédita Padrão Selecon CMC 2026",
     "enunciado": "A integração saudável no ambiente público de trabalho pressupõe a convivência harmônica entre servidores de diferentes gerações, formações, origens e visões de mundo. Contribui diretamente para a integração e para a prevenção do assédio moral no serviço público:",
     "alternativas": [
-      "o acolhimento colaborativo de novos servidores, o compartilhamento transparente de conhecimentos sobre as rotinas do setor e o respeito mútuo às atribuições de cada cargo.",
-      "a retenção proposital de informações técnicas essenciais (\"boicote informacional\") para induzir o colega recém-nomeado ao erro, centralizando unilateralmente as decisões sem abertura para o feedback construtivo da equipe.",
-      "a formação de grupos informais excludentes que disseminam rumores depreciativos sobre a vida privada dos demais servidores, substituindo a comunicação assertiva e o acolhimento institucional pela imposição hierárquica.",
+      "o acolhimento colaborativo de novos servidores, o compartilhamento das rotinas do setor e o respeito às atribuições.",
+      "a retenção proposital de informações técnicas essenciais (\"boicote informacional\") para induzir o colega recém-nomeado ao erro.",
+      "a formação de grupos informais excludentes que disseminam rumores depreciativos sobre a vida privada dos demais servidores.",
       "a exposição constrangedora de eventuais falhas operacionais de um servidor em grupos de mensagens de toda a instituição."
     ],
     "gabarito": "A",
@@ -938,7 +938,7 @@ export const QUESTS_BLOCO_GERAIS = [
     "enunciado": "Na gestão de conflitos interpessoais e na prática da Argumentação Flexível (segundo os modelos clássicos de negociação colaborativa, como o de Harvard — Fisher & Ury), um princípio fundamental para converter um impasse em acordo produtivo consiste em:",
     "alternativas": [
       "transformar toda divergência técnica em uma disputa pessoal de vencedores contra vencidos.",
-      "separar as pessoas do problema e focar nos interesses e objetivos institucionais subjacentes, em vez de entrincheirar-se em posições rígidas de vaidade pessoal.",
+      "separar as pessoas do problema e focar nos interesses institucionais comuns da equipe.",
       "ocultar dados relevantes da outra parte para obter vantagem momentânea na discussão.",
       "evitar qualquer diálogo direto com o colega envolvido, recorrendo exclusivamente a reclamações anônimas."
     ],

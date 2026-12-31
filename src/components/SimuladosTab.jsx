@@ -21,6 +21,7 @@ import {
   Save,
   Scissors,
   Search,
+  Shuffle,
   Trash2,
   TrendingUp,
   X,
@@ -52,6 +53,46 @@ import { formatHHMMSS } from '../utils/persistentTimer';
 import { getLocalDateIso } from '../utils/dateUtils';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
+
+function hashSeedFnv1a(str) {
+  let h = 2166136261;
+  const s = String(str || '');
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+export function getOptionPermutation(seedStr, enabled, optionCount = 4) {
+  const base = Array.from({ length: optionCount }, (_, i) => i);
+  if (!enabled || optionCount <= 1) return base;
+  let state = hashSeedFnv1a(seedStr) || 1;
+  const nextRand = () => {
+    state += 0x6d2b79f5;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  for (let i = base.length - 1; i > 0; i--) {
+    const j = Math.floor(nextRand() * (i + 1));
+    [base[i], base[j]] = [base[j], base[i]];
+  }
+  return base;
+}
+
+export function adaptExplanationForPermutation(explanation, origAnsIdx, displayAnsIdx) {
+  const raw = String(explanation || '');
+  if (!raw || origAnsIdx === displayAnsIdx || displayAnsIdx < 0 || displayAnsIdx >= LETTERS.length) {
+    return raw;
+  }
+  const origLetter = LETTERS[origAnsIdx] || '';
+  const displayLetter = LETTERS[displayAnsIdx] || '';
+  return raw.replace(
+    /^Gabarito(\s+Oficial(?:\s+Definitivo)?)?:?\s*[A-D]\b/i,
+    (_, mid = '') => `Gabarito${mid}: ${displayLetter} (orig. ${origLetter})`
+  );
+}
 
 /**
  * Estima a quantidade de linhas manuscritas/impressas na folha definitiva da Prova Discursiva
@@ -133,6 +174,9 @@ export default function SimuladosTab({
     initialFeedState.customLimit === 'all' ? 'all' : Number(initialFeedState.customLimit) || 20
   );
   const [customMode, setCustomMode] = useState(initialFeedState.customMode || 'treino');
+  const [shuffleFeedOptions, setShuffleFeedOptions] = useState(
+    Boolean(initialFeedState.shuffleOptions)
+  );
   const [searchQuery, setSearchQuery] = useState(initialFeedState.searchQuery || '');
   const [feedPage, setFeedPage] = useState(Number(initialFeedState.page) || 1);
   const [feedAnswers, setFeedAnswers] = useState(initialFeedState.answers || {});
@@ -160,6 +204,7 @@ export default function SimuladosTab({
     setCustomStatus(savedFeed.statusFilter || 'all');
     setCustomLimit(savedFeed.customLimit === 'all' ? 'all' : Number(savedFeed.customLimit) || 20);
     setCustomMode(savedFeed.customMode || 'treino');
+    setShuffleFeedOptions(Boolean(savedFeed.shuffleOptions));
     setSearchQuery(savedFeed.searchQuery || '');
     setFeedPage(Number(savedFeed.page) || 1);
     setFeedAnswers(savedFeed.answers || {});
@@ -215,7 +260,8 @@ export default function SimuladosTab({
         sourceFilter: customSource,
         statusFilter: customStatus,
         customLimit,
-        customMode
+        customMode,
+        shuffleOptions: shuffleFeedOptions
       },
       activeProfile
     );
@@ -231,6 +277,7 @@ export default function SimuladosTab({
     customStatus,
     customLimit,
     customMode,
+    shuffleFeedOptions,
     activeProfile
   ]);
 
@@ -845,6 +892,8 @@ export default function SimuladosTab({
       }
       if (customSource === 'real_only' && !q.isRealSelecon) return false;
       if (customSource === 'ineditas_only' && q.isRealSelecon) return false;
+      if (customSource === 'dna_fiel' && !q.isRealSelecon && !q.isDnaFielSelecon) return false;
+      if (customSource === 'dna_ineditas' && !q.isDnaFielSelecon) return false;
       if (customStatus === 'unanswered' && questionHistory[q.id]) return false;
       if (customStatus === 'wrong_only' && questionHistory[q.id]?.lastResult !== 'wrong')
         return false;
@@ -1053,7 +1102,26 @@ export default function SimuladosTab({
               )}
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() =>
+                  updateCurrentAttemptSync((prev) => ({
+                    ...prev,
+                    shuffleOptions: !prev.shuffleOptions
+                  }))
+                }
+                title="Embaralha visualmente a ordem das alternativas A–D sem alterar a correção nem o histórico"
+                className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border inline-flex items-center gap-1 transition-colors ${
+                  currentAttempt.shuffleOptions
+                    ? 'bg-cyan-500/20 text-cyan-200 border-cyan-400/50'
+                    : 'bg-slate-900 text-slate-300 border-slate-700 hover:text-white'
+                }`}
+              >
+                <Shuffle className="w-3.5 h-3.5" />
+                <span>{currentAttempt.shuffleOptions ? 'A–D Embaralhadas' : 'Embaralhar A–D'}</span>
+              </button>
+
               <div className="flex items-center bg-slate-900 rounded-lg border border-slate-800 p-0.5">
                 {['sm', 'base', 'lg'].map((sz, idx) => (
                   <button
@@ -1216,6 +1284,8 @@ export default function SimuladosTab({
                       className={`px-2 py-0.5 rounded-lg text-[10px] font-extrabold uppercase tracking-wider border ${
                         currentQ.isRealSelecon
                           ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                          : currentQ.isDnaFielSelecon
+                          ? 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30'
                           : 'bg-purple-500/15 text-purple-300 border-purple-500/30'
                       }`}
                     >
@@ -1264,140 +1334,160 @@ export default function SimuladosTab({
                 </div>
               )}
 
-              {/* Lista de 4 Alternativas (A, B, C, D) com Tesourinha de Eliminação */}
-              <div className="space-y-2.5 pt-1">
-                {(currentQ.options || []).map((optText, idx) => {
-                  const isSelected = userSelected === idx;
-                  const isEliminated = eliminatedList.includes(idx);
-                  const isCorrectOption = Number(currentQ.answer) === idx;
+              {/* Lista de 4 Alternativas (A, B, C, D) com Tesourinha de Eliminação + Embaralhamento Opcional */}
+              {(() => {
+                const rawOptions = currentQ.options || [];
+                const runnerPerm = getOptionPermutation(
+                  `${currentAttempt.attemptId || currentAttempt.simuladoId}::${currentQ.id}`,
+                  Boolean(currentAttempt.shuffleOptions),
+                  rawOptions.length
+                );
+                const displayCorrectIdx = runnerPerm.indexOf(Number(currentQ.answer));
+                const displayExplanation = adaptExplanationForPermutation(
+                  currentQ.explanation,
+                  Number(currentQ.answer),
+                  displayCorrectIdx
+                );
 
-                  let cardStyle =
-                    'bg-slate-900/75 hover:bg-slate-900 border-slate-700/80 text-slate-200';
-                  let letterStyle = 'bg-slate-800 text-slate-300 border-slate-700';
+                return (
+                  <>
+                    <div className="space-y-2.5 pt-1">
+                      {runnerPerm.map((origIdx, displayIdx) => {
+                        const optText = rawOptions[origIdx];
+                        const isSelected = userSelected === origIdx;
+                        const isEliminated = eliminatedList.includes(origIdx);
+                        const isCorrectOption = Number(currentQ.answer) === origIdx;
 
-                  if (isRevealed) {
-                    if (isCorrectOption) {
-                      cardStyle = 'bg-emerald-500/15 border-emerald-500/60 text-emerald-100';
-                      letterStyle = 'bg-emerald-400 text-slate-950 border-emerald-400 font-black';
-                    } else if (isSelected && !isCorrectOption) {
-                      cardStyle = 'bg-rose-500/15 border-rose-500/60 text-rose-100';
-                      letterStyle = 'bg-rose-500 text-white border-rose-500 font-black';
-                    }
-                  } else if (isSelected) {
-                    cardStyle =
-                      'bg-cyan-500/15 border-cyan-400 text-white shadow-md shadow-cyan-500/10';
-                    letterStyle = 'bg-cyan-400 text-slate-950 border-cyan-400 font-black';
-                  } else if (isEliminated) {
-                    cardStyle = 'bg-slate-950/40 border-slate-800/60 text-slate-500 opacity-60';
-                    letterStyle = 'bg-slate-900 text-slate-600 border-slate-800';
-                  }
+                        let cardStyle =
+                          'bg-slate-900/75 hover:bg-slate-900 border-slate-700/80 text-slate-200';
+                        let letterStyle = 'bg-slate-800 text-slate-300 border-slate-700';
 
-                  return (
-                    <div
-                      key={idx}
-                      onClick={() => handleSelectOption(currentQ.id, idx)}
-                      className={`p-3.5 rounded-xl border transition-all cursor-pointer flex items-start justify-between gap-3 ${cardStyle}`}
-                    >
-                      <div className="flex items-start gap-3 min-w-0 flex-1">
-                        <span
-                          className={`w-7 h-7 rounded-lg border flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5 ${letterStyle}`}
-                        >
-                          {LETTERS[idx]}
-                        </span>
-                        <span
-                          className={`${textScaleClass} ${
-                            isEliminated && !isSelected ? 'line-through text-slate-500' : ''
-                          }`}
-                        >
-                          {optText}
-                        </span>
-                      </div>
-
-                      <button
-                        type="button"
-                        onClick={(e) => handleToggleEliminateOption(currentQ.id, idx, e)}
-                        title={
-                          isEliminated
-                            ? 'Restaurar alternativa'
-                            : 'Riscar/eliminar alternativa (Tesourinha)'
+                        if (isRevealed) {
+                          if (isCorrectOption) {
+                            cardStyle = 'bg-emerald-500/15 border-emerald-500/60 text-emerald-100';
+                            letterStyle = 'bg-emerald-400 text-slate-950 border-emerald-400 font-black';
+                          } else if (isSelected && !isCorrectOption) {
+                            cardStyle = 'bg-rose-500/15 border-rose-500/60 text-rose-100';
+                            letterStyle = 'bg-rose-500 text-white border-rose-500 font-black';
+                          }
+                        } else if (isSelected) {
+                          cardStyle =
+                            'bg-cyan-500/15 border-cyan-400 text-white shadow-md shadow-cyan-500/10';
+                          letterStyle = 'bg-cyan-400 text-slate-950 border-cyan-400 font-black';
+                        } else if (isEliminated) {
+                          cardStyle = 'bg-slate-950/40 border-slate-800/60 text-slate-500 opacity-60';
+                          letterStyle = 'bg-slate-900 text-slate-600 border-slate-800';
                         }
-                        className={`p-1.5 rounded-lg border shrink-0 transition-colors ${
-                          isEliminated
-                            ? 'bg-rose-500/20 border-rose-500/40 text-rose-300'
-                            : 'bg-slate-800/70 border-slate-700 text-slate-400 hover:text-slate-200'
+
+                        return (
+                          <div
+                            key={origIdx}
+                            onClick={() => handleSelectOption(currentQ.id, origIdx)}
+                            className={`p-3.5 rounded-xl border transition-all cursor-pointer flex items-start justify-between gap-3 ${cardStyle}`}
+                          >
+                            <div className="flex items-start gap-3 min-w-0 flex-1">
+                              <span
+                                className={`w-7 h-7 rounded-lg border flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5 ${letterStyle}`}
+                              >
+                                {LETTERS[displayIdx]}
+                              </span>
+                              <span
+                                className={`${textScaleClass} ${
+                                  isEliminated && !isSelected ? 'line-through text-slate-500' : ''
+                                }`}
+                              >
+                                {optText}
+                              </span>
+                            </div>
+
+                            <button
+                              type="button"
+                              onClick={(e) => handleToggleEliminateOption(currentQ.id, origIdx, e)}
+                              title={
+                                isEliminated
+                                  ? 'Restaurar alternativa'
+                                  : 'Riscar/eliminar alternativa (Tesourinha)'
+                              }
+                              className={`p-1.5 rounded-lg border shrink-0 transition-colors ${
+                                isEliminated
+                                  ? 'bg-rose-500/20 border-rose-500/40 text-rose-300'
+                                  : 'bg-slate-800/70 border-slate-700 text-slate-400 hover:text-slate-200'
+                              }`}
+                            >
+                              <Scissors className="w-3.5 h-3.5" />
+                            </button>
+                          </div>
+                        );
+                      })}
+                    </div>
+
+                    {/* Botão de Ver Gabarito Comentado (imediato no Modo App de Questões ou discreto para espiar no Modo Prova) */}
+                    {userSelected !== undefined && !isRevealed && (
+                      <div className="pt-1 flex items-center justify-between gap-2">
+                        {currentAttempt.mode === 'treino' ? (
+                          <button
+                            type="button"
+                            onClick={() => handleRevealQuestion(currentQ)}
+                            className="w-full py-2.5 px-4 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20"
+                          >
+                            <CheckCircle2 className="w-4 h-4" />
+                            Confirmar Resposta e Ver Gabarito Comentado
+                          </button>
+                        ) : (
+                          <button
+                            type="button"
+                            onClick={() => handleRevealQuestion(currentQ)}
+                            className="text-xs font-bold text-slate-400 hover:text-cyan-300 flex items-center gap-1.5"
+                          >
+                            <Eye className="w-3.5 h-3.5" />
+                            Espiar gabarito comentado desta questão agora
+                          </button>
+                        )}
+                      </div>
+                    )}
+
+                    {/* Bloco de Gabarito Comentado Fundamentado */}
+                    {isRevealed && (
+                      <div
+                        className={`p-4 rounded-xl border space-y-2 ${
+                          userSelected === Number(currentQ.answer)
+                            ? 'bg-emerald-950/30 border-emerald-500/40'
+                            : 'bg-rose-950/30 border-rose-500/40'
                         }`}
                       >
-                        <Scissors className="w-3.5 h-3.5" />
-                      </button>
-                    </div>
-                  );
-                })}
-              </div>
-
-              {/* Botão de Ver Gabarito Comentado (imediato no Modo App de Questões ou discreto para espiar no Modo Prova) */}
-              {userSelected !== undefined && !isRevealed && (
-                <div className="pt-1 flex items-center justify-between gap-2">
-                  {currentAttempt.mode === 'treino' ? (
-                    <button
-                      type="button"
-                      onClick={() => handleRevealQuestion(currentQ)}
-                      className="w-full py-2.5 px-4 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20"
-                    >
-                      <CheckCircle2 className="w-4 h-4" />
-                      Confirmar Resposta e Ver Gabarito Comentado
-                    </button>
-                  ) : (
-                    <button
-                      type="button"
-                      onClick={() => handleRevealQuestion(currentQ)}
-                      className="text-xs font-bold text-slate-400 hover:text-cyan-300 flex items-center gap-1.5"
-                    >
-                      <Eye className="w-3.5 h-3.5" />
-                      Espiar gabarito comentado desta questão agora
-                    </button>
-                  )}
-                </div>
-              )}
-
-              {/* Bloco de Gabarito Comentado Fundamentado */}
-              {isRevealed && (
-                <div
-                  className={`p-4 rounded-xl border space-y-2 ${
-                    userSelected === Number(currentQ.answer)
-                      ? 'bg-emerald-950/30 border-emerald-500/40'
-                      : 'bg-rose-950/30 border-rose-500/40'
-                  }`}
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <span
-                      className={`text-xs font-extrabold uppercase tracking-wider flex items-center gap-1.5 ${
-                        userSelected === Number(currentQ.answer)
-                          ? 'text-emerald-300'
-                          : 'text-rose-300'
-                      }`}
-                    >
-                      {userSelected === Number(currentQ.answer) ? (
-                        <>
-                          <CheckCircle2 className="w-4 h-4" />
-                          Você Acertou! (+{Number(currentQ.points || 1).toFixed(2)} pt)
-                        </>
-                      ) : (
-                        <>
-                          <XCircle className="w-4 h-4" />
-                          Resposta Incorreta • Gabarito Oficial: Alternativa{' '}
-                          {LETTERS[currentQ.answer]}
-                        </>
-                      )}
-                    </span>
-                    <span className="text-[11px] font-bold text-slate-400">
-                      Alternativa Correta: {LETTERS[currentQ.answer]}
-                    </span>
-                  </div>
-                  <p className="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line">
-                    {currentQ.explanation}
-                  </p>
-                </div>
-              )}
+                        <div className="flex items-center justify-between gap-2">
+                          <span
+                            className={`text-xs font-extrabold uppercase tracking-wider flex items-center gap-1.5 ${
+                              userSelected === Number(currentQ.answer)
+                                ? 'text-emerald-300'
+                                : 'text-rose-300'
+                            }`}
+                          >
+                            {userSelected === Number(currentQ.answer) ? (
+                              <>
+                                <CheckCircle2 className="w-4 h-4" />
+                                Você Acertou! (+{Number(currentQ.points || 1).toFixed(2)} pt)
+                              </>
+                            ) : (
+                              <>
+                                <XCircle className="w-4 h-4" />
+                                Resposta Incorreta • Gabarito Oficial: Alternativa{' '}
+                                {LETTERS[displayCorrectIdx]}
+                              </>
+                            )}
+                          </span>
+                          <span className="text-[11px] font-bold text-slate-400">
+                            Alternativa Correta: {LETTERS[displayCorrectIdx]}
+                          </span>
+                        </div>
+                        <p className="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line">
+                          {displayExplanation}
+                        </p>
+                      </div>
+                    )}
+                  </>
+                );
+              })()}
 
               {/* Campo de Anotação Pessoal / Bisu na Questão (Salvo em tempo real) */}
               <div className="pt-2 border-t border-slate-800">
@@ -2630,6 +2720,8 @@ export default function SimuladosTab({
                   className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white font-bold"
                 >
                   <option value="all">Todas (Reais Selecon + Inéditas CMC 2026)</option>
+                  <option value="dna_fiel">🎯 Padrão Fiel Selecon (Provas Reais + Novas Anti-Dedução)</option>
+                  <option value="dna_ineditas">🧬 Somente Novas Anti-Dedução (DNA Fiel Selecon)</option>
                   <option value="real_only">Somente Provas Anteriores Reais Selecon</option>
                   <option value="ineditas_only">Somente Inéditas Exclusivas CMC 2026</option>
                 </select>
@@ -2653,6 +2745,20 @@ export default function SimuladosTab({
               </div>
 
               <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setShuffleFeedOptions((v) => !v)}
+                  title="Embaralha visualmente a ordem das alternativas A–D no feed sem alterar seu histórico"
+                  className={`px-3 py-2 rounded-xl border text-xs font-bold inline-flex items-center gap-1.5 transition-colors ${
+                    shuffleFeedOptions
+                      ? 'bg-cyan-500/20 text-cyan-200 border-cyan-400/50'
+                      : 'bg-slate-900 text-slate-300 border-slate-700 hover:text-white'
+                  }`}
+                >
+                  <Shuffle className="w-3.5 h-3.5" />
+                  <span>{shuffleFeedOptions ? 'A–D Embaralhadas' : 'Embaralhar A–D'}</span>
+                </button>
+
                 <select
                   value={customMode}
                   onChange={(e) => setCustomMode(e.target.value)}
@@ -2773,89 +2879,109 @@ export default function SimuladosTab({
                     </div>
                   )}
 
-                  <div className="space-y-2">
-                    {(q.options || []).map((optText, oIdx) => {
-                      const isSel = selected === oIdx;
-                      const isElim = elim.includes(oIdx);
-                      const isCorr = Number(q.answer) === oIdx;
+                  {(() => {
+                    const rawOptions = q.options || [];
+                    const feedPerm = getOptionPermutation(
+                      `${activeProfile}::feed::${q.id}`,
+                      shuffleFeedOptions,
+                      rawOptions.length
+                    );
+                    const feedDisplayCorrectIdx = feedPerm.indexOf(Number(q.answer));
+                    const feedDisplayExplanation = adaptExplanationForPermutation(
+                      q.explanation,
+                      Number(q.answer),
+                      feedDisplayCorrectIdx
+                    );
 
-                      let cls = 'bg-slate-900/75 border-slate-700/80 text-slate-200';
-                      if (revealed) {
-                        if (isCorr) cls = 'bg-emerald-500/15 border-emerald-500/60 text-emerald-100';
-                        else if (isSel) cls = 'bg-rose-500/15 border-rose-500/60 text-rose-100';
-                      } else if (isSel) {
-                        cls = 'bg-cyan-500/15 border-cyan-400 text-white';
-                      } else if (isElim) {
-                        cls =
-                          'bg-slate-950/40 border-slate-800 text-slate-500 opacity-60 line-through';
-                      }
+                    return (
+                      <>
+                        <div className="space-y-2">
+                          {feedPerm.map((origIdx, displayIdx) => {
+                            const optText = rawOptions[origIdx];
+                            const isSel = selected === origIdx;
+                            const isElim = elim.includes(origIdx);
+                            const isCorr = Number(q.answer) === origIdx;
 
-                      return (
-                        <div
-                          key={oIdx}
-                          onClick={() => setFeedAnswers((p) => ({ ...p, [q.id]: oIdx }))}
-                          className={`p-3 rounded-xl border text-xs sm:text-sm cursor-pointer flex items-start justify-between gap-2 ${cls}`}
-                        >
-                          <div>
-                            <strong className="mr-2">{LETTERS[oIdx]})</strong>
-                            <span>{optText}</span>
-                          </div>
+                            let cls = 'bg-slate-900/75 border-slate-700/80 text-slate-200';
+                            if (revealed) {
+                              if (isCorr) cls = 'bg-emerald-500/15 border-emerald-500/60 text-emerald-100';
+                              else if (isSel) cls = 'bg-rose-500/15 border-rose-500/60 text-rose-100';
+                            } else if (isSel) {
+                              cls = 'bg-cyan-500/15 border-cyan-400 text-white';
+                            } else if (isElim) {
+                              cls =
+                                'bg-slate-950/40 border-slate-800 text-slate-500 opacity-60 line-through';
+                            }
+
+                            return (
+                              <div
+                                key={origIdx}
+                                onClick={() => setFeedAnswers((p) => ({ ...p, [q.id]: origIdx }))}
+                                className={`p-3 rounded-xl border text-xs sm:text-sm cursor-pointer flex items-start justify-between gap-2 ${cls}`}
+                              >
+                                <div>
+                                  <strong className="mr-2">{LETTERS[displayIdx]})</strong>
+                                  <span>{optText}</span>
+                                </div>
+                                <button
+                                  type="button"
+                                  onClick={(e) => {
+                                    e.stopPropagation();
+                                    setFeedEliminated((p) => {
+                                      const list = p[q.id] || [];
+                                      return {
+                                        ...p,
+                                        [q.id]: list.includes(origIdx)
+                                          ? list.filter((i) => i !== origIdx)
+                                          : [...list, origIdx]
+                                      };
+                                    });
+                                  }}
+                                  className="p-1 rounded bg-slate-800 text-slate-400 hover:text-white shrink-0"
+                                >
+                                  <Scissors className="w-3.5 h-3.5" />
+                                </button>
+                              </div>
+                            );
+                          })}
+                        </div>
+
+                        {selected !== undefined && !revealed && (
                           <button
                             type="button"
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              setFeedEliminated((p) => {
-                                const list = p[q.id] || [];
-                                return {
-                                  ...p,
-                                  [q.id]: list.includes(oIdx)
-                                    ? list.filter((i) => i !== oIdx)
-                                    : [...list, oIdx]
-                                };
-                              });
+                            onClick={() => {
+                              setFeedRevealed((p) => ({ ...p, [q.id]: true }));
+                              const updatedHist = recordQuestionsInHistory(
+                                [q],
+                                { [q.id]: selected },
+                                {},
+                                activeProfile
+                              );
+                              setQuestionHistory(updatedHist);
                             }}
-                            className="p-1 rounded bg-slate-800 text-slate-400 hover:text-white shrink-0"
+                            className="px-4 py-2 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold text-xs"
                           >
-                            <Scissors className="w-3.5 h-3.5" />
+                            Responder e Ver Comentário (Salva no Histórico)
                           </button>
-                        </div>
-                      );
-                    })}
-                  </div>
+                        )}
 
-                  {selected !== undefined && !revealed && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setFeedRevealed((p) => ({ ...p, [q.id]: true }));
-                        const updatedHist = recordQuestionsInHistory(
-                          [q],
-                          { [q.id]: selected },
-                          {},
-                          activeProfile
-                        );
-                        setQuestionHistory(updatedHist);
-                      }}
-                      className="px-4 py-2 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold text-xs"
-                    >
-                      Responder e Ver Comentário (Salva no Histórico)
-                    </button>
-                  )}
-
-                  {revealed && (
-                    <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-1 text-xs">
-                      <p
-                        className={`font-extrabold ${
-                          selected === Number(q.answer) ? 'text-emerald-400' : 'text-rose-400'
-                        }`}
-                      >
-                        {selected === Number(q.answer)
-                          ? '✓ Resposta Correta!'
-                          : `✗ Resposta Incorreta • Gabarito Oficial: ${LETTERS[q.answer]}`}
-                      </p>
-                      <p className="text-slate-300 leading-relaxed">{q.explanation}</p>
-                    </div>
-                  )}
+                        {revealed && (
+                          <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-1 text-xs">
+                            <p
+                              className={`font-extrabold ${
+                                selected === Number(q.answer) ? 'text-emerald-400' : 'text-rose-400'
+                              }`}
+                            >
+                              {selected === Number(q.answer)
+                                ? '✓ Resposta Correta!'
+                                : `✗ Resposta Incorreta • Gabarito Oficial: ${LETTERS[feedDisplayCorrectIdx]}`}
+                            </p>
+                            <p className="text-slate-300 leading-relaxed">{feedDisplayExplanation}</p>
+                          </div>
+                        )}
+                      </>
+                    );
+                  })()}
                 </div>
               );
             })}

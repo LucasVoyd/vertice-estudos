@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import {
   Activity,
   Award,
+  Brain,
   Check,
   CheckCircle2,
   ChevronDown,
@@ -35,6 +36,7 @@ import {
   buildCustomQuestionNotebook,
   questionMatchesTopicFilter
 } from '../data/simulados/simuladosCmc2026';
+import { OFFICIAL_CMC_FLASHCARDS } from '../data/flashcardsCmc2026';
 import {
   loadActiveSimuladoAttempts,
   upsertActiveAttempt,
@@ -49,6 +51,13 @@ import {
   loadFeedPracticeState,
   saveFeedPracticeState
 } from '../utils/simuladosStore';
+import { computeDeckStats } from '../utils/flashcardsEngine';
+import {
+  loadCustomFlashcards,
+  loadFlashcardsSrs,
+  upsertQuestionAsFlashcard
+} from '../utils/flashcardsStore';
+import FlashcardsTab from './FlashcardsTab';
 import { formatHHMMSS } from '../utils/persistentTimer';
 import { getLocalDateIso } from '../utils/dateUtils';
 
@@ -126,9 +135,19 @@ export default function SimuladosTab({
   onClearFeedFilterRequest,
   onOpenProficiency
 }) {
-  // Sub-abas principais: 'catalogo' | 'app_questoes' | 'historico'
+  // Sub-abas principais: 'catalogo' | 'app_questoes' | 'flashcards' | 'historico'
   const [subTab, setSubTab] = useState('catalogo');
   const lastHandledFeedReqRef = useRef(null);
+
+  // Integração com Flashcards (badge de revisões de hoje + questões já salvas como flashcard)
+  const [flashcardsVersion, setFlashcardsVersion] = useState(0);
+  const [savedFlashcardQuestionIds, setSavedFlashcardQuestionIds] = useState(() =>
+    new Set(
+      loadCustomFlashcards(activeProfile)
+        .map((c) => c.sourceQuestionId)
+        .filter(Boolean)
+    )
+  );
 
   // Persistência em tempo real particionada por perfil
   const [activeAttemptsMap, setActiveAttemptsMap] = useState(() =>
@@ -191,11 +210,44 @@ export default function SimuladosTab({
   const [extHitsGerais, setExtHitsGerais] = useState(11);
   const [extHitsEsp, setExtHitsEsp] = useState(28);
 
+  const flashcardsBadgeStats = useMemo(() => {
+    const planId = plan?.id || 'plan_cmc_2026';
+    const isOfficialCmc =
+      planId === 'plan_cmc_2026' ||
+      (plan?.subjects || []).some((s) => String(s.id || '').startsWith('sub_cmc_'));
+    const custom = loadCustomFlashcards(activeProfile).filter(
+      (c) => !c.planId || c.planId === planId
+    );
+    const pool = isOfficialCmc ? [...custom, ...OFFICIAL_CMC_FLASHCARDS] : custom;
+    const srs = loadFlashcardsSrs(activeProfile);
+    return computeDeckStats(pool, srs, getLocalDateIso());
+    // flashcardsVersion força atualização imediata ao salvar ou revisar cards
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeProfile, plan, flashcardsVersion]);
+
+  const handleSaveQuestionAsFlashcard = (question) => {
+    if (!question) return;
+    const planId = plan?.id || 'plan_cmc_2026';
+    const { cards } = upsertQuestionAsFlashcard(question, activeProfile, planId);
+    setSavedFlashcardQuestionIds(
+      new Set(cards.map((c) => c.sourceQuestionId).filter(Boolean))
+    );
+    setFlashcardsVersion((v) => v + 1);
+  };
+
   // Recarrega os dados quando o usuário alterna o perfil (Lucas <-> Milayne)
   useEffect(() => {
     setActiveAttemptsMap(loadActiveSimuladoAttempts(activeProfile));
     setCompletedList(loadCompletedSimulados(activeProfile));
     setQuestionHistory(loadQuestionHistory(activeProfile));
+    setSavedFlashcardQuestionIds(
+      new Set(
+        loadCustomFlashcards(activeProfile)
+          .map((c) => c.sourceQuestionId)
+          .filter(Boolean)
+      )
+    );
+    setFlashcardsVersion((v) => v + 1);
     const savedFeed = loadFeedPracticeState(activeProfile);
     setSelectedSubjectIds(Array.isArray(savedFeed.subjectIds) ? savedFeed.subjectIds : []);
     setSelectedTopicIds(Array.isArray(savedFeed.topicIds) ? savedFeed.topicIds : []);
@@ -1483,6 +1535,30 @@ export default function SimuladosTab({
                         <p className="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line">
                           {displayExplanation}
                         </p>
+                        <div className="pt-2 border-t border-slate-800/70 flex items-center justify-end">
+                          <button
+                            type="button"
+                            onClick={() => handleSaveQuestionAsFlashcard(currentQ)}
+                            disabled={savedFlashcardQuestionIds.has(currentQ.id)}
+                            className={`px-3 py-1.5 rounded-xl text-[11px] font-extrabold inline-flex items-center gap-1.5 border transition-colors ${
+                              savedFlashcardQuestionIds.has(currentQ.id)
+                                ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300'
+                                : 'bg-cyan-500/15 hover:bg-cyan-500/25 border-cyan-500/40 text-cyan-200'
+                            }`}
+                          >
+                            {savedFlashcardQuestionIds.has(currentQ.id) ? (
+                              <>
+                                <Check className="w-3.5 h-3.5" />
+                                Salvo em Flashcards
+                              </>
+                            ) : (
+                              <>
+                                <Brain className="w-3.5 h-3.5" />
+                                + Salvar como Flashcard (Anki)
+                              </>
+                            )}
+                          </button>
+                        </div>
                       </div>
                     )}
                   </>
@@ -2051,8 +2127,32 @@ export default function SimuladosTab({
                         );
                       })}
                     </div>
-                    <div className="p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-cyan-200 leading-relaxed">
-                      {q.explanation}
+                    <div className="p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-cyan-200 leading-relaxed space-y-2">
+                      <p>{q.explanation}</p>
+                      <div className="pt-1.5 border-t border-slate-800/80 flex justify-end">
+                        <button
+                          type="button"
+                          onClick={() => handleSaveQuestionAsFlashcard(q)}
+                          disabled={savedFlashcardQuestionIds.has(q.id)}
+                          className={`px-2.5 py-1 rounded-lg text-[11px] font-extrabold inline-flex items-center gap-1.5 border transition-colors ${
+                            savedFlashcardQuestionIds.has(q.id)
+                              ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300'
+                              : 'bg-cyan-500/15 hover:bg-cyan-500/25 border-cyan-500/40 text-cyan-200'
+                          }`}
+                        >
+                          {savedFlashcardQuestionIds.has(q.id) ? (
+                            <>
+                              <Check className="w-3.5 h-3.5" />
+                              Salvo em Flashcards
+                            </>
+                          ) : (
+                            <>
+                              <Brain className="w-3.5 h-3.5" />
+                              + Salvar como Flashcard (Anki)
+                            </>
+                          )}
+                        </button>
+                      </div>
                     </div>
                   </div>
                 );
@@ -2072,7 +2172,7 @@ export default function SimuladosTab({
       {/* Cabeçalho Institucional da Central de Simulados Selecon CMC 2026 */}
       <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-[#252a41] to-[#1a1d2e] border border-slate-700/80 shadow-xl space-y-3">
         <div className="flex flex-wrap items-start justify-between gap-3">
-          <div>
+          <div className="min-w-0 flex-1">
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                 Edital Nº 001/2026-CMC • Instituto Selecon
@@ -2089,6 +2189,16 @@ export default function SimuladosTab({
               Anexo V de Técnico Legislativo). Toda resposta é gravada instantaneamente no seu aparelho.
             </p>
           </div>
+          {onOpenProficiency && (
+            <button
+              type="button"
+              onClick={onOpenProficiency}
+              className="py-2 px-3 rounded-xl font-extrabold text-xs flex items-center justify-center gap-1.5 border transition-all bg-cyan-500/15 text-cyan-200 border-cyan-400/40 hover:bg-cyan-500/25 shrink-0"
+            >
+              <Activity className="w-4 h-4 shrink-0" />
+              <span>Proficiência (1–5)</span>
+            </button>
+          )}
         </div>
 
         {/* Mini-Métricas do Banco */}
@@ -2129,8 +2239,17 @@ export default function SimuladosTab({
         {/* Sub-Abas de Navegação */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1">
           {[
-            { id: 'catalogo', label: 'Simulados (70q & Táticos)', icon: Award },
-            { id: 'app_questoes', label: `App de Questões (${ALL_SIMULADO_QUESTIONS.length}q)`, icon: Layers },
+            { id: 'catalogo', label: 'Simulados', icon: Award },
+            { id: 'app_questoes', label: `Questões (${ALL_SIMULADO_QUESTIONS.length})`, icon: Layers },
+            {
+              id: 'flashcards',
+              label: 'Flashcards',
+              icon: Brain,
+              badge:
+                flashcardsBadgeStats.dueTodayCount > 0
+                  ? `${flashcardsBadgeStats.dueTodayCount} hoje`
+                  : `${flashcardsBadgeStats.total}`
+            },
             { id: 'historico', label: `Boletins (${completedList.length})`, icon: TrendingUp }
           ].map((t) => {
             const Icon = t.icon;
@@ -2140,27 +2259,30 @@ export default function SimuladosTab({
                 key={t.id}
                 type="button"
                 onClick={() => setSubTab(t.id)}
-                className={`py-2.5 px-3 rounded-xl font-extrabold text-xs flex items-center justify-center gap-1.5 border transition-all ${
+                className={`py-2.5 px-2 sm:px-2.5 rounded-xl font-extrabold text-[11px] sm:text-xs flex items-center justify-center gap-1 sm:gap-1.5 border transition-all ${
                   active
                     ? 'bg-emerald-400 text-slate-950 border-emerald-400 shadow-lg shadow-emerald-500/20'
                     : 'bg-slate-900/80 text-slate-300 border-slate-800 hover:bg-slate-800'
                 }`}
               >
-                <Icon className="w-4 h-4 shrink-0" />
+                <Icon className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
                 <span className="truncate">{t.label}</span>
+                {t.badge && (
+                  <span
+                    className={`px-1.5 py-0.5 rounded-full text-[10px] font-black shrink-0 ${
+                      active
+                        ? 'bg-slate-950/20 text-slate-950'
+                        : flashcardsBadgeStats.dueTodayCount > 0 && t.id === 'flashcards'
+                        ? 'bg-emerald-500/25 text-emerald-300'
+                        : 'bg-slate-800 text-cyan-300'
+                    }`}
+                  >
+                    {t.badge}
+                  </span>
+                )}
               </button>
             );
           })}
-          {onOpenProficiency && (
-            <button
-              type="button"
-              onClick={onOpenProficiency}
-              className="py-2.5 px-3 rounded-xl font-extrabold text-xs flex items-center justify-center gap-1.5 border transition-all bg-cyan-500/15 text-cyan-200 border-cyan-400/40 hover:bg-cyan-500/25"
-            >
-              <Activity className="w-4 h-4 shrink-0" />
-              <span className="truncate">Proficiência (1–5)</span>
-            </button>
-          )}
         </div>
       </div>
 
@@ -2966,7 +3088,7 @@ export default function SimuladosTab({
                         )}
 
                         {revealed && (
-                          <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-1 text-xs">
+                          <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-2 text-xs">
                             <p
                               className={`font-extrabold ${
                                 selected === Number(q.answer) ? 'text-emerald-400' : 'text-rose-400'
@@ -2977,6 +3099,30 @@ export default function SimuladosTab({
                                 : `✗ Resposta Incorreta • Gabarito Oficial: ${LETTERS[feedDisplayCorrectIdx]}`}
                             </p>
                             <p className="text-slate-300 leading-relaxed">{feedDisplayExplanation}</p>
+                            <div className="pt-1.5 border-t border-slate-800/80 flex justify-end">
+                              <button
+                                type="button"
+                                onClick={() => handleSaveQuestionAsFlashcard(q)}
+                                disabled={savedFlashcardQuestionIds.has(q.id)}
+                                className={`px-2.5 py-1 rounded-lg text-[11px] font-extrabold inline-flex items-center gap-1.5 border transition-colors ${
+                                  savedFlashcardQuestionIds.has(q.id)
+                                    ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300'
+                                    : 'bg-cyan-500/15 hover:bg-cyan-500/25 border-cyan-500/40 text-cyan-200'
+                                }`}
+                              >
+                                {savedFlashcardQuestionIds.has(q.id) ? (
+                                  <>
+                                    <Check className="w-3.5 h-3.5" />
+                                    Salvo em Flashcards
+                                  </>
+                                ) : (
+                                  <>
+                                    <Brain className="w-3.5 h-3.5" />
+                                    + Salvar como Flashcard (Anki)
+                                  </>
+                                )}
+                              </button>
+                            </div>
                           </div>
                         )}
                       </>
@@ -3012,6 +3158,29 @@ export default function SimuladosTab({
             )}
           </div>
         </div>
+      )}
+
+      {/* ==================================================================== */}
+      {/* SUB-ABA 2.5: FLASHCARDS COM REPETIÇÃO ESPAÇADA (ANKI + EDITAL)       */}
+      {/* ==================================================================== */}
+      {subTab === 'flashcards' && (
+        <FlashcardsTab
+          plan={plan}
+          activeProfile={activeProfile}
+          questionHistory={questionHistory}
+          onSaveStudySession={onSaveStudySession}
+          customCardsVersion={flashcardsVersion}
+          onFlashcardsChanged={() => {
+            setSavedFlashcardQuestionIds(
+              new Set(
+                loadCustomFlashcards(activeProfile)
+                  .map((c) => c.sourceQuestionId)
+                  .filter(Boolean)
+              )
+            );
+            setFlashcardsVersion((v) => v + 1);
+          }}
+        />
       )}
 
       {/* ==================================================================== */}

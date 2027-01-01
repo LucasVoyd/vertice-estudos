@@ -4,6 +4,11 @@
 // alternar perfil (Lucas / Milayne) ou fechar o navegador no meio de um simulado.
 // ============================================================================
 
+import {
+  exportProfileFlashcardsBundle,
+  importProfileFlashcardsBundle
+} from './flashcardsStore.js';
+
 const APP_STATE_KEY = 'vertice_estudos_state_v1';
 const ACTIVE_ATTEMPTS_KEY = 'vertice_active_simulados_v1';
 const COMPLETED_ATTEMPTS_KEY = 'vertice_completed_simulados_v1';
@@ -341,7 +346,8 @@ export function exportAllSimuladosStorage() {
       activeAttempts: loadActiveSimuladoAttempts(p),
       completedSimulados: loadCompletedSimulados(p),
       questionHistory: loadQuestionHistory(p),
-      feedPractice: loadFeedPracticeState(p)
+      feedPractice: loadFeedPracticeState(p),
+      flashcards: exportProfileFlashcardsBundle(p)
     };
   });
   return bundle;
@@ -368,6 +374,9 @@ export function importAllSimuladosStorage(bundle) {
     }
     if (data.feedPractice && typeof data.feedPractice === 'object') {
       saveFeedPracticeState(data.feedPractice, p);
+    }
+    if (data.flashcards && typeof data.flashcards === 'object') {
+      importProfileFlashcardsBundle(data.flashcards, p);
     }
   });
 }
